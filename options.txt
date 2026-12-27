@@ -240,3 +240,4 @@ simulationDistance:6
 onboardAccessibility:false
 skipMultiplayerWarning:true
 tutorialStep:none
+soundCategory_master:0.5
