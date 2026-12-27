@@ -11004,9 +11004,13 @@ preserve = true
 
 [[files]]
 file = "options.txt"
-hash = "90fc9539966ad5f34630251c658738ebdaf8cdd5a04eac56515e2d4299cd547c"
+hash = "5ea196c40e79a1ad2afeab3486bb1aaf7474413b8823f6c493707eb44d07048f"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.7.jar"
-hash = "eb8746287d04d259bda293df10bb91b3ff3711a90bc597fcb30b66d0df016c51"
+file = "mods/dungeon_saga-6.8.jar"
+hash = "dcf6727c48af79ce76896d1c6cd9eb12f4dad0a0ff2d4a92984cf94623a4d288"
+
+[[files]]
+file = "mods/claude_lite.jar"
+hash = "8f232502501ed8ecb420768b7e9ddbb616d8d4cf1aaabcabd0cc0a66c200a1b3"
