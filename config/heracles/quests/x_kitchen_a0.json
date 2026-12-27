@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "farmersdelight:flint_knife",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_kitchen_a0.png",
+  "title": "{\"text\": \"1. Нож\"}",
+  "subtitle": "{\"text\": \"Больше мяса и солома\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"farmersdelight:flint_knife\" scale=\"2\"></item></column></columns><p>Кремень и палка. Свинья, убитая ножом, даёт окорок, а трава солому.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:flint;;;minecraft:stick;;;;;\" r=\"farmersdelight:flint_knife\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     648
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_kitchen"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай нож",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "farmersdelight:flint_knife",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "farmersdelight:main/craft_knife"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  }
+ }
+}

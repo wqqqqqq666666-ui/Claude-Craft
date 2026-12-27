@@ -1,0 +1,157 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "cataclysm:cursium_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/y_legs.png",
+  "title": "{\"text\": \"Поступь мифа\"}",
+  "subtitle": "{\"text\": \"Поножи: 7 деталей\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Собери все детали. Они засчитываются, как только попадут в сумку.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"cataclysm:cursium_ingot;dungeon_saga:myth_spark;legendary_monsters:crystal_of_sandstorm;irons_spellbooks:mithril_ingot;dungeon_saga:warrior_legend_legs;deeperdarker:resonarium_plate;eternal_starlight:tenacious_petal;born_in_chaos_v1:dark_metal_ingot;iceandfire:fire_dragon_heart\" r=\"dungeon_saga:warrior_myth_legs\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><font color=\"#F0CD78\">•</font> <b>Проклятый слиток</b>: Маледиктус, глава V</p><p><font color=\"#F0CD78\">•</font> <b>Кристалл песчаной бури</b>: Страж дюн, глава III</p><p><font color=\"#F0CD78\">•</font> <b>Мифриловый слиток</b>: Мифриловая руда</p><p><font color=\"#F0CD78\">•</font> <b>Резонариевая пластина</b>: Иная сторона</p><p><font color=\"#F0CD78\">•</font> <b>Цепкий лепесток</b>: Лунное чудовище, глава V</p><p><font color=\"#F0CD78\">•</font> <b>Слиток тёмного металла</b>: Мобы Born in Chaos</p><p><font color=\"#F0CD78\">•</font> <b>Сердце огненного дракона</b>: Любой дракон, глава V</p><p>На картинке вещь Мечника. Ты кладёшь в центр свою.</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -357,
+     338
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m55"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Проклятый слиток",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "cataclysm:cursium_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/cataclysm_cursium_ingot"
+   ]
+  },
+  "t1": {
+   "type": "heracles:advancement",
+   "title": "Кристалл песчаной бури",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "legendary_monsters:crystal_of_sandstorm",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/legendary_monsters_crystal_of_sandstorm"
+   ]
+  },
+  "t2": {
+   "type": "heracles:advancement",
+   "title": "Мифриловый слиток",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:mithril_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/irons_spellbooks_mithril_ingot"
+   ]
+  },
+  "t3": {
+   "type": "heracles:advancement",
+   "title": "Резонариевая пластина",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "deeperdarker:resonarium_plate",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/deeperdarker_resonarium_plate"
+   ]
+  },
+  "t4": {
+   "type": "heracles:advancement",
+   "title": "Цепкий лепесток",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:tenacious_petal",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/eternal_starlight_tenacious_petal"
+   ]
+  },
+  "t5": {
+   "type": "heracles:advancement",
+   "title": "Слиток тёмного металла",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "born_in_chaos_v1:dark_metal_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/born_in_chaos_v1_dark_metal_ingot"
+   ]
+  },
+  "t6": {
+   "type": "heracles:advancement",
+   "title": "Сердце огненного дракона",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "iceandfire:fire_dragon_heart",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/iceandfire_fire_dragon_heart"
+   ]
+  },
+  "t7": {
+   "type": "heracles:advancement",
+   "title": "Искра мифа",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:myth_spark",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/spark"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

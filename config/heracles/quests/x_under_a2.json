@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "undergarden:depthrock",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_under_a2.png",
+  "title": "{\"text\": \"7. На самое дно\"}",
+  "subtitle": "{\"text\": \"Глубины\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"undergarden:depthrock\" scale=\"2\"></item></column></columns><p>Пробей слой страхолита на дне мира. Ниже живёт племя туземцев.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2228
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_under"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Попади в глубины",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "undergarden:depthrock",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "undergarden:undergarden/enter_depths"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   }
+  }
+ }
+}

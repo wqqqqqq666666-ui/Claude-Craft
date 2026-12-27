@@ -1,0 +1,56 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "paladins:monk_workbench",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/k0b.png",
+  "title": "{\"text\": \"Стол монаха\"}",
+  "subtitle": "{\"text\": \"Паладин, Хилер\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"paladins:monk_workbench\" scale=\"2\"></item></column></columns><p>Житель рядом с ним станет монахом: молоты, посохи, латы и рясы. Для стола нужна слеза гаста из Незера.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:gold_ingot;minecraft:ghast_tear;minecraft:gold_ingot;;minecraft:polished_andesite;;minecraft:polished_andesite;minecraft:polished_andesite;minecraft:polished_andesite\" r=\"paladins:monk_workbench\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     2164
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "k_a"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Сделано",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "paladins:monk_workbench",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  }
+ }
+}

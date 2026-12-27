@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "camping:marshmallow_on_a_stick",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_camp_1.png",
+  "title": "{\"text\": \"2. Зефир на палочке\"}",
+  "subtitle": "{\"text\": \"Классика\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"camping:marshmallow_on_a_stick\" scale=\"2\"></item></column></columns><p>Держи над огнём, пока не подрумянится.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"camping:marshmallow;minecraft:stick;;;;;;;\" r=\"camping:marshmallow_on_a_stick\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1264
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_camp"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Съешь зефир у костра",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "camping:marshmallow_on_a_stick",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "camping:main/eat_marshmallow_on_a_stick"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_wda_0.png",
+  "title": "{\"text\": \"1. Лагерь торговцев\"}",
+  "subtitle": "{\"text\": \"Мирное место\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:emerald\" scale=\"2\"></item></column></columns><p>Шатры, товары и никакой драки. Хорошее место для привала.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -940
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_wda"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди лагерь торговцев",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:emerald",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeons_arise:find_merchant_campsite"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 12
+   }
+  }
+ }
+}

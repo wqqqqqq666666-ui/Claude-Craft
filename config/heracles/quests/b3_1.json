@@ -1,0 +1,78 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:spore_blossom",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/b3_1.png",
+  "title": "{\"text\": \"Цветок пустоты\"}",
+  "subtitle": "{\"text\": \"Босс\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"bosses_of_mass_destruction:void_blossom\" scale=\"0.44\"></entity></column><column><h2><font color=\"#F3D27A\">Что делать по шагам</font></h2><p><font color=\"#F0CD78\">•</font> 1. Нажми слева кнопку «Поставить метку». На миникарте появится золотой значок</p><p><font color=\"#F0CD78\">•</font> 2. Иди к значку. Далеко? Камень пути перенесёт прямо к метке</p><p><font color=\"#F0CD78\">•</font> 3. Дойди до босса всем отрядом. Вокруг него загорится круг: заходите внутрь, есть 20 секунд</p><p><font color=\"#F0CD78\">•</font> 4. Победите. Трофеи придут каждому прямо в сумку</p><p><font color=\"#F0CD78\">•</font> 5. Вернись в это задание и забери награду</p><h2><font color=\"#F3D27A\">Где бой</font></h2><p>Пещера у самого дна мира.</p><h2><font color=\"#F3D27A\">Подготовка: Лилия пустоты</font></h2><p>Посади лилию: её пыльца летит в сторону босса. Он сидит на самом дне мира, под глубинным сланцем.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:lily_of_the_valley;minecraft:amethyst_shard;;;;;;;\" r=\"bosses_of_mass_destruction:void_lily\"></recipe><p><b>Нужно:</b> Сделай Лилию пустоты</p><h2><font color=\"#F3D27A\">Как победить</font></h2><p><font color=\"#F0CD78\">•</font> Шипы лезут из-под ног: двигайся по кругу</p><p><font color=\"#F0CD78\">•</font> Вокруг растут лечащие цветы: сначала срубай их</p><p><font color=\"#F0CD78\">•</font> Споры травят, держи молоко</p></column></columns><h2><font color=\"#F3D27A\">Трофеи каждому рядом</font></h2><columns template=\"0.333 0.333 0.333\"><column><item item=\"dungeon_saga:legend_core\" scale=\"2\"></item></column><column><item item=\"irons_spellbooks:mithril_ingot\" scale=\"2\"></item></column><column><item item=\"bosses_of_mass_destruction:void_thorn\" scale=\"2\"></item></column></columns><p>Сердце легенды, Мифриловый слиток, Терновник пустоты</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Мод: Bosses of Mass Destruction. Босс приходит один раз: после победы он больше не появится, награду забери здесь.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -181,
+     -358
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m30"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Цветок пустоты",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:spore_blossom",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/bosses_of_mass_destruction_void_blossom"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 13
+  },
+  "r1": {
+   "type": "heracles:loottable",
+   "title": "Трофеи",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chest",
+     "count": 1
+    }
+   },
+   "loot_table": "dungeon_saga:chest/bonus"
+  },
+  "r2": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   }
+  }
+ }
+}

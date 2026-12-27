@@ -1,0 +1,75 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "cataclysm:cursium_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m40.png",
+  "title": "{\"text\": \"Глава IV. Проклятые троны\"}",
+  "subtitle": "{\"text\": \"Этап IV. Детали мифической брони\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Дальше сферы не нужны: боссы отдают детали. Из них в конце куётся мифическая броня. Складывай их в отдельный сундук и не трать.</p><p><font color=\"#F0CD78\">•</font> Часть боссов живёт в других мирах</p><p><font color=\"#F0CD78\">•</font> Без паладина и хилера бои станут долгими</p><p><font color=\"#F0CD78\">•</font> Комплект IV уже должен быть на тебе</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -351,
+     -159
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m3b"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Этап IV",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "cataclysm:cursium_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:level/3"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 2
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 6
+   }
+  },
+  "r2": {
+   "type": "heracles:item",
+   "item": {
+    "id": "cataclysm:black_steel_ingot",
+    "count": 4
+   }
+  }
+ }
+}

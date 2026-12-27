@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:sponge",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_elder.png",
+  "title": "{\"text\": \"Мокрое дело\"}",
+  "subtitle": "{\"text\": \"Подводный храм\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Высуши комнату древнего стража. Нужны зелья дыхания или черепаший шлем и вся команда.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:sponge\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -357,
+     -64
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь губку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:sponge",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_sponge"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:aqua_dashers",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 15
+  }
+ }
+}

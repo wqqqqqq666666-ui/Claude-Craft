@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_legend_a0.png",
+  "title": "{\"text\": \"8. Жемчуг Эндера\"}",
+  "subtitle": "{\"text\": \"Нужен только здесь\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:ender_pearl\" scale=\"2\"></item></column></columns><p>Падает с эндерменов ночью. Из него делают Око разрушения, ключ к последнему боссу.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2628
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_legend"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь жемчуг Эндера",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:ender_pearl",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_ender_pearl"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

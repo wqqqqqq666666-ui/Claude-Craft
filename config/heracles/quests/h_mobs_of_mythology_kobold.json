@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:stone_sword",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_mobs_of_mythology_kobold.png",
+  "title": "{\"text\": \"Кобольды\"}",
+  "subtitle": "{\"text\": \"Убей: 6\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"mobs_of_mythology:kobold\" scale=\"2.5\"></entity></column><column><p>Мелкие воришки.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1488
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h0"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Кобольды",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:stone_sword",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "mobs_of_mythology:kobold"
+   },
+   "amount": 6
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 4
+   }
+  }
+ }
+}

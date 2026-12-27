@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:necro_novice_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_rogue_a1.png",
+  "title": "{\"text\": \"Могильщик\"}",
+  "subtitle": "{\"text\": \"Броня, ступень I\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"dungeon_saga:necro_novice_head\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_novice_chest\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_novice_legs\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_novice_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Голова</font></h2><recipe k=\"craft\" g=\"minecraft:leather;minecraft:bone;minecraft:leather;minecraft:string;;minecraft:string;;;\" r=\"dungeon_saga:necro_novice_head\"></recipe><h2><font color=\"#F3D27A\">Верх</font></h2><recipe k=\"craft\" g=\"minecraft:leather;;minecraft:leather;minecraft:bone;minecraft:string;minecraft:bone;minecraft:leather;minecraft:leather;minecraft:leather\" r=\"dungeon_saga:necro_novice_chest\"></recipe><h2><font color=\"#F3D27A\">Штаны</font></h2><recipe k=\"craft\" g=\"minecraft:leather;minecraft:string;minecraft:leather;minecraft:bone;;minecraft:bone;minecraft:leather;;minecraft:leather\" r=\"dungeon_saga:necro_novice_legs\"></recipe><h2><font color=\"#F3D27A\">Обувь</font></h2><recipe k=\"craft\" g=\"minecraft:bone;;minecraft:bone;minecraft:leather;;minecraft:leather;;;\" r=\"dungeon_saga:necro_novice_feet\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Материалы есть с первого дня.</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +8% силы тьмы: сильнее и ты, и слуги</p><p><b>4 части.</b> Легион на 2 слуг. Убивай: посох поглотит душу, клавиша V поднимет её слугой. Главный урон делают они.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -238
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_rogue"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:necro_novice_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/rogue_a1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+   }
+  }
+ }
+}

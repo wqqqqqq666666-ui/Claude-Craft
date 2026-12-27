@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"heracles:quest_book"},"title":"Claude Craft","description":"Задания смотри в книге квестов","background":"minecraft:textures/block/deepslate_tiles.png","show_toast":false,"announce_to_chat":false},"criteria":{"t":{"trigger":"minecraft:tick"}}}

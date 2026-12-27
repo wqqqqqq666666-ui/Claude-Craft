@@ -1,0 +1,56 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apotheosis:salvaging_table",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/k8.png",
+  "title": "{\"text\": \"Разбор добычи\"}",
+  "subtitle": "{\"text\": \"Лишнее в дело\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apotheosis:salvaging_table\" scale=\"2\"></item></column></columns><p>Лишние вещи разбираются на материалы для улучшений.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:copper_ingot;minecraft:copper_ingot;minecraft:copper_ingot;minecraft:iron_pickaxe;minecraft:smithing_table;minecraft:iron_axe;apotheosis:gem_dust;minecraft:lava_bucket;apotheosis:gem_dust\" r=\"apotheosis:salvaging_table\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     2236
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "k_a"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Сделано",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "apotheosis:salvaging_table",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  }
+ }
+}

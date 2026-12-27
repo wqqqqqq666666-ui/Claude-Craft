@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "bosses_of_mass_destruction:soul_star",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_bomd_0.png",
+  "title": "{\"text\": \"2. Звезда души\"}",
+  "subtitle": "{\"text\": \"Падает с нежити\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"bosses_of_mass_destruction:soul_star\" scale=\"2\"></item></column></columns><p>Падает с каждой пятидесятой убитой нежити. Подбрось её: полетит к башне лича. Для призыва нужны четыре.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2908
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_bomd"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь Звезду души",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "bosses_of_mass_destruction:soul_star",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/bosses_of_mass_destruction_soul_star"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

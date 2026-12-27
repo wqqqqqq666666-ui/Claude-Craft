@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "cataclysm:amethyst_crab_shell",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_cataclysm_0.png",
+  "title": "{\"text\": \"2. Аметистовый краб\"}",
+  "subtitle": "{\"text\": \"Разминка\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"cataclysm:amethyst_crab\" scale=\"1.17\"></entity></column><column><p>Живёт в пышных пещерах, среди аметистов. Панцирь пригодится для брони.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2492
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_cataclysm"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Аметистового краба",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "cataclysm:amethyst_crab_shell",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/cataclysm_amethyst_crab"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

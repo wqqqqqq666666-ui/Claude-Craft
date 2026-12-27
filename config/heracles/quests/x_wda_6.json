@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:elytra",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_wda_6.png",
+  "title": "{\"text\": \"7. Небесный завоеватель\"}",
+  "subtitle": "{\"text\": \"Корабль в облаках\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:elytra\" scale=\"2\"></item></column></columns><p>Захвати блоки и воду, чтобы забраться и не разбиться.</p><p>Появляется с этапа III, в новых землях.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -832
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_wda"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди летающую крепость",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:elytra",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeons_arise:find_heavenly_conqueror"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:sand",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_rise_1.png",
+  "title": "{\"text\": \"2. Червь Сирок\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"block_factorys_bosses:sandworm\" scale=\"0.88\"></entity></column><column><p>Встань на песок посреди руин: он почует шаги. Полный разбор боя смотри в разделе «Главное», глава III.</p><p>Название в игре: <b>Песчаный червь, Сирок</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2248
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_rise"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Червь Сирок",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:sand",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/block_factorys_bosses_sandworm"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

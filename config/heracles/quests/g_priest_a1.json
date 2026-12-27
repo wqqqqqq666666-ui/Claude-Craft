@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "paladins:priest_robe_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_priest_a1.png",
+  "title": "{\"text\": \"Жрец\"}",
+  "subtitle": "{\"text\": \"Броня, ступень I\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"paladins:priest_robe_head\" scale=\"2\"></item></column><column><item item=\"paladins:priest_robe_chest\" scale=\"2\"></item></column><column><item item=\"paladins:priest_robe_legs\" scale=\"2\"></item></column><column><item item=\"paladins:priest_robe_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Голова</font></h2><recipe k=\"craft\" g=\"minecraft:white_wool;;minecraft:white_wool;minecraft:white_wool;minecraft:chain;minecraft:white_wool;;;\" r=\"paladins:priest_robe_head\"></recipe><h2><font color=\"#F3D27A\">Верх</font></h2><recipe k=\"craft\" g=\"minecraft:chain;;minecraft:chain;minecraft:white_wool;minecraft:white_wool;minecraft:white_wool;minecraft:white_wool;minecraft:white_wool;minecraft:white_wool\" r=\"paladins:priest_robe_chest\"></recipe><h2><font color=\"#F3D27A\">Штаны</font></h2><recipe k=\"craft\" g=\"minecraft:chain;minecraft:chain;minecraft:chain;minecraft:white_wool;;minecraft:white_wool;minecraft:white_wool;;minecraft:white_wool\" r=\"paladins:priest_robe_legs\"></recipe><h2><font color=\"#F3D27A\">Обувь</font></h2><recipe k=\"craft\" g=\"minecraft:chain;;minecraft:chain;minecraft:white_wool;;minecraft:white_wool;;;\" r=\"paladins:priest_robe_feet\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Материалы есть с первого дня.</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +15% к лечению</p><p><b>4 части.</b> Свет. Лечишь раны от врагов и копишь заряды, до 5. С полным Светом лечение сильнее на 1 сердце.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -238
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_priest"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "paladins:priest_robe_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/priest_a1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+   }
+  }
+ }
+}

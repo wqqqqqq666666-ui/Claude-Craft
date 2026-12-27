@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "camping:grill",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_camp.png",
+  "title": "{\"text\": \"Camping\"}",
+  "subtitle": "{\"text\": \"Палатка, гриль, рюкзак\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Палатка, гриль и рюкзак для привала.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Рядом с костром ты лечишься, и ночные охотники тебя не находят.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> безопасную ночь</p><p><font color=\"#F0CD78\">•</font> отдых перед боссом</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Поставь костёр до заката</p><p><b>2.</b> Рядом палатку</p><p><b>3.</b> Спальник надевается на пояс, клавиша H</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -351,
+     1219
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m03"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "camping:grill",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

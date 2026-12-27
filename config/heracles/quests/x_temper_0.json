@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:anvil",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_temper_0.png",
+  "title": "{\"text\": \"1. Наковальня\"}",
+  "subtitle": "{\"text\": \"Поставь в лагере\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:anvil\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Закалка делается только на наковальне.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Оружие слева, трофей справа. Первая закалка стоит 5 уровней, вторая 10, третья 15.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:iron_block;minecraft:iron_block;minecraft:iron_block;;minecraft:iron_ingot;;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot\" r=\"minecraft:anvil\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1160
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_temper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай наковальню",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:anvil",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_anvil"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

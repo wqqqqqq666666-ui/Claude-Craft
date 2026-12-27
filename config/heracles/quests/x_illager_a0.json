@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ominous_bottle",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_illager_a0.png",
+  "title": "{\"text\": \"2. Рог и знамя\"}",
+  "subtitle": "{\"text\": \"Знак вожака\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:ominous_bottle\" scale=\"2\"></item></column></columns><p>Падает с капитана налётчиков. Выпьешь и зайдёшь в деревню: начнётся налёт. Делай это отрядом.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1596
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_illager"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь зловещую бутылку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:ominous_bottle",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_ominous_bottle"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:crossbow",
+    "count": 1
+   }
+  }
+ }
+}

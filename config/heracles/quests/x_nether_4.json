@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:nether_bricks",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_nether_4.png",
+  "title": "{\"text\": \"5. Адские данжи\"}",
+  "subtitle": "{\"text\": \"Цитадели и донжоны\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:nether_bricks\" scale=\"2\"></item></column></columns><p>Четыре больших места. В цитадели живёт Инферно.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1360
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_nether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди дворец, донжон или цитадель",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:nether_bricks",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/nova_structures_nether_keep"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:blaze_rod",
+    "count": 8
+   }
+  }
+ }
+}

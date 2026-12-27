@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:compass",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_mowzie_0.png",
+  "title": "{\"text\": \"1. Рощи и залы\"}",
+  "subtitle": "{\"text\": \"Найди место мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:compass\" scale=\"2\"></item></column></columns><p>Роща Умвути в саванне, Кованый зал под землёй, Монастырь на скалах.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -3080
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_mowzie"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди рощу, зал или монастырь",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:compass",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/mowziesmobs_umvuthana_grove"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 6
+   }
+  }
+ }
+}

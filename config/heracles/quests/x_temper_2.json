@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "legendary_monsters:nature_crystal",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_temper_2.png",
+  "title": "{\"text\": \"3. Сила мха\"}",
+  "subtitle": "{\"text\": \"Лечит\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"legendary_monsters:nature_crystal\" scale=\"2\"></item></column></columns><p>Legendary Monsters, Заросший колосс. Каждое убийство лечит на 2 сердца.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1196
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_temper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь кристалл природы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "legendary_monsters:nature_crystal",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/legendary_monsters_nature_crystal"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

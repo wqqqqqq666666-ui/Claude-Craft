@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "paladins:netherite_holy_staff",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_priest_w3.png",
+  "title": "{\"text\": \"Сияющий посох\"}",
+  "subtitle": "{\"text\": \"Оружие, ступень III\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.5 0.5\"><column><item item=\"paladins:netherite_holy_staff\" scale=\"2\"></item></column><column><item item=\"paladins:netherite_holy_wand\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Кузнечный стол</font></h2><recipe k=\"smith\" g=\"dungeon_saga:storm_orb;paladins:diamond_holy_staff;irons_spellbooks:arcane_ingot\" r=\"paladins:netherite_holy_staff\"></recipe><h2><font color=\"#F3D27A\">Способность: Благословение феникса</font></h2><p>Феникс лечит одного раненого на 2 сердца.</p><p>Клавиша <b>X</b>.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>Память.</b> Дерись этим оружием с боссом, и оно его запомнит. Каждые три новых босса дают звание, от «Испытанного» до «Богоубийцы». С III ступени звание даёт до +14% силы. При ковке следующей ступени память переходит, так что улучшай своё, а не делай новое.</p></blockquote><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Кузнечный стол.</b> Сфера бури + алмазное оружие класса + волшебный слиток.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Хватит любого из этих. Оружие других модов той же ступени бьёт с такой же силой, а трофеи с боссов закаляют его на наковальне: смотри «Закалку» в разделе «Справочник: бой».</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -181,
+     -166
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_priest_w2"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь оружие ступени III",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "paladins:netherite_holy_staff",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/priest_w3"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "farmersdelight:skillet",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_kitchen_a2.png",
+  "title": "{\"text\": \"5. Сковорода\"}",
+  "subtitle": "{\"text\": \"Готовка на ходу\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"farmersdelight:skillet\" scale=\"2\"></item></column></columns><p>Встань у огня: сковорода в правую руку, мясо в левую. Ещё ей больно бьют.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";minecraft:iron_ingot;minecraft:iron_ingot;;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:brick;;\" r=\"farmersdelight:skillet\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     720
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_kitchen"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Приготовь еду на сковороде",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "farmersdelight:skillet",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "farmersdelight:main/use_skillet"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arti_1.png",
+  "title": "{\"text\": \"2. Мимик\"}",
+  "subtitle": "{\"text\": \"Сундук с зубами\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"artifacts:mimic\" scale=\"1.17\"></entity></column><column><p>Одинокий сундук под землёй? Ударь его издалека. С мимика артефакт падает всегда.</p><p>Название в игре: <b>Подражатель</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     580
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arti"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Убей мимика",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/artifacts_mimic"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

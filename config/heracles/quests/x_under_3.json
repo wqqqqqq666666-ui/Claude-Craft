@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cobbled_deepslate",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_under_3.png",
+  "title": "{\"text\": \"5. Забытый страж\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"undergarden:forgotten_guardian\" scale=\"1.17\"></entity></column><column><p>Катакомбы и руины Подземного сада. Полный разбор боя смотри в разделе «Главное», глава IV.</p><p>Название в игре: <b>Забвенный страж</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2264
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_under"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Забытый страж",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:cobbled_deepslate",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/undergarden_forgotten_guardian"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

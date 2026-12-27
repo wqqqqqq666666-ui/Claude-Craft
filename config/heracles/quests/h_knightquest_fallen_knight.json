@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_helmet",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_knightquest_fallen_knight.png",
+  "title": "{\"text\": \"Падшие рыцари\"}",
+  "subtitle": "{\"text\": \"Убей: 4\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"knightquest:fallen_knight\" scale=\"1.59\"></entity></column><column><p>Лес, тайга, пустыня.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1832
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h2"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Падшие рыцари",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:iron_helmet",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "knightquest:fallen_knight"
+   },
+   "amount": 4
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 9
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

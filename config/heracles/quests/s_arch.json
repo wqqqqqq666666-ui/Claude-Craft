@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:brush",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_arch.png",
+  "title": "{\"text\": \"Кисточка и терпение\"}",
+  "subtitle": "{\"text\": \"Археолог\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Подозрительный песок и гравий лежат у руин и колодцев. Держи кисть и правую кнопку, черепок упадёт сам.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"0.5 0.5\"><column><item item=\"minecraft:brush\" scale=\"2\"></item></column><column><item item=\"minecraft:prize_pottery_sherd\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -357,
+     -100
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Откопай любой черепок",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:brush",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_angler_pottery_sherd"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:digging_claws",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

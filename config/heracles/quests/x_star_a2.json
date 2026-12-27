@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:seeking_eye",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_star_a2.png",
+  "title": "{\"text\": \"5. Ищущее око\"}",
+  "subtitle": "{\"text\": \"Компас мира звёзд\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"eternal_starlight:seeking_eye\" scale=\"2\"></item></column></columns><p>В другую руку красную пыль: ведёт к кузнице голема. Лианы: к Проклятому саду.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"eternal_starlight:starlight_flower;eternal_starlight:starlight_flower;eternal_starlight:starlight_flower;eternal_starlight:starlight_flower;minecraft:ender_pearl;eternal_starlight:starlight_flower;eternal_starlight:starlight_flower;eternal_starlight:starlight_flower;eternal_starlight:starlight_flower\" r=\"eternal_starlight:seeking_eye*16\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2056
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_star"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Получи ищущее око",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:seeking_eye",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "eternal_starlight:obtain_seeking_eye"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

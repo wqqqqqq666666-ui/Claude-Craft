@@ -1,0 +1,8 @@
+name = "takesapillage-1.1.0-1.21.1-neoforge.jar"
+filename = "takesapillage-1.1.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pe7FN3d6/versions/JHHF8F55/takesapillage-1.1.0-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "1b4affcc81f83aa6badf79af6e94af8c002ffd76c8c4999bc5face23c65a49f209bf3db6d4a0aa880554cff7bd7c450df6135f7323c5b009392510dc30440a97"

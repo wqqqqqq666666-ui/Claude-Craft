@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_enderzoology_enderminy.png",
+  "title": "{\"text\": \"Эндермини\"}",
+  "subtitle": "{\"text\": \"Убей: 8\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"enderzoology:enderminy\" scale=\"2.92\"></entity></column><column><p>Маленькие, но злые.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     2528
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h5"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Эндермини",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:ender_pearl",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "enderzoology:enderminy"
+   },
+   "amount": 8
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 6
+   }
+  }
+ }
+}

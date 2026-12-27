@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "fantasy_weapons:weapon_hero_claymore",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arsenal_1.png",
+  "title": "{\"text\": \"2. Клинок героя\"}",
+  "subtitle": "{\"text\": \"Выбери своё\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"fantasy_weapons:weapon_hero_claymore\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Подходит, если надоел обычный вид, а силу терять не хочется.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Полный список в JEI: набери @fantasy в поиске. Бери то, у которого в подсказке твой класс.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1024
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arsenal"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Получи любое оружие мода",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "fantasy_weapons:weapon_hero_claymore",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/fantasy_weapons_weapon_hero_claymore"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  }
+ }
+}

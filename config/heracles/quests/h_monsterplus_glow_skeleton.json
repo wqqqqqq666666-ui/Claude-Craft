@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:glow_ink_sac",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_monsterplus_glow_skeleton.png",
+  "title": "{\"text\": \"Светящиеся скелеты\"}",
+  "subtitle": "{\"text\": \"Убей: 6\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"monsterplus:glow_skeleton\" scale=\"1.75\"></entity></column><column><p>Глубокие пещеры, видно издалека.</p><p>Название в игре: <b>Glow Skeleton</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     2492
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h5"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Светящиеся скелеты",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:glow_ink_sac",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "monsterplus:glow_skeleton"
+   },
+   "amount": 6
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:glowstone",
+    "count": 8
+   }
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "jewelry:diamond_ring",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_jewel.png",
+  "title": "{\"text\": \"Jewelry и Relics\"}",
+  "subtitle": "{\"text\": \"Кольца, амулеты, реликвии\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Кольца и ожерелья с камнями. Носятся в отдельных ячейках и не занимают место брони.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Маленькая прибавка, которая работает всегда. Три украшения вместе заметны в каждом бою.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> силу удара, магии или лечения</p><p><font color=\"#F0CD78\">•</font> здоровье и защиту</p><p><font color=\"#F0CD78\">•</font> реликвии с особыми свойствами</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Открой инвентарь и нажми кнопку с кольцом: там ячейки</p><p><b>2.</b> Сделай медное кольцо</p><p><b>3.</b> Потом кольцо с камнем: цвет камня решает, что он усиливает</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     363
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m1b"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "jewelry:diamond_ring",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

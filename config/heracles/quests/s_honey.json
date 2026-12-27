@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:honey_bottle",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_honey.png",
+  "title": "{\"text\": \"Сладкая жизнь\"}",
+  "subtitle": "{\"text\": \"Дым под ульем\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Поставь костёр под ульем, иначе пчёлы обидятся. Потом набери мёд в пустую бутылочку.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:honey_bottle\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -357,
+     -208
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Набери мёда",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:honey_bottle",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_honey_bottle"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:antidote_vessel",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:honeycomb",
+    "count": 12
+   }
+  }
+ }
+}

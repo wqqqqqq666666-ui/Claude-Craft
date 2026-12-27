@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:slime_ball",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_slime.png",
+  "title": "{\"text\": \"Прыг-скок\"}",
+  "subtitle": "{\"text\": \"Поймай слизь\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Слизни прыгают на болоте ночью, особенно в полнолуние.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:slime_block\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -357,
+     -136
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай блок слизи",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:slime_ball",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_slime_block"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:bunny_hoppers",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:lead",
+    "count": 2
+   }
+  }
+ }
+}

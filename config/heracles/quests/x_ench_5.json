@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apothic_enchanting:draconic_endshelf",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ench_5.png",
+  "title": "{\"text\": \"6. Чары 100 уровня\"}",
+  "subtitle": "{\"text\": \"Драконьи полки\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apothic_enchanting:draconic_endshelf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Предел. Такие чары остаются с тобой до конца, поэтому клади вещь IV или V ступени.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Полки Края и дыхание дракона. Здесь рождается лучшее снаряжение.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     788
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ench"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Зачаруй вещь на 100 уровне",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "apothic_enchanting:draconic_endshelf",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "apothic_enchanting:100ench"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 30
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_ingot",
+    "count": 2
+   }
+  }
+ }
+}

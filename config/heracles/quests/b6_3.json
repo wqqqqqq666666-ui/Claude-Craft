@@ -1,0 +1,78 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:redstone_block",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/b6_3.png",
+  "title": "{\"text\": \"Предвестник\"}",
+  "subtitle": "{\"text\": \"Босс · Cataclysm\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"cataclysm:the_harbinger\" scale=\"0.7\"></entity></column><column><h2><font color=\"#F3D27A\">Что делать по шагам</font></h2><p><font color=\"#F0CD78\">•</font> 1. Нажми слева кнопку «Поставить метку». На миникарте появится золотой значок</p><p><font color=\"#F0CD78\">•</font> 2. Иди к значку. Далеко? Камень пути перенесёт прямо к метке</p><p><font color=\"#F0CD78\">•</font> 3. Дойди до босса всем отрядом. Вокруг него загорится круг: заходите внутрь, есть 20 секунд</p><p><font color=\"#F0CD78\">•</font> 4. Победите. Трофеи придут каждому прямо в сумку</p><p><font color=\"#F0CD78\">•</font> 5. Вернись в это задание и забери награду</p><h2><font color=\"#F3D27A\">Где бой</font></h2><p>Вставь Звезду Незера в машину на верхнем этаже завода.</p><h2><font color=\"#F3D27A\">Подготовка: Механическое око</font></h2><p>Ведёт к Древнему заводу. Чтобы разбудить машину, нужна Звезда Незера: её дают в награду за открытие главы VI, Визер не нужен.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:redstone_block;minecraft:iron_ingot;minecraft:redstone_block;minecraft:iron_ingot;minecraft:ender_eye;minecraft:iron_ingot;minecraft:redstone_block;minecraft:iron_ingot;minecraft:redstone_block\" r=\"cataclysm:mech_eye\"></recipe><p><b>Нужно:</b> Сделай Механическое око</p><h2><font color=\"#F3D27A\">Как победить</font></h2><p><font color=\"#F0CD78\">•</font> Ракеты летят в того, кто стоит: бегайте</p><p><font color=\"#F0CD78\">•</font> Лазер режет зал пополам, прячься за колонну</p><p><font color=\"#F0CD78\">•</font> На земле он слабее всего, тогда и бей</p></column></columns><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Печать: навсегда +1 сердце и +2% силы.</p></blockquote><h2><font color=\"#F3D27A\">Трофеи каждому рядом</font></h2><columns template=\"0.5 0.5\"><column><item item=\"minecraft:netherite_ingot\" scale=\"2\"></item></column><column><item item=\"minecraft:enchanted_golden_apple\" scale=\"2\"></item></column></columns><p>Незеритовый слиток x4, Зачарованное золотое яблоко x2</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Мод: Cataclysm. Босс приходит один раз: после победы он больше не появится, награду забери здесь.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -181,
+     510
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m60"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Предвестник",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:redstone_block",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/cataclysm_the_harbinger"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 22
+  },
+  "r1": {
+   "type": "heracles:loottable",
+   "title": "Трофеи",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chest",
+     "count": 1
+    }
+   },
+   "loot_table": "dungeon_saga:chest/bonus"
+  },
+  "r2": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 16
+   }
+  }
+ }
+}

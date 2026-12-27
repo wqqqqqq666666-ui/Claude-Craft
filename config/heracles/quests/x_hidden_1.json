@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:candle",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_hidden_1.png",
+  "title": "{\"text\": \"2. Поместье\"}",
+  "subtitle": "{\"text\": \"Кто здесь жил?\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:candle\" scale=\"2\"></item></column></columns><p>Загляни на чердак и в подвал.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -80
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_hidden"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди старое поместье",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:candle",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/structory_old_manor"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 6
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:tnt",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_mutant_2.png",
+  "title": "{\"text\": \"3. Мёртвая Борода\"}",
+  "subtitle": "{\"text\": \"Берег ночью\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"rottencreatures:dead_beard\" scale=\"1.17\"></entity></column><column><p>Капитан утопленников бросает порох. Не подпускай к воде.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1252
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_mutant"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Мёртвую Бороду",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:tnt",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/rottencreatures_dead_beard"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   }
+  }
+ }
+}

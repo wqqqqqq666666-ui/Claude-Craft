@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_nether_2.png",
+  "title": "{\"text\": \"3. Катакомбы визеров\"}",
+  "subtitle": "{\"text\": \"Пляска скелетов\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:wither_skeleton_skull\" scale=\"2\"></item></column></columns><p>Много визер-скелетов и рыцарей. Молоко снимает иссушение.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1396
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_nether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди катакомбы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:wither_skeleton_skull",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "bygonenether:catacomb"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:milk_bucket",
+    "count": 1
+   }
+  }
+ }
+}

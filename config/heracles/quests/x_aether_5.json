@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:glowstone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aether_5.png",
+  "title": "{\"text\": \"10. Дух солнца\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"aether:sun_spirit\" scale=\"1.17\"></entity></column><column><p>Заговори с ним в центре золотого данжа. Полный разбор боя смотри в разделе «Главное», глава V.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2436
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Дух солнца",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:glowstone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/aether_sun_spirit"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  }
+ }
+}

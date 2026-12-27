@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "iceandfire:dragon_horn",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon_5.png",
+  "title": "{\"text\": \"11. Свой дракон\"}",
+  "subtitle": "{\"text\": \"Яйцо и терпение\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"iceandfire:dragon_horn\" scale=\"2\"></item></column></columns><p>Яйцо лежит в логове самки. Огненное грей в огне, ледяное держи во льду, грозовое под дождём. Рог прячет выросшего питомца.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";;iceandfire:dragonbone;;iceandfire:dragonbone;iceandfire:dragonbone;minecraft:stick;iceandfire:dragonbone;\" r=\"iceandfire:dragon_horn\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1532
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dragon"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай Рог дракона",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "iceandfire:dragon_horn",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/iceandfire_dragon_horn"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 16
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cooked_beef",
+    "count": 64
+   }
+  }
+ }
+}

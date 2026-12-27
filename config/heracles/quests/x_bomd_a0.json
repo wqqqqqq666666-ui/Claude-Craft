@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:soul_lantern",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_bomd_a0.png",
+  "title": "{\"text\": \"1. Башня в снегах\"}",
+  "subtitle": "{\"text\": \"Где живёт лич\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:soul_lantern\" scale=\"2\"></item></column></columns><p>Кнопка «Поставить метку» слева покажет дорогу на миникарте. Башня стоит в холодных землях.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2908
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_bomd"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди башню лича",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:soul_lantern",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/bosses_of_mass_destruction_lich_tower"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 4
+   }
+  }
+ }
+}

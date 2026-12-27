@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "block_factorys_bosses:dragon_bone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_rise.png",
+  "title": "{\"text\": \"Bosses'Rise\"}",
+  "subtitle": "{\"text\": \"Кинжал, лёд и пламя\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Пять боссов в своих логовах. Их оружие растёт вместе с миром.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Хорошая ступенька между главами: боссы проще, чем в Cataclysm, а добыча остаётся полезной надолго.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> оружие, которое усиливается само</p><p><font color=\"#F0CD78\">•</font> сферы для брони</p><p><font color=\"#F0CD78\">•</font> опыт и трофеи</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Поставь метку из задания</p><p><b>2.</b> Начни с рыцаря или йети</p><p><b>3.</b> Остальных бери по мере роста брони</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     -2293
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m1b"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "block_factorys_bosses:dragon_bone",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_helmet",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_4.png",
+  "title": "{\"text\": \"10. Мёртвый король\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"irons_spellbooks:dead_king\" scale=\"1.17\"></entity></column><column><p>Самый низ катакомб. Он сидит на троне, пока не подойдёшь. Полный разбор боя смотри в разделе «Главное», глава II.</p><p>Появляется с этапа II, в новых землях.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -280
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Мёртвый король",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:golden_helmet",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/irons_spellbooks_dead_king"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

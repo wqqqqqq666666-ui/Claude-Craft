@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:smithing_table",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/k_a.png",
+  "title": "{\"text\": \"Столы классов\"}",
+  "subtitle": "{\"text\": \"Мастера и торговцы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Оружие и броню классов делают на обычном верстаке. Эти столы нужны для другого: мастера среди жителей, книга умений и разбор лишних вещей.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -351,
+     2119
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m02"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Понял",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:smithing_table",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "knightquest:radiant_essence",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_knight_1.png",
+  "title": "{\"text\": \"2. Сияющая эссенция\"}",
+  "subtitle": "{\"text\": \"Призыв\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"knightquest:radiant_essence\" scale=\"2\"></item></column></columns><p>У нас её делают без Звезды Незера: восемь малых эссенций и алмаз.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"knightlib:small_essence;knightlib:small_essence;knightlib:small_essence;knightlib:small_essence;knightlib:small_essence;knightlib:small_essence;knightlib:small_essence;knightlib:small_essence;minecraft:diamond\" r=\"knightquest:radiant_essence\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1904
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_knight"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай Сияющую эссенцию",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "knightquest:radiant_essence",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/knightquest_radiant_essence"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

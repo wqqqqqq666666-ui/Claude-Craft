@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cut_copper",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_myth_2.png",
+  "title": "{\"text\": \"3. Автоматон\"}",
+  "subtitle": "{\"text\": \"Медленный и тяжёлый\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"mobs_of_mythology:automaton\" scale=\"1.17\"></entity></column><column><p>Бьёт широко, но долго замахивается. Молоты работают лучше мечей.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -808
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_myth"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи автоматона",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:cut_copper",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/mobs_of_mythology_automaton"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 4
+   }
+  }
+ }
+}

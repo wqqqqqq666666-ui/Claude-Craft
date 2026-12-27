@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:golem_steel_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_temper_5.png",
+  "title": "{\"text\": \"6. Звёздная сталь\"}",
+  "subtitle": "{\"text\": \"По толпе\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"eternal_starlight:golem_steel_ingot\" scale=\"2\"></item></column></columns><p>Eternal Starlight. Задевает врагов рядом с целью: хорошо для Мечника и Паладина.</p><p>Название в игре: <b>Слиток големостали</b></p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1232
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_temper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь големосталь",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:golem_steel_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/eternal_starlight_golem_steel_ingot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  }
+ }
+}

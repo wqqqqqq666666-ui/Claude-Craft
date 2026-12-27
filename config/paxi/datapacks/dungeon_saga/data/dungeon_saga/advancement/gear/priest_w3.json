@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"paladins:netherite_holy_staff"},"title":{"text":"Оружие: Сияющий приор"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["paladins:netherite_holy_staff","paladins:netherite_holy_wand"]}]}}}}

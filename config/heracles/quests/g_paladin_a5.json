@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:paladin_myth_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_paladin_a5.png",
+  "title": "{\"text\": \"Архангел зари\"}",
+  "subtitle": "{\"text\": \"Броня, ступень V\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"dungeon_saga:paladin_myth_head\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:paladin_myth_chest\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:paladin_myth_legs\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:paladin_myth_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Верстак.</b> Вещь IV ступени, искра мифа и семь деталей. Полный список в «Кузнице мифа», раздел «Главное».</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +5 сердец, отбрасывает слабее на 80%</p><p><b>4 части.</b> Удар полной Энергией: +65% и щит на 4 сердца всем в 12 блоках. Заряд дают и удары врагов по тебе.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>V. Божественный суд</b>: купол идёт за тобой 12 секунд и бережёт отряд, в конце удар светом. Нужна полная Энергия.</p></blockquote><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>Ё.</b> Взлёт на крыльях и рывок к раненому со щитом.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -94
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_paladin_a4"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:paladin_myth_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/paladin_a5"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 40
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 5
+   }
+  }
+ }
+}

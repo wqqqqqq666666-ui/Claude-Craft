@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:wilden_horn",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ars_4.png",
+  "title": "{\"text\": \"11. Химера Дикарей\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"ars_nouveau:wilden_boss\" scale=\"1.35\"></entity></column><column><p>Жаровня с табличкой и тремя частями дикарей призовёт Химеру на месте. Выбери ровную площадку. Полный разбор боя смотри в разделе «Главное», глава II.</p><p>Название в игре: <b>Химера-дикий</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     36
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ars"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Химера Дикарей",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ars_nouveau:wilden_horn",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/ars_nouveau_wilden_boss"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"archers:royal_longbow"},"title":{"text":"Оружие: Рейнджер"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["archers:royal_longbow","archers:mechanic_shortbow","archers:heavy_crossbow"]}]}}}}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "deeperdarker:heart_of_the_deep",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_deeper_0.png",
+  "title": "{\"text\": \"2. Сердце глубин\"}",
+  "subtitle": "{\"text\": \"Падает со Стража\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"deeperdarker:heart_of_the_deep\" scale=\"2\"></item></column></columns><p>Страж приходит в древних городах на шум. Дерись с ним всем отрядом на открытом месте, стрелы его злят.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -1920
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_deeper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь Сердце глубин",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "deeperdarker:heart_of_the_deep",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/deeperdarker_heart_of_the_deep"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:echo_shard",
+    "count": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"type":"minecraft:smithing_transform","addition":{"item":"irons_spellbooks:arcane_ingot"},"base":{"item":"wizards:wand_frost"},"result":{"count":1,"id":"wizards:wand_netherite_frost"},"template":{"item":"dungeon_saga:storm_orb"}}

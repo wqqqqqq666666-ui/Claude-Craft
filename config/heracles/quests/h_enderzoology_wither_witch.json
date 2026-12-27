@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:wither_rose",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_enderzoology_wither_witch.png",
+  "title": "{\"text\": \"Ведьма-визер\"}",
+  "subtitle": "{\"text\": \"Убей: 3\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"enderzoology:wither_witch\" scale=\"1.75\"></entity></column><column><p>С ней идут чёрные кошки.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     2628
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h6"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Ведьма-визер",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:wither_rose",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "enderzoology:wither_witch"
+   },
+   "amount": 3
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 21
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   }
+  }
+ }
+}

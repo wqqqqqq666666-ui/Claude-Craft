@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:rotten_flesh",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_species_ghoul.png",
+  "title": "{\"text\": \"Упыри\"}",
+  "subtitle": "{\"text\": \"Убей: 6\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"species:ghoul\" scale=\"1.75\"></entity></column><column><p>Глубокие пещеры.</p><p>Название в игре: <b>Гуль</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     2664
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h6"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Упыри",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:rotten_flesh",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "species:ghoul"
+   },
+   "amount": 6
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 21
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

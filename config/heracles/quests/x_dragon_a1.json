@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "iceandfire:pixie_dust",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon_a1.png",
+  "title": "{\"text\": \"4. Пикси\"}",
+  "subtitle": "{\"text\": \"Маленькие воришки\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"iceandfire:pixie_dust\" scale=\"2\"></item></column></columns><p>Деревни пикси в тёмных лесах. Брось рядом торт. В банке пикси даёт пыльцу.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -1676
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dragon"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Подружись с пикси",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "iceandfire:pixie_dust",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "iceandfire:iceandfire/tame_pixie"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cake",
+    "count": 1
+   }
+  }
+ }
+}

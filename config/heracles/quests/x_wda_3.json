@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:shield",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_wda_3.png",
+  "title": "{\"text\": \"4. Колизей\"}",
+  "subtitle": "{\"text\": \"Помни меня\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:shield\" scale=\"2\"></item></column></columns><p>Арена с волнами врагов. Займите центр, спиной друг к другу.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -904
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_wda"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди колизей",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:shield",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeons_arise:find_coliseum"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   }
+  }
+ }
+}

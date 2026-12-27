@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:blue_ice",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_mowzie_2.png",
+  "title": "{\"text\": \"4. Ледочрев\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"mowziesmobs:frostmaw\" scale=\"0.88\"></entity></column><column><p>Снежные равнины и пики. Спит под открытым небом. Полный разбор боя смотри в разделе «Главное», глава II.</p><p>Появляется с этапа II, в новых землях.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -3044
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_mowzie"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Ледочрев",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:blue_ice",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/mowziesmobs_frostmaw"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

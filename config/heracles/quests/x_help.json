@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:knowledge_book",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_help.png",
+  "title": "{\"text\": \"Мелочи, которые помогают\"}",
+  "subtitle": "{\"text\": \"Клавиши и привычки\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>То, что уже стоит в сборке и помогает каждый день.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Большую часть времени экономят именно эти клавиши.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> рецепты под рукой</p><p><font color=\"#F0CD78\">•</font> карту, зум и быстрый бег</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Наведи на вещь: R покажет рецепт, U где она нужна</p><p><b>2.</b> Зажми C: приближение, как в подзорной трубе</p><p><b>3.</b> B сумка, H спальник, K навыки, U книга заданий</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -351,
+     1799
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m00"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:knowledge_book",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

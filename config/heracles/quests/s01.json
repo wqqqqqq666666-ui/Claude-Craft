@@ -1,0 +1,58 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:white_bed",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s01.png",
+  "title": "{\"text\": \"Хороший сон\"}",
+  "subtitle": "{\"text\": \"Не обязателен, но приятен\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Не спать можно сколько угодно, штрафа нет. А вот если поесть горячего и проспать до утра, получишь +2 сердца до вечера.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Спальник запоминает точку возрождения, даже если его потом свернуть.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     2028
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s00"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Понятно",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:white_bed",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:honey_bottle",
+    "count": 2
+   }
+  }
+ }
+}

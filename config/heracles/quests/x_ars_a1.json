@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:source_jar",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ars_a1.png",
+  "title": "{\"text\": \"4. Банка для истока\"}",
+  "subtitle": "{\"text\": \"Хранит магию\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"ars_nouveau:source_jar\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Машинам нужен Исток, это магия в жидком виде. Банка его копит. Делают Исток источники: ставишь рядом, и он превращает рост растений, еду или смерть мобов в магию.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Источник истока ставят рядом: банка сама собирает магию от машин и растений.</p><p>Название в игре: <b>Банка хранения истока</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"ars_nouveau:archwood_slab;ars_nouveau:archwood_slab;ars_nouveau:archwood_slab;minecraft:glass;;minecraft:glass;ars_nouveau:archwood_slab;ars_nouveau:archwood_slab;ars_nouveau:archwood_slab\" r=\"ars_nouveau:source_jar\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -108
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ars"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай банку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ars_nouveau:source_jar",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "ars_nouveau:source_jar"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:source_gem",
+    "count": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:blaze_powder",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/c_pairs.png",
+  "title": "{\"text\": \"Сочетания классов\"}",
+  "subtitle": "{\"text\": \"Шесть пар\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Некоторые классы усиливают друг друга. Сработало: увидишь вспышку и подпись под прицелом.</p><p><font color=\"#F0CD78\">•</font> <b>Раскол</b> (Мечник и Архимаг). Архимаг бьёт врага льдом, за 6 секунд Мечник добивает ударом в полный замах: +15% к этому удару.</p><p><font color=\"#F0CD78\">•</font> <b>Двойной щит</b> (Паладин и Хилер). Хилер лечит раненого, на котором висит щит Паладина: щит крепче на 1 сердце.</p><p><font color=\"#F0CD78\">•</font> <b>Стрела души</b> (Некромант и Лучник). Лучник попадает в проклятого врага: ещё 15% урона стрелы.</p><p><font color=\"#F0CD78\">•</font> <b>Плечом к плечу</b> (Паладин и Мечник). Вокруг Паладина невидимая аура. Мечник бьёт врага, пока стоит в ней: лишний заряд Ярости каждые 4 секунды.</p><p><font color=\"#F0CD78\">•</font> <b>Тёмная звезда</b> (Некромант и Архимаг). Архимаг попадает заклинанием в проклятого врага: ещё 15% силы заклинания.</p><p><font color=\"#F0CD78\">•</font> <b>Лёгкая рука</b> (Хилер и Лучник). Хилер лечит раненого Лучника: лук натягивается на 10% быстрее, 4 секунды.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Напарник должен быть жив и не дальше 48 блоков. У каждого сочетания перерыв от 6 до 12 секунд, на игроках они не работают.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -524
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "c_top"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Запомнил",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:blaze_powder",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

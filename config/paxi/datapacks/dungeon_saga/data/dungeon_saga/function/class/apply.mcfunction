@@ -1,0 +1,14 @@
+execute if entity @s[tag=ds_warrior] run attribute @s minecraft:generic.max_health modifier add dungeon_saga:role 2 add_value
+execute if entity @s[tag=ds_paladin] run attribute @s minecraft:generic.max_health modifier add dungeon_saga:role 6 add_value
+execute if entity @s[tag=ds_paladin] run attribute @s minecraft:generic.attack_damage modifier add dungeon_saga:role -0.15 add_multiplied_base
+execute if entity @s[tag=ds_paladin] run attribute @s minecraft:generic.movement_speed modifier add dungeon_saga:role -0.05 add_multiplied_base
+execute if entity @s[tag=ds_paladin] run attribute @s minecraft:generic.knockback_resistance modifier add dungeon_saga:role 0.3 add_value
+execute if entity @s[tag=ds_priest] run attribute @s minecraft:generic.max_health modifier add dungeon_saga:role -4 add_value
+execute if entity @s[tag=ds_priest] run attribute @s minecraft:generic.attack_damage modifier add dungeon_saga:role -0.25 add_multiplied_base
+execute if entity @s[tag=ds_archer] run attribute @s minecraft:generic.max_health modifier add dungeon_saga:role -4 add_value
+execute if entity @s[tag=ds_archer] run attribute @s minecraft:generic.attack_damage modifier add dungeon_saga:role -0.2 add_multiplied_base
+execute if entity @s[tag=ds_archer] run attribute @s minecraft:generic.movement_speed modifier add dungeon_saga:role 0.05 add_multiplied_base
+execute if entity @s[tag=ds_rogue] run attribute @s minecraft:generic.max_health modifier add dungeon_saga:role -2 add_value
+execute if entity @s[tag=ds_rogue] run attribute @s minecraft:generic.movement_speed modifier add dungeon_saga:role 0.08 add_multiplied_base
+execute if entity @s[tag=ds_mage] run attribute @s minecraft:generic.max_health modifier add dungeon_saga:role -6 add_value
+execute if entity @s[tag=ds_mage] run attribute @s minecraft:generic.attack_damage modifier add dungeon_saga:role -0.25 add_multiplied_base

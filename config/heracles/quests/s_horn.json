@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:goat_horn",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_horn.png",
+  "title": "{\"text\": \"Самый громкий\"}",
+  "subtitle": "{\"text\": \"Упрямый козёл\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>В горах живут козы, которые бодают всё подряд. Встань перед камнем или деревом: коза промахнётся и уронит рог. Дуй в него перед боем с боссом.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:goat_horn\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -181,
+     -316
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь козий рог",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:goat_horn",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_goat_horn"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:whoopee_cushion",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:way_stone",
+    "count": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeonsdelight:monster_pot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_monster_2.png",
+  "title": "{\"text\": \"3. Монстров котёл\"}",
+  "subtitle": "{\"text\": \"Страшно вкусно\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"dungeonsdelight:monster_pot\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>В обычном котелке чудовищ не сварить.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Ставится над подземельной плитой или костром душ.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:spider_eye;minecraft:bone;minecraft:spider_eye;dungeonsdelight:stained_scrap;farmersdelight:cooking_pot;dungeonsdelight:stained_scrap;dungeonsdelight:stained_scrap;dungeonsdelight:stained_scrap;dungeonsdelight:stained_scrap\" r=\"dungeonsdelight:monster_pot\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1028
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_monster"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Поставь монстров котёл",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeonsdelight:monster_pot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeonsdelight:main/place_monster_pot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

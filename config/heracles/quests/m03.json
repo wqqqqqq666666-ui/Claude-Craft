@@ -1,0 +1,82 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:campfire",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m03.png",
+  "title": "{\"text\": \"Первый лагерь\"}",
+  "subtitle": "{\"text\": \"Пока не стемнело\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Поставь костёр. В 10 блоках от огня ты понемногу лечишься, враги бьют слабее, а ночная охота тебя не найдёт.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Гриль и плита тоже считаются огнём.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -181,
+     -982
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m02"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Поставь костёр",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:campfire",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:camp/first"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:potato",
+    "count": 8
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:beef",
+    "count": 4
+   }
+  },
+  "r2": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:team_pot",
+    "count": 1
+   }
+  },
+  "r3": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:water_bucket",
+    "count": 1
+   }
+  }
+ }
+}

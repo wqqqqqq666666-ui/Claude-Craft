@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"paladins:diamond_great_hammer"},"title":{"text":"Оружие: Крестоносец"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["paladins:diamond_great_hammer","paladins:diamond_mace"]}]}}}}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:campfire",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_pillage_0.png",
+  "title": "{\"text\": \"1. Лагерь у костра\"}",
+  "subtitle": "{\"text\": \"Песня у огня\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:campfire\" scale=\"2\"></item></column></columns><p>Возьми их врасплох на рассвете.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     228
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_pillage"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди лагерь разбойников",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:campfire",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "takesapillage:pillager_camp"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:arrow",
+    "count": 32
+   }
+  }
+ }
+}

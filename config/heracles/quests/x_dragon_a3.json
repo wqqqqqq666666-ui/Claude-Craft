@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "iceandfire:dragonbone_sword",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon_a3.png",
+  "title": "{\"text\": \"9. Кость и чешуя\"}",
+  "subtitle": "{\"text\": \"Оружие из дракона\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"iceandfire:dragonbone_sword\" scale=\"2\"></item></column></columns><p>Разбирай тушу правой кнопкой: кости, чешуя, кровь в пустые бутылки, сердце. Ничего не бросай.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"iceandfire:dragonbone;;;iceandfire:dragonbone;;;iceandfire:witherbone;;\" r=\"iceandfire:dragonbone_sword\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1568
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dragon"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай оружие из драконьей кости",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "iceandfire:dragonbone_sword",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "iceandfire:iceandfire/dragonbone_tool"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

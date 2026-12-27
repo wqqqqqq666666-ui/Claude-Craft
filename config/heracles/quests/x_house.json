@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "supplementaries:sconce",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_house.png",
+  "title": "{\"text\": \"Дом мечты\"}",
+  "subtitle": "{\"text\": \"Мебель, свет, механизмы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Мебель, свет и мелкие механизмы.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Просто красивый дом. Силы не даёт.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> уютную базу</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Выбери материал и сделай верстак мода</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -351,
+     1491
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m02"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "supplementaries:sconce",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

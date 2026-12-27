@@ -1,0 +1,1 @@
+{"criteria": {"k": {"trigger": "minecraft:impossible"}}, "parent": "dungeon_saga:root", "display": {"icon": {"id": "minecraft:wither_skeleton_skull"}, "title": {"translate": "entity.rottencreatures.dead_beard"}, "description": "", "show_toast": false, "announce_to_chat": false, "hidden": true}}

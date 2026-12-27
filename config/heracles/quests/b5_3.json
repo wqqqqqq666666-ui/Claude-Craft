@@ -1,0 +1,78 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:tenacious_petal",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/b5_3.png",
+  "title": "{\"text\": \"Лунное чудовище\"}",
+  "subtitle": "{\"text\": \"Босс\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"eternal_starlight:lunar_monstrosity\" scale=\"0.88\"></entity></column><column><h2><font color=\"#F3D27A\">Что делать по шагам</font></h2><p><font color=\"#F0CD78\">•</font> 1. Нажми слева кнопку «Поставить метку». На миникарте появится золотой значок</p><p><font color=\"#F0CD78\">•</font> 2. Иди к значку. Далеко? Камень пути перенесёт прямо к метке</p><p><font color=\"#F0CD78\">•</font> 3. Дойди до босса всем отрядом. Вокруг него загорится круг: заходите внутрь, есть 20 секунд</p><p><font color=\"#F0CD78\">•</font> 4. Победите. Трофеи придут каждому прямо в сумку</p><p><font color=\"#F0CD78\">•</font> 5. Вернись в это задание и забери награду</p><h2><font color=\"#F3D27A\">Где бой</font></h2><p>Глубина Проклятого сада.</p><h2><font color=\"#F3D27A\">Подготовка: Проклятый сад</font></h2><p>Ищущее око в одной руке, лианы в другой: око покажет дорогу.</p><p><b>Нужно:</b> Найди Проклятый сад</p><h2><font color=\"#F3D27A\">Как победить</font></h2><p><font color=\"#F0CD78\">•</font> Ядовитый дым: уходи с наветренной стороны</p><p><font color=\"#F0CD78\">•</font> Лианы хватают, руби их сразу</p><p><font color=\"#F0CD78\">•</font> Огонь останавливает его лечение</p></column></columns><h2><font color=\"#F3D27A\">Трофеи каждому рядом</font></h2><columns template=\"1.0\"><column><item item=\"eternal_starlight:tenacious_petal\" scale=\"2\"></item></column></columns><p>Цепкий лепесток</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Мод: Eternal Starlight. Босс приходит один раз: после победы он больше не появится, награду забери здесь.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -181,
+     130
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m50"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Лунное чудовище",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:tenacious_petal",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/eternal_starlight_lunar_monstrosity"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 19
+  },
+  "r1": {
+   "type": "heracles:loottable",
+   "title": "Трофеи",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chest",
+     "count": 1
+    }
+   },
+   "loot_table": "dungeon_saga:chest/bonus"
+  },
+  "r2": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 16
+   }
+  }
+ }
+}

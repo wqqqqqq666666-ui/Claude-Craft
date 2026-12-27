@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "farmersdelight:beef_stew",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_kitchen_a3.png",
+  "title": "{\"text\": \"6. Сытость надолго\"}",
+  "subtitle": "{\"text\": \"Для долгого боя\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"farmersdelight:beef_stew\" scale=\"2\"></item></column></columns><p>Супы и вторые блюда из кухонного котелка держат сытость до пяти минут. Ешь перед боссом.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     720
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_kitchen"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Съешь сытное блюдо",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "farmersdelight:beef_stew",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "farmersdelight:main/eat_nourishing_food"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

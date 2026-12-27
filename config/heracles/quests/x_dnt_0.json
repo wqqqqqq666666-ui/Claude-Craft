@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:barrel",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dnt_0.png",
+  "title": "{\"text\": \"1. Таверна\"}",
+  "subtitle": "{\"text\": \"Гавань путника\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:barrel\" scale=\"2\"></item></column></columns><p>Можно поесть, поспать и поторговать. Врагов нет.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -596
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dnt"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди таверну",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:barrel",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "nova_structures:adventure/find_tavern"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bread",
+    "count": 12
+   }
+  }
+ }
+}

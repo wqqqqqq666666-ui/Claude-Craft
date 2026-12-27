@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "camping:multitool",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_camp_2.png",
+  "title": "{\"text\": \"3. Мультитул\"}",
+  "subtitle": "{\"text\": \"Поверни блок\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"camping:multitool\" scale=\"2\"></item></column></columns><p>Поворачивает стоящие блоки: печи, сундуки, мебель. С приседанием крутит в другую сторону.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";;minecraft:iron_nugget;;minecraft:red_dye;;minecraft:iron_nugget;;\" r=\"camping:multitool\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1300
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_camp"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай мультитул",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "camping:multitool",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "camping:main/get_a_multitool"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_nugget",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_fangs_n_claws_goblin.png",
+  "title": "{\"text\": \"Гоблины\"}",
+  "subtitle": "{\"text\": \"Убей: 10\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"fangs_n_claws:goblin\" scale=\"2.19\"></entity></column><column><p>Ночью бегают стаями.</p><p>Название в игре: <b>Goblin</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1416
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h0"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Гоблины",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:gold_nugget",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "fangs_n_claws:goblin"
+   },
+   "amount": 10
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 4
+   }
+  }
+ }
+}

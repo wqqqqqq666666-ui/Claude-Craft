@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "deeperdarker:reinforced_echo_shard",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_deeper_a2.png",
+  "title": "{\"text\": \"7. Усиленный осколок\"}",
+  "subtitle": "{\"text\": \"Броня хранителя\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"deeperdarker:reinforced_echo_shard\" scale=\"2\"></item></column></columns><p>Идёт на броню хранителя. Она крепкая, но наш комплект V ступени её обгоняет.</p><p>Название в игре: <b>Укреплённый эхо-осколок</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:phantom_membrane;deeperdarker:warden_carapace;minecraft:phantom_membrane;deeperdarker:warden_carapace;minecraft:echo_shard;deeperdarker:warden_carapace;minecraft:phantom_membrane;deeperdarker:warden_carapace;minecraft:phantom_membrane\" r=\"deeperdarker:reinforced_echo_shard\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1812
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_deeper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Усиль осколок эха",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "deeperdarker:reinforced_echo_shard",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "deeperdarker:main/obtain_reinforced_echo_shard"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

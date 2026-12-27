@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "netherdepthsupgrade:lava_fishing_rod",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_lava_0.png",
+  "title": "{\"text\": \"1. Лавовая удочка\"}",
+  "subtitle": "{\"text\": \"Не горит\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"netherdepthsupgrade:lava_fishing_rod\" scale=\"2\"></item></column></columns><p>Обычная сгорит сразу.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";minecraft:netherite_scrap;minecraft:blaze_rod;minecraft:netherite_scrap;minecraft:blaze_rod;minecraft:chain;minecraft:blaze_rod;;minecraft:chain\" r=\"netherdepthsupgrade:lava_fishing_rod\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1260
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_lava"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай лавовую удочку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "netherdepthsupgrade:lava_fishing_rod",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "netherdepthsupgrade:main/craft_lava_fishing_rod"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

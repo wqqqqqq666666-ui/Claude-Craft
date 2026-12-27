@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "friendsandfoes:wildfire_crown_fragment",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_friends.png",
+  "title": "{\"text\": \"Friends and Foes\"}",
+  "subtitle": "{\"text\": \"Инферно и крипы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Мобы, которых не взяли в обычную игру: медный голем, глыбоед, Инферно.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Големы помогают в быту, Инферно даёт щит и сферу.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> помощников для базы</p><p><font color=\"#F0CD78\">•</font> щит Инферно</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Собери медного голема</p><p><b>2.</b> В Незер за Инферно иди с огнестойкостью</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     -1197
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m2b"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "friendsandfoes:wildfire_crown_fragment",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

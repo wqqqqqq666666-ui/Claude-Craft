@@ -1,0 +1,157 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "cataclysm:ignitium_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/y_head.png",
+  "title": "{\"text\": \"Венец мифа\"}",
+  "subtitle": "{\"text\": \"Шлем: 7 деталей\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Собери все детали. Они засчитываются, как только попадут в сумку.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"cataclysm:ignitium_ingot;dungeon_saga:myth_spark;bosses_of_mass_destruction:void_thorn;irons_spellbooks:divine_soulshard;dungeon_saga:warrior_legend_head;aether:enchanted_gravitite;legendary_monsters:frozen_rune;bosses_of_mass_destruction:ancient_anima;illagerinvasion:platinum_sheet\" r=\"dungeon_saga:warrior_myth_head\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><font color=\"#F0CD78\">•</font> <b>Игнитовый слиток</b>: Игнис, глава V</p><p><font color=\"#F0CD78\">•</font> <b>Терновник пустоты</b>: Цветок пустоты, глава III</p><p><font color=\"#F0CD78\">•</font> <b>Осколок души</b>: Эхо Тироса, глава V</p><p><font color=\"#F0CD78\">•</font> <b>Зачарованный гравитит</b>: Эфир: гравитит на Алтаре</p><p><font color=\"#F0CD78\">•</font> <b>Ледяная руна</b>: Ледяной голем, глава I</p><p><font color=\"#F0CD78\">•</font> <b>Древняя душа</b>: Ночной лич, глава II</p><p><font color=\"#F0CD78\">•</font> <b>Платиновый лист</b>: Платина с иллагеров</p><p>На картинке вещь Мечника. Ты кладёшь в центр свою.</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -357,
+     302
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m55"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Игнитовый слиток",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "cataclysm:ignitium_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/cataclysm_ignitium_ingot"
+   ]
+  },
+  "t1": {
+   "type": "heracles:advancement",
+   "title": "Терновник пустоты",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "bosses_of_mass_destruction:void_thorn",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/bosses_of_mass_destruction_void_thorn"
+   ]
+  },
+  "t2": {
+   "type": "heracles:advancement",
+   "title": "Осколок души",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:divine_soulshard",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/irons_spellbooks_divine_soulshard"
+   ]
+  },
+  "t3": {
+   "type": "heracles:advancement",
+   "title": "Зачарованный гравитит",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aether:enchanted_gravitite",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/aether_enchanted_gravitite"
+   ]
+  },
+  "t4": {
+   "type": "heracles:advancement",
+   "title": "Ледяная руна",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "legendary_monsters:frozen_rune",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/legendary_monsters_frozen_rune"
+   ]
+  },
+  "t5": {
+   "type": "heracles:advancement",
+   "title": "Древняя душа",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "bosses_of_mass_destruction:ancient_anima",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/bosses_of_mass_destruction_ancient_anima"
+   ]
+  },
+  "t6": {
+   "type": "heracles:advancement",
+   "title": "Платиновый лист",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "illagerinvasion:platinum_sheet",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/illagerinvasion_platinum_sheet"
+   ]
+  },
+  "t7": {
+   "type": "heracles:advancement",
+   "title": "Искра мифа",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:myth_spark",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/spark"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

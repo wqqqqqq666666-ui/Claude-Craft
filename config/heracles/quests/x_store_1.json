@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_store_1.png",
+  "title": "{\"text\": \"2. Больше места\"}",
+  "subtitle": "{\"text\": \"Улучшение на месте\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"sophisticatedstorage:basic_to_iron_tier_upgrade\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Не надо ломать и перекладывать.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Примени к стоящему сундуку. Вещи останутся внутри.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:lever;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot\" r=\"sophisticatedstorage:basic_to_iron_tier_upgrade\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1400
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_store"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай улучшение вместимости",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/sophisticatedstorage_basic_to_iron_tier_upgrade"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 8
+   }
+  }
+ }
+}

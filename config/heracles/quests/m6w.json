@@ -1,0 +1,69 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bell",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m6w.png",
+  "title": "{\"text\": \"Перед боем\"}",
+  "subtitle": "{\"text\": \"Проверь отряд\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Все боссы главы побеждены, и финальный проснулся. Он поднимет уровень мира: дальше откроются новые боссы, подземелья и мобы посильнее.</p><p><font color=\"#F0CD78\">•</font> Все поели из одного котла</p><p><font color=\"#F0CD78\">•</font> У каждого есть еда, щит или дистанция</p><p><font color=\"#F0CD78\">•</font> Договорились, кто держит босса, а кто лечит</p><h2><font color=\"#F3D27A\">Круг вокруг босса</font></h2><p><font color=\"#F0CD78\">•</font> Вокруг босса светящаяся стена и купол. У обычного босса радиус от 34 до 58 блоков, у летающего 76, у дракона Края 110</p><p><font color=\"#F0CD78\">•</font> Круг ждёт отряд до 20 секунд, потом закрывается. Опоздавшие не войдут</p><p><font color=\"#F0CD78\">•</font> Чем больше вас вошло, тем крепче босс</p><p><font color=\"#F0CD78\">•</font> Наружу стена не пустит. Хочешь выйти из боя: присядь и шагни сквозь стену. Вернуться в этот бой нельзя</p><p><font color=\"#F0CD78\">•</font> Погибший в круг не вернётся. Его вещи лежат снаружи</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Упавшего можно поднять за две минуты: подойди и удерживай взаимодействие.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -181,
+     546
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "b6_0",
+  "b6_1",
+  "b6_2",
+  "b6_3",
+  "b6_4"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Готовы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:bell",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cooked_beef",
+    "count": 16
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:torch",
+    "count": 32
+   }
+  }
+ }
+}

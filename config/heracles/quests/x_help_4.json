@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "explorerscompass:explorerscompass",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_help_4.png",
+  "title": "{\"text\": \"5. Компас исследователя\"}",
+  "subtitle": "{\"text\": \"Искать постройки\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"explorerscompass:explorerscompass\" scale=\"2\"></item></column></columns><p>Правая кнопка: список всех построек. Кнопка «Поставить метку» в заданиях делает то же для боссов.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:cobweb;minecraft:cracked_stone_bricks;minecraft:cobweb;minecraft:cracked_stone_bricks;minecraft:compass;minecraft:cracked_stone_bricks;minecraft:cobweb;minecraft:cracked_stone_bricks;minecraft:cobweb\" r=\"explorerscompass:explorerscompass\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1916
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_help"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Получи компас",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "explorerscompass:explorerscompass",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/explorerscompass_explorerscompass"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

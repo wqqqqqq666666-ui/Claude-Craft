@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"paladins:iron_mace"},"title":{"text":"Оружие: Паладин"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["paladins:iron_mace","paladins:iron_great_hammer"]}]}}}}

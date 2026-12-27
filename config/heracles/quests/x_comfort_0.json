@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "sophisticatedbackpacks:backpack",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_comfort_0.png",
+  "title": "{\"text\": \"1. Рюкзак\"}",
+  "subtitle": "{\"text\": \"Место для добычи\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"sophisticatedbackpacks:backpack\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Место кончается в первом же данже. Рюкзак носят на спине.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Улучшается железом, золотом и алмазами. Есть магнит, фильтр и кормёжка.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:string;minecraft:leather;minecraft:string;minecraft:string;minecraft:chest;minecraft:string;minecraft:leather;minecraft:leather;minecraft:leather\" r=\"sophisticatedbackpacks:backpack\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     856
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_comfort"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай рюкзак",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "sophisticatedbackpacks:backpack",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/sophisticatedbackpacks_backpack"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:leather",
+    "count": 8
+   }
+  }
+ }
+}

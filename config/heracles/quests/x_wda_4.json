@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:crossbow",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_wda_4.png",
+  "title": "{\"text\": \"5. Форт иллагеров\"}",
+  "subtitle": "{\"text\": \"Штурм\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:crossbow\" scale=\"2\"></item></column></columns><p>Заходи ночью через стену, а не через ворота.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -868
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_wda"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди форт иллагеров",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:crossbow",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeons_arise:find_illager_fort"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   }
+  }
+ }
+}

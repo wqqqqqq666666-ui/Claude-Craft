@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apothic_enchanting:seashelf",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ench_3.png",
+  "title": "{\"text\": \"4. Морская полка\"}",
+  "subtitle": "{\"text\": \"Больше Арканы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apothic_enchanting:seashelf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Когда хочешь три чары сразу, а не одну сильную.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Больше чар за раз.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:prismarine_bricks;minecraft:prismarine_bricks;minecraft:prismarine_bricks;minecraft:potion;minecraft:bookshelf;minecraft:pufferfish;minecraft:prismarine_bricks;minecraft:prismarine_bricks;minecraft:prismarine_bricks\" r=\"apothic_enchanting:seashelf\"></recipe><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Бутылка здесь: простая вода, набери в любом озере.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     752
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ench"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай морскую полку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "apothic_enchanting:seashelf",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "apothic_enchanting:seashelf"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

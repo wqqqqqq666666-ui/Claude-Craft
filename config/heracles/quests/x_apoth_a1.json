@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apotheosis:gem",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_apoth_a1.png",
+  "title": "{\"text\": \"3. Самоцвет\"}",
+  "subtitle": "{\"text\": \"Вставь в гнездо\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apotheosis:gem\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Самоцвет добавляет силу вещи с гнездом. В подсказке камня написано, куда он подходит и что даст в броне и в оружии. Класть на кузнечный стол: вещь и камень рядом.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Лежат в сундуках и падают с вожаков. Вставь в вещь с гнездом на кузнечном столе.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     172
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_apoth"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди самоцвет",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "apotheosis:gem",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/apotheosis_gem"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

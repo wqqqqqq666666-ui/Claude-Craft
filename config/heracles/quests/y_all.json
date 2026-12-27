@@ -1,0 +1,69 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:mage_myth_head",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/y_all.png",
+  "title": "{\"text\": \"Стань мифом\"}",
+  "subtitle": "{\"text\": \"Весь комплект V\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Надень все четыре части. Теперь у тебя есть сила, о которой знают боги: пора к ним.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Клавиша V: миф твоего класса. Клавиша ё: рывок или взлёт.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -357,
+     374
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "y_head",
+  "y_chest",
+  "y_legs",
+  "y_feet"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Надень полный комплект V",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:mage_myth_head",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/5"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 40
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_block",
+    "count": 1
+   }
+  }
+ }
+}

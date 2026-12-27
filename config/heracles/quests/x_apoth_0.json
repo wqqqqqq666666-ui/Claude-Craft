@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apotheosis:salvaging_table",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_apoth_0.png",
+  "title": "{\"text\": \"2. Разбор добычи\"}",
+  "subtitle": "{\"text\": \"Из хлама в пользу\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apotheosis:salvaging_table\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Хлам превращается в пыль и материалы. Из них огранка и перековка.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Лишние редкие вещи разбираются на материалы. Простую броню и оружие можно разобрать и без стола: возьми вещь в руку, присядь и дважды нажми правой кнопкой по верстаку. Вернётся до четверти материала.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:copper_ingot;minecraft:copper_ingot;minecraft:copper_ingot;minecraft:iron_pickaxe;minecraft:smithing_table;minecraft:iron_axe;apotheosis:gem_dust;minecraft:lava_bucket;apotheosis:gem_dust\" r=\"apotheosis:salvaging_table\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     136
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_apoth"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай стол утилизации",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "apotheosis:salvaging_table",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/apotheosis_salvaging_table"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

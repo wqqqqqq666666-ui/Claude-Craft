@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "legendary_monsters:eye_of_moss",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_legend.png",
+  "title": "{\"text\": \"Legendary Monsters\"}",
+  "subtitle": "{\"text\": \"Храмы и стражи\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Большие храмы, в каждом один страж. Страж спит, пока ты не войдёшь.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Почти каждый страж открывает следующую ступень брони или даёт трофей для оружия.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> сферы бури и сердца легенды</p><p><font color=\"#F0CD78\">•</font> кристалл природы, который лечит за убийства</p><p><font color=\"#F0CD78\">•</font> именное оружие стражей</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Нажми «Поставить метку» в задании</p><p><b>2.</b> Дойди до храма и разбей лагерь рядом</p><p><b>3.</b> Очи нужны только для последнего босса, раньше их не трать</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     -2781
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m06"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "legendary_monsters:eye_of_moss",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

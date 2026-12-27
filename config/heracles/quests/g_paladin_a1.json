@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "paladins:paladin_armor_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_paladin_a1.png",
+  "title": "{\"text\": \"Паладин\"}",
+  "subtitle": "{\"text\": \"Броня, ступень I\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"paladins:paladin_armor_head\" scale=\"2\"></item></column><column><item item=\"paladins:paladin_armor_chest\" scale=\"2\"></item></column><column><item item=\"paladins:paladin_armor_legs\" scale=\"2\"></item></column><column><item item=\"paladins:paladin_armor_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Шлем</font></h2><recipe k=\"craft\" g=\"minecraft:iron_ingot;minecraft:copper_ingot;minecraft:iron_ingot;minecraft:iron_ingot;;minecraft:iron_ingot;;;\" r=\"paladins:paladin_armor_head\"></recipe><h2><font color=\"#F3D27A\">Нагрудник</font></h2><recipe k=\"craft\" g=\"minecraft:iron_ingot;;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:copper_ingot;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot\" r=\"paladins:paladin_armor_chest\"></recipe><h2><font color=\"#F3D27A\">Поножи</font></h2><recipe k=\"craft\" g=\"minecraft:copper_ingot;minecraft:copper_ingot;minecraft:copper_ingot;minecraft:iron_ingot;;minecraft:iron_ingot;minecraft:iron_ingot;;minecraft:iron_ingot\" r=\"paladins:paladin_armor_legs\"></recipe><h2><font color=\"#F3D27A\">Сапоги</font></h2><recipe k=\"craft\" g=\"minecraft:iron_ingot;;minecraft:iron_ingot;minecraft:copper_ingot;;minecraft:copper_ingot;;;\" r=\"paladins:paladin_armor_feet\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Материалы есть с первого дня.</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +1 сердце, отбрасывает слабее на 10%</p><p><b>4 части.</b> Энергия. Блок щитом даёт заряд, до 5. С полной Энергией удар сильнее на 25%.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -238
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_paladin"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "paladins:paladin_armor_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/paladin_a1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+   }
+  }
+ }
+}

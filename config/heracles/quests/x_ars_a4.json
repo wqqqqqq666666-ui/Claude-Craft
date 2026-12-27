@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:starbuncle_charm",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ars_a4.png",
+  "title": "{\"text\": \"8. Помощник Звёздоух\"}",
+  "subtitle": "{\"text\": \"Носит вещи за тебя\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"ars_nouveau:starbuncle_charm\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Разбирает добычу за тебя: берёт из одного сундука, кладёт в другой.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Брось дикому Звёздоуху золотой самородок: он исчезнет и оставит талисман. Поставь его на землю, и помощник начнёт разносить вещи между сундуками.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -36
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ars"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Получи талисман Звёздоуха",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ars_nouveau:starbuncle_charm",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "ars_nouveau:starby_charm"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_nugget",
+    "count": 16
+   }
+  }
+ }
+}

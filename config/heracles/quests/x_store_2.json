@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "sophisticatedstorage:controller",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_store_2.png",
+  "title": "{\"text\": \"3. Контроллер\"}",
+  "subtitle": "{\"text\": \"Один склад на всех\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"sophisticatedstorage:controller\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Бросил всё в одно место, и оно само разошлось.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Кидай добычу в него, он сам разложит по соседним сундукам.</p><p>Название в игре: <b>Складской контроллер</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:stone;minecraft:comparator;minecraft:stone;minecraft:oak_planks;sophisticatedstorage:chest;minecraft:oak_planks;minecraft:stone;minecraft:comparator;minecraft:stone\" r=\"sophisticatedstorage:controller\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1436
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_store"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай контроллер",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "sophisticatedstorage:controller",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/sophisticatedstorage_controller"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

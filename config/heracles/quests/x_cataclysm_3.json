@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:chiseled_sandstone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_cataclysm_3.png",
+  "title": "{\"text\": \"5. Древние Останки\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"cataclysm:ancient_remnant\" scale=\"0.54\"></entity></column><column><p>Покажи спящему боссу Ожерелье пустыни. Полный разбор боя смотри в разделе «Главное», глава IV.</p><p>Название в игре: <b>Тень древности</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2420
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_cataclysm"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Древние Останки",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chiseled_sandstone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/cataclysm_ancient_remnant"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

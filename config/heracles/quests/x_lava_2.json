@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "netherdepthsupgrade:wet_lava_sponge",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_lava_2.png",
+  "title": "{\"text\": \"3. Лавовая губка\"}",
+  "subtitle": "{\"text\": \"Пьёт лаву\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"netherdepthsupgrade:wet_lava_sponge\" scale=\"2\"></item></column></columns><p>Осушает лаву вокруг, как обычная воду. Очень помогает на аренах.</p><p>Название в игре: <b>Мокрая лавовая губка</b></p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1224
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_lava"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Достань мокрую лавовую губку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "netherdepthsupgrade:wet_lava_sponge",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "netherdepthsupgrade:main/get_wet_lava_sponge"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

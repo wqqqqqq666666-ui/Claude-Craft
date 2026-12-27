@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:stone_pickaxe",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aether_3.png",
+  "title": "{\"text\": \"8. Слайдер\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"aether:slider\" scale=\"1.75\"></entity></column><column><p>Бронзовый данж внутри островов Эфира. Ищи вход из резного камня. Полный разбор боя смотри в разделе «Главное», глава III.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2472
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Слайдер",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:stone_pickaxe",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/aether_slider"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

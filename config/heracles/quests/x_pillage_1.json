@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:saddle",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_pillage_1.png",
+  "title": "{\"text\": \"2. Выбит из седла\"}",
+  "subtitle": "{\"text\": \"Легионер верхом\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:saddle\" scale=\"2\"></item></column></columns><p>Щит спереди крепкий: стреляй сбоку.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     228
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_pillage"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Убей легионера, пока он в седле",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:saddle",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "takesapillage:unhorsed"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 12
+   }
+  }
+ }
+}

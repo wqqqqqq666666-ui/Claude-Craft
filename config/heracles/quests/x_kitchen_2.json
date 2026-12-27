@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:team_pot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_kitchen_2.png",
+  "title": "{\"text\": \"7. Командная похлёбка\"}",
+  "subtitle": "{\"text\": \"Одна на весь отряд\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"dungeon_saga:team_pot\" scale=\"2\"></item></column></columns><p>Походный котелок на костёр, ведро воды и 3-6 продуктов. Подпись над котелком подскажет, что делать дальше и когда готово. Черпай миской: каждому по две порции.</p><p>Мясо усиливает удар, рыба укрепляет кожу, овощи дают сердца, грибы ночное зрение, сладкое скорость. Четыре разных вкуса дают ещё и удачу.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";minecraft:wooden_shovel;;minecraft:iron_ingot;;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot\" r=\"dungeon_saga:team_pot\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     756
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_kitchen"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Съешь командную похлёбку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:team_pot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:camp/pot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bowl",
+    "count": 4
+   }
+  }
+ }
+}

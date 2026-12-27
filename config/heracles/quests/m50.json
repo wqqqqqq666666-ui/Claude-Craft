@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:myth_spark",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m50.png",
+  "title": "{\"text\": \"Глава V. Искры мифа\"}",
+  "subtitle": "{\"text\": \"Этап V. Последние детали\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Четыре искры горят внутри четырёх боссов: Дух солнца, Эхо Тироса, Игнис и Маледиктус. Остальные отдают последние детали.</p><p><font color=\"#F0CD78\">•</font> Одна искра идёт на одну часть брони</p><p><font color=\"#F0CD78\">•</font> После Маледиктуса ты выкуешь броню V ступени, и только потом начнутся самые тяжёлые бои</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -351,
+     49
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m4b"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Этап V",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:myth_spark",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:level/4"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 4
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+   }
+  }
+ }
+}

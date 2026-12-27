@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aquamirae:shell_horn",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aqua_a0.png",
+  "title": "{\"text\": \"2. Горн-ракушка\"}",
+  "subtitle": "{\"text\": \"Зовёт Корнелию\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"aquamirae:shell_horn\" scale=\"2\"></item></column></columns><p>Его дают в награду за открытие главы II. Не дуй в него, пока отряд не готов.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2076
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aqua"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь Горн-ракушку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aquamirae:shell_horn",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "aquamirae:adventure/obtain_shell_horn"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:obsidian",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_nether_0.png",
+  "title": "{\"text\": \"1. Портал\"}",
+  "subtitle": "{\"text\": \"Первый шаг\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:obsidian\" scale=\"2\"></item></column></columns><p>Возьми блоки, лук, золотой шлем и обсидиан на обратную дорогу. У портала сразу поставь лагерь.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1432
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_nether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Войди в Незер",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:obsidian",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "bygonenether:root"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_helmet",
+    "count": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:skeleton_skull",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_grave_0.png",
+  "title": "{\"text\": \"1. Старые могилы\"}",
+  "subtitle": "{\"text\": \"Кладбища\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:skeleton_skull\" scale=\"2\"></item></column></columns><p>Днём там тише. Склеп прячется под деревней мёртвых.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1460
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_grave"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди кладбище, склеп или дом с призраками",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:skeleton_skull",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/graveyard_medium_graveyard"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bone_meal",
+    "count": 32
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "wizards:wizard_robe_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_mage_a1.png",
+  "title": "{\"text\": \"Ученик\"}",
+  "subtitle": "{\"text\": \"Броня, ступень I\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"wizards:wizard_robe_head\" scale=\"2\"></item></column><column><item item=\"wizards:wizard_robe_chest\" scale=\"2\"></item></column><column><item item=\"wizards:wizard_robe_legs\" scale=\"2\"></item></column><column><item item=\"wizards:wizard_robe_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Голова</font></h2><recipe k=\"craft\" g=\";;minecraft:white_wool;;minecraft:white_wool;;minecraft:white_wool;minecraft:lapis_lazuli;minecraft:white_wool\" r=\"wizards:wizard_robe_head\"></recipe><h2><font color=\"#F3D27A\">Верх</font></h2><recipe k=\"craft\" g=\"minecraft:lapis_lazuli;;minecraft:lapis_lazuli;minecraft:white_wool;minecraft:lapis_lazuli;minecraft:white_wool;minecraft:white_wool;minecraft:white_wool;minecraft:white_wool\" r=\"wizards:wizard_robe_chest\"></recipe><h2><font color=\"#F3D27A\">Штаны</font></h2><recipe k=\"craft\" g=\"minecraft:lapis_lazuli;minecraft:lapis_lazuli;minecraft:lapis_lazuli;minecraft:white_wool;;minecraft:white_wool;minecraft:white_wool;;minecraft:white_wool\" r=\"wizards:wizard_robe_legs\"></recipe><h2><font color=\"#F3D27A\">Обувь</font></h2><recipe k=\"craft\" g=\"minecraft:lapis_lazuli;;minecraft:lapis_lazuli;minecraft:white_wool;;minecraft:white_wool;;;\" r=\"wizards:wizard_robe_feet\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Материалы есть с первого дня.</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +10% силы магии, заклинания чуть быстрее</p><p><b>4 части.</b> Резонанс. Ударь двумя разными стихиями подряд, и следующее заклинание сильнее на 20%.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -238
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_mage"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "wizards:wizard_robe_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/mage_a1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+   }
+  }
+ }
+}

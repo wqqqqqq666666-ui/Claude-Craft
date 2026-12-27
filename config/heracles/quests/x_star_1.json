@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:seeking_eye",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_star_1.png",
+  "title": "{\"text\": \"2. Мир звёзд\"}",
+  "subtitle": "{\"text\": \"Портал\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"eternal_starlight:seeking_eye\" scale=\"2\"></item></column></columns><p>Примени Сферу пророчества на рамку портала.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2128
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_star"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Войди в мир Звездопада",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:seeking_eye",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:dim/eternal_starlight_starlight"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:seeking_eye",
+    "count": 3
+   }
+  }
+ }
+}

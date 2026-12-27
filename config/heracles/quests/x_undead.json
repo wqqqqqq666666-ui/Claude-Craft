@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "undead_unleashed:knight_sword",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_undead.png",
+  "title": "{\"text\": \"Ночные охотники\"}",
+  "subtitle": "{\"text\": \"Hominid, Undead Unleashed, Rotten Creatures\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Три мода про ночь: вампиры, рыцари ужаса и гниющие.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Они делают ночь опасной. Зато с них падают части для вещей, которые днём не найти.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> материалы с нежити</p><p><font color=\"#F0CD78\">•</font> бой с вампиром</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Ночуй у костра</p><p><b>2.</b> Дерись спиной к огню</p><p><b>3.</b> Вампира ищи с отрядом</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     -753
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m02"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "undead_unleashed:knight_sword",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

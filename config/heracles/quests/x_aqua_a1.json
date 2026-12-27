@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aquamirae:pirate_pouch",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aqua_a1.png",
+  "title": "{\"text\": \"3. Пиратский мешочек\"}",
+  "subtitle": "{\"text\": \"Чужое добро\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"aquamirae:pirate_pouch\" scale=\"2\"></item></column></columns><p>Открой правой кнопкой: внутри случайная добыча.</p><p>Название в игре: <b>Пиратский мешок</b></p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2040
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aqua"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди пиратский мешочек",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aquamirae:pirate_pouch",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "aquamirae:adventure/obtain_pirate_pouch"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

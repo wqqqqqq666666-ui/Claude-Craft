@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "graveyard:corruption",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_grave_a0.png",
+  "title": "{\"text\": \"2. Порча\"}",
+  "subtitle": "{\"text\": \"Корень зла\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"graveyard:corruption\" scale=\"2\"></item></column></columns><p>Падает с кладбищенских мобов и лежит в могилах. Из неё делают тёмное железо.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1460
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_grave"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь порчу",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "graveyard:corruption",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "graveyard:graveyard/corruption"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

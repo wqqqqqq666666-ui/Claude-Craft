@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "arsenal:unique_claymore_1",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arsenal_2.png",
+  "title": "{\"text\": \"3. Уникальное оружие\"}",
+  "subtitle": "{\"text\": \"Только из сундуков\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"arsenal:unique_claymore_1\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Сильнее того, что делают сами.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Лежит в сундуках сложных данжей и растёт в цене вместе с уровнем мира.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1060
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arsenal"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди уникальное оружие Arsenal",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "arsenal:unique_claymore_1",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/arsenal_unique_claymore_1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  }
+ }
+}

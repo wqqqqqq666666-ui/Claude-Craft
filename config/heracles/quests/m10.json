@@ -1,0 +1,58 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:trial_orb",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m10.png",
+  "title": "{\"text\": \"Глава I. Кто сильнее земли\"}",
+  "subtitle": "{\"text\": \"Этап I. Сферы отваги и броня II\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Рядом живут первые боссы. Каждый даёт каждому по Сфере отваги. Четыре сферы: целый комплект II ступени.</p><p><font color=\"#F0CD78\">•</font> Порядок любой, начни с ближайшего</p><p><font color=\"#F0CD78\">•</font> К каждому ведёт метка: открой его задание и нажми слева «Поставить метку»</p><p><font color=\"#F0CD78\">•</font> Победишь всех четверых, проснётся главный босс главы: он ведёт мир на следующий этап</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -351,
+     -855
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m06"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Идём",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:trial_orb",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 4
+   }
+  }
+ }
+}

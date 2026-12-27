@@ -1,0 +1,15 @@
+execute if score #n ds_t matches 1 run attribute @s minecraft:generic.attack_damage modifier add dungeon_saga:few 0.2 add_multiplied_base
+execute if score #n ds_t matches 1 run attribute @s ranged_weapon:damage modifier add dungeon_saga:few 0.2 add_multiplied_base
+execute if score #n ds_t matches 1 run attribute @s spell_power:fire modifier add dungeon_saga:few 0.2 add_multiplied_base
+execute if score #n ds_t matches 1 run attribute @s spell_power:frost modifier add dungeon_saga:few 0.2 add_multiplied_base
+execute if score #n ds_t matches 1 run attribute @s spell_power:arcane modifier add dungeon_saga:few 0.2 add_multiplied_base
+execute if score #n ds_t matches 1 run attribute @s spell_power:healing modifier add dungeon_saga:few 0.2 add_multiplied_base
+execute if score #n ds_t matches 2 run attribute @s minecraft:generic.attack_damage modifier add dungeon_saga:few 0.1 add_multiplied_base
+execute if score #n ds_t matches 2 run attribute @s ranged_weapon:damage modifier add dungeon_saga:few 0.1 add_multiplied_base
+execute if score #n ds_t matches 2 run attribute @s spell_power:fire modifier add dungeon_saga:few 0.1 add_multiplied_base
+execute if score #n ds_t matches 2 run attribute @s spell_power:frost modifier add dungeon_saga:few 0.1 add_multiplied_base
+execute if score #n ds_t matches 2 run attribute @s spell_power:arcane modifier add dungeon_saga:few 0.1 add_multiplied_base
+execute if score #n ds_t matches 2 run attribute @s spell_power:healing modifier add dungeon_saga:few 0.1 add_multiplied_base
+execute if score #n ds_t matches 1 run attribute @s minecraft:generic.max_health modifier add dungeon_saga:few 6 add_value
+execute if score #n ds_t matches 2 run attribute @s minecraft:generic.max_health modifier add dungeon_saga:few 4 add_value
+execute if score #n ds_t matches 3 run attribute @s minecraft:generic.max_health modifier add dungeon_saga:few 2 add_value

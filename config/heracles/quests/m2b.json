@@ -1,0 +1,78 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m2b.png",
+  "title": "{\"text\": \"Ночной лич\"}",
+  "subtitle": "{\"text\": \"Главный босс главы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"bosses_of_mass_destruction:lich\" scale=\"1.35\"></entity></column><column><h2><font color=\"#F3D27A\">Что делать по шагам</font></h2><p><font color=\"#F0CD78\">•</font> 1. Сначала победите остальных боссов главы: до этого он спит и его не ранить</p><p><font color=\"#F0CD78\">•</font> 2. Нажми слева кнопку «Поставить метку». На миникарте появится золотой значок</p><p><font color=\"#F0CD78\">•</font> 3. Иди к значку. Далеко? Камень пути перенесёт прямо к метке</p><p><font color=\"#F0CD78\">•</font> 4. Дойди до босса всем отрядом. Вокруг него загорится круг: заходите внутрь, есть 20 секунд</p><p><font color=\"#F0CD78\">•</font> 5. Победите. Трофеи придут каждому прямо в сумку</p><p><font color=\"#F0CD78\">•</font> 6. Вернись в это задание и забери награду</p><h2><font color=\"#F3D27A\">Где бой</font></h2><p>Поставь четыре Звезды души на алтарь наверху башни.</p><h2><font color=\"#F3D27A\">Подготовка: Башня в холодах</font></h2><p>Башня стоит в снежных землях. Дорога займёт не один день: возьми спальники и еду.</p><p><b>Нужно:</b> Доберись до башни</p><h2><font color=\"#F3D27A\">Как победить</font></h2><p><font color=\"#F0CD78\">•</font> Его снаряды замедляют, не стой на месте</p><p><font color=\"#F0CD78\">•</font> Фантомов сбивает Лучник</p><p><font color=\"#F0CD78\">•</font> Перед ударом он исчезает и появляется рядом: щит вперёд</p></column></columns><h2><font color=\"#F3D27A\">Трофеи каждому рядом</font></h2><columns template=\"0.333 0.333 0.333\"><column><item item=\"dungeon_saga:storm_orb\" scale=\"2\"></item></column><column><item item=\"minecraft:diamond\" scale=\"2\"></item></column><column><item item=\"bosses_of_mass_destruction:ancient_anima\" scale=\"2\"></item></column></columns><p>Сфера бури x2, Алмаз x4, Древняя душа</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Мод: Bosses of Mass Destruction. Босс приходит один раз: после победы он больше не появится, награду забери здесь.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -357,
+     -458
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m2w"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Ночной лич",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:wither_skeleton_skull",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:main/2"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 16
+  },
+  "r1": {
+   "type": "heracles:loottable",
+   "title": "Трофеи",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chest",
+     "count": 1
+    }
+   },
+   "loot_table": "dungeon_saga:chest/bonus"
+  },
+  "r2": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   }
+  }
+ }
+}

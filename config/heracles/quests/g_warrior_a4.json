@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:warrior_legend_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_warrior_a4.png",
+  "title": "{\"text\": \"Повелитель битвы\"}",
+  "subtitle": "{\"text\": \"Броня, ступень IV\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"dungeon_saga:warrior_legend_head\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:warrior_legend_chest\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:warrior_legend_legs\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:warrior_legend_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Кузнечный стол</font></h2><recipe k=\"smith\" g=\"dungeon_saga:legend_core;rogues:netherite_berserker_armor_chest;irons_spellbooks:mithril_ingot\" r=\"dungeon_saga:warrior_legend_chest\"></recipe><p>Остальные три части улучшаются так же.</p><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Кузнечный стол.</b> Сердце легенды + вещь III ступени + мифрил. Всё это дают боссы III главы.</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +33% урона, +4 сердца</p><p><b>4 части.</b> Удар полной Яростью: +55% и волна по четырём врагам, после него ты бьёшь быстрее.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -142
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_warrior_a3"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:warrior_legend_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/warrior_a4"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 4
+   }
+  }
+ }
+}

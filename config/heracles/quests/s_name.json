@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:name_tag",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_name.png",
+  "title": "{\"text\": \"Дай ему имя\"}",
+  "subtitle": "{\"text\": \"Найди бирку\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Бирки лежат в сундуках и ловятся удочкой. Назови кого-нибудь Dinnerbone и посмотри, что будет.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:name_tag\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -357,
+     -172
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди бирку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:name_tag",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_name_tag"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:saddle",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:steadfast_spikes",
+    "count": 1
+   }
+  }
+ }
+}

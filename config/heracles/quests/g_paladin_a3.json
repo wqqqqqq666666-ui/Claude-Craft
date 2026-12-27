@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "paladins:netherite_crusader_armor_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_paladin_a3.png",
+  "title": "{\"text\": \"Клятв. крестоносец\"}",
+  "subtitle": "{\"text\": \"Броня, ступень III\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"paladins:netherite_crusader_armor_head\" scale=\"2\"></item></column><column><item item=\"paladins:netherite_crusader_armor_chest\" scale=\"2\"></item></column><column><item item=\"paladins:netherite_crusader_armor_legs\" scale=\"2\"></item></column><column><item item=\"paladins:netherite_crusader_armor_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Кузнечный стол</font></h2><recipe k=\"smith\" g=\"dungeon_saga:storm_orb;paladins:crusader_armor_chest;irons_spellbooks:arcane_ingot\" r=\"paladins:netherite_crusader_armor_chest\"></recipe><p>Остальные три части улучшаются так же.</p><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Кузнечный стол.</b> Сфера бури + вещь II ступени + волшебный слиток. Всё это дают боссы II главы.</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +3 сердца, отбрасывает слабее на 35%</p><p><b>4 части.</b> Удар полной Энергией: +40% и щит на 2 сердца всем в 8 блоках.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -166
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_paladin_a2"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "paladins:netherite_crusader_armor_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/paladin_a3"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 3
+   }
+  }
+ }
+}

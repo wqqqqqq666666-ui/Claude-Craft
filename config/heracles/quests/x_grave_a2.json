@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "graveyard:vial_of_blood",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_grave_a2.png",
+  "title": "{\"text\": \"4. Пузырёк крови\"}",
+  "subtitle": "{\"text\": \"Нужен для призыва\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"graveyard:vial_of_blood\" scale=\"2\"></item></column></columns><p>Костяной кинжал в одну руку, пустую бутылку в другую. Бей жителей мёртвых деревень, не живых.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";minecraft:bone;;;minecraft:bone;;;minecraft:bone;\" r=\"graveyard:bone_dagger\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1424
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_grave"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери кровь",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "graveyard:vial_of_blood",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "graveyard:graveyard/vial_of_blood"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

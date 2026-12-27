@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bookshelf",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ench_1.png",
+  "title": "{\"text\": \"2. Чары 30 уровня\"}",
+  "subtitle": "{\"text\": \"Обычные полки\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:bookshelf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Тридцатый уровень это предел обычных полок. Дальше нужны особые.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Пятнадцать книжных полок вокруг стола, между ними и столом пусто.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks;minecraft:book;minecraft:book;minecraft:book;minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks\" r=\"minecraft:bookshelf\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     716
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ench"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Зачаруй вещь на 30 уровне",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:bookshelf",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "apothic_enchanting:30ench"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bookshelf",
+    "count": 5
+   }
+  }
+ }
+}

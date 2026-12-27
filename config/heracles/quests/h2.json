@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:wither_rose",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h2.png",
+  "title": "{\"text\": \"Проклятая ночь\"}",
+  "subtitle": "{\"text\": \"Они выходят после заката\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Заказы на обычных мобов и мини-боссов. Убивай по дороге, награды копятся сами.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     1751
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m1b"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Беру заказы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:wither_rose",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

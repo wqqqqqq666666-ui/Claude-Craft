@@ -1,0 +1,73 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:trident",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_trid.png",
+  "title": "{\"text\": \"Повелитель луж\"}",
+  "subtitle": "{\"text\": \"Трезубец\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Его роняют утопленники, у которых он в руке. Ночью их полно у рек.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:trident\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -181,
+     -28
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь трезубец",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:trident",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_trident"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:command",
+   "title": "Удочка судьбы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:fishing_rod",
+     "count": 1
+    }
+   },
+   "command": "give @s minecraft:fishing_rod[custom_name='{\"text\": \"Удочка судьбы\", \"italic\": false, \"color\": \"gold\"}',enchantments={levels:{\"minecraft:luck_of_the_sea\":5,\"minecraft:lure\":4,\"minecraft:unbreaking\":5}}]"
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:rooted_boots",
+    "count": 1
+   }
+  }
+ }
+}

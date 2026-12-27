@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "archers:composite_longbow",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_archer_w1.png",
+  "title": "{\"text\": \"Составной лук\"}",
+  "subtitle": "{\"text\": \"Оружие, ступень I\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.5 0.5\"><column><item item=\"archers:composite_longbow\" scale=\"2\"></item></column><column><item item=\"archers:rapid_crossbow\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";minecraft:stick;minecraft:string;minecraft:bone;;minecraft:string;;minecraft:stick;minecraft:string\" r=\"archers:composite_longbow\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Материалы есть с первого дня.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Хватит любого из этих. Оружие других модов той же ступени бьёт с такой же силой, а трофеи с боссов закаляют его на наковальне: смотри «Закалку» в разделе «Справочник: бой».</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -181,
+     -238
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_archer"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь оружие ступени I",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "archers:composite_longbow",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/archer_w1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

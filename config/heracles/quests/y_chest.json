@@ -1,0 +1,157 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "block_factorys_bosses:dragon_bone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/y_chest.png",
+  "title": "{\"text\": \"Сердце мифа\"}",
+  "subtitle": "{\"text\": \"Нагрудник: 7 деталей\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Собери все детали. Они засчитываются, как только попадут в сумку.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"block_factorys_bosses:dragon_bone;dungeon_saga:myth_spark;cataclysm:ancient_metal_ingot;ars_nouveau:wilden_tribute;dungeon_saga:warrior_legend_chest;eternal_starlight:golem_steel_ingot;undergarden:forgotten_ingot;legendary_monsters:nature_crystal;block_factorys_bosses:kraken_tooth\" r=\"dungeon_saga:warrior_myth_chest\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><font color=\"#F0CD78\">•</font> <b>Драконья кость</b>: Дракон Эшлорд, глава III</p><p><font color=\"#F0CD78\">•</font> <b>Слиток из древнего металла</b>: Древние Останки, глава IV</p><p><font color=\"#F0CD78\">•</font> <b>Дань уважения диким</b>: Химера Дикарей, глава II</p><p><font color=\"#F0CD78\">•</font> <b>Слиток големостали</b>: Звёздный голем, глава V</p><p><font color=\"#F0CD78\">•</font> <b>Слиток забвенного металла</b>: Забытый страж, глава IV</p><p><font color=\"#F0CD78\">•</font> <b>Кристалл природы</b>: Заросший колосс, глава I</p><p><font color=\"#F0CD78\">•</font> <b>Зуб кракена</b>: Кракен, глава IV</p><p>На картинке вещь Мечника. Ты кладёшь в центр свою.</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -181,
+     302
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m55"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Драконья кость",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "block_factorys_bosses:dragon_bone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/block_factorys_bosses_dragon_bone"
+   ]
+  },
+  "t1": {
+   "type": "heracles:advancement",
+   "title": "Слиток из древнего металла",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "cataclysm:ancient_metal_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/cataclysm_ancient_metal_ingot"
+   ]
+  },
+  "t2": {
+   "type": "heracles:advancement",
+   "title": "Дань уважения диким",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ars_nouveau:wilden_tribute",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/ars_nouveau_wilden_tribute"
+   ]
+  },
+  "t3": {
+   "type": "heracles:advancement",
+   "title": "Слиток големостали",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:golem_steel_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/eternal_starlight_golem_steel_ingot"
+   ]
+  },
+  "t4": {
+   "type": "heracles:advancement",
+   "title": "Слиток забвенного металла",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "undergarden:forgotten_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/undergarden_forgotten_ingot"
+   ]
+  },
+  "t5": {
+   "type": "heracles:advancement",
+   "title": "Кристалл природы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "legendary_monsters:nature_crystal",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/legendary_monsters_nature_crystal"
+   ]
+  },
+  "t6": {
+   "type": "heracles:advancement",
+   "title": "Зуб кракена",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "block_factorys_bosses:kraken_tooth",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/block_factorys_bosses_kraken_tooth"
+   ]
+  },
+  "t7": {
+   "type": "heracles:advancement",
+   "title": "Искра мифа",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:myth_spark",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/spark"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

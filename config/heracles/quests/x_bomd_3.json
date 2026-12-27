@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ancient_debris",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_bomd_3.png",
+  "title": "{\"text\": \"5. Перчатка Незера\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"bosses_of_mass_destruction:gauntlet\" scale=\"1.03\"></entity></column><column><p>Разбей древний резной блок в центре арены. Полный разбор боя смотри в разделе «Главное», глава IV.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2836
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_bomd"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Перчатка Незера",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:ancient_debris",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/bosses_of_mass_destruction_gauntlet"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

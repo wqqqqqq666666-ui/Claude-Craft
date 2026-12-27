@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:elytra",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ender_3.png",
+  "title": "{\"text\": \"4. Мегакорабль\"}",
+  "subtitle": "{\"text\": \"Элитры внутри\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:elytra\" scale=\"2\"></item></column></columns><p>Сокровищница в трюме.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -1088
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ender"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди большой корабль",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:elytra",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/mes_mega_ship"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeonsdelight:stained_scrap",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_monster_1.png",
+  "title": "{\"text\": \"2. Порченый металл\"}",
+  "subtitle": "{\"text\": \"Сломай спавнер\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"dungeonsdelight:stained_scrap\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Из него делают котёл и посуду мода.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Падают, когда ломаешь спавнер. Нужны для котла.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     992
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_monster"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь порченые обломки",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeonsdelight:stained_scrap",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeonsdelight:main/get_stained_scrap"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

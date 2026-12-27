@@ -1,0 +1,58 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s04.png",
+  "title": "{\"text\": \"Упал в бою\"}",
+  "subtitle": "{\"text\": \"Есть две минуты\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Упавшего можно поднять: подойди и удерживай взаимодействие. В лаве не спасти. Если не успели, вещи ждут на месте смерти. После боя с боссом они лежат снаружи круга, у входа.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     2064
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s00"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Запомнил",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:totem_of_undying",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"archers:composite_longbow"},"title":{"text":"Оружие: Лучник"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["archers:composite_longbow","archers:rapid_crossbow"]}]}}}}

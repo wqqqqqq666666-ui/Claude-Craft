@@ -1,0 +1,1 @@
+{"criteria":{"i":{"trigger":"minecraft:impossible"}},"parent":"dungeon_saga:root","display":{"icon":{"id":"minecraft:campfire"},"title":{"text":"Общий котёл"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true}}

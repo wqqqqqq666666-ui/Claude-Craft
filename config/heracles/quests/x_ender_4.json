@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ends_delight:end_stove",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ender_4.png",
+  "title": "{\"text\": \"5. Плита Края\"}",
+  "subtitle": "{\"text\": \"Кухня на краю света\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"ends_delight:end_stove\" scale=\"2\"></item></column></columns><p>Греет котелок без дров. Блюда из хоруса и дракона дают левитацию и дальний прыжок.</p><p>Название в игре: <b>Эндер-печь</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:popped_chorus_fruit;minecraft:popped_chorus_fruit;minecraft:popped_chorus_fruit;minecraft:end_stone_bricks;;minecraft:end_stone_bricks;minecraft:end_stone_bricks;minecraft:campfire;minecraft:end_stone_bricks\" r=\"ends_delight:end_stove\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1052
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ender"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай плиту Края",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ends_delight:end_stove",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "ends_delight:the_end_chef"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

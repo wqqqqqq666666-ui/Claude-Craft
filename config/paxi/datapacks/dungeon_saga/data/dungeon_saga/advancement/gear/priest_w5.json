@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"dungeon_saga:myth_light_staff"},"title":{"text":"Оружие: Серафим"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["dungeon_saga:myth_light_staff"]}]}}}}

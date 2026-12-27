@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:spider_eye",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_fangs_n_claws_scorpion.png",
+  "title": "{\"text\": \"Скорпионы\"}",
+  "subtitle": "{\"text\": \"Убей: 8\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"fangs_n_claws:scorpion\" scale=\"2.5\"></entity></column><column><p>Яд. Возьми молоко.</p><p>Название в игре: <b>Scorpion</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1588
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h1"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Скорпионы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:spider_eye",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "fangs_n_claws:scorpion"
+   },
+   "amount": 8
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:milk_bucket",
+    "count": 1
+   }
+  }
+ }
+}

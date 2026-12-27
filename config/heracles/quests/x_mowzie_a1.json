@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "mowziesmobs:ice_crystal",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_mowzie_a1.png",
+  "title": "{\"text\": \"5. Укради кристалл\"}",
+  "subtitle": "{\"text\": \"Хитростью, а не силой\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"mowziesmobs:ice_crystal\" scale=\"2\"></item></column></columns><p>Подойди к спящему зверю со спины, присядь и сорви кристалл. Проснётся: беги.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -3008
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_mowzie"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Забери ледяной кристалл у спящего Ледочрева",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "mowziesmobs:ice_crystal",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "mowziesmobs:steal_ice_crystal"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

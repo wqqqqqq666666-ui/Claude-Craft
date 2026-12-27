@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "iceandfire:dragonbone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon.png",
+  "title": "{\"text\": \"Ice and Fire\"}",
+  "subtitle": "{\"text\": \"Драконы и мифы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Драконы, гидры, горгоны и циклопы. Дракон растёт и помнит обиды.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Драконья чешуя и сталь одни из лучших материалов, а выращенный дракон возит тебя и дерётся.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> свою верховую ящерицу с огнём</p><p><font color=\"#F0CD78\">•</font> драконью сталь</p><p><font color=\"#F0CD78\">•</font> головы, кровь и трофеи</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Не подходи к спящему без брони III</p><p><b>2.</b> Кости на земле это просто останки, с них берут материалы</p><p><b>3.</b> Яйцо огненного дракона клади в огонь, ледяного в воду, и жди</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -351,
+     -1757
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m2b"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "iceandfire:dragonbone",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

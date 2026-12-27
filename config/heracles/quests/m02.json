@@ -1,0 +1,73 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:mossy_cobblestone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m02.png",
+  "title": "{\"text\": \"Первая вылазка\"}",
+  "subtitle": "{\"text\": \"Иди по метке\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Ближайшие руины уже отмечены золотым значком на миникарте. Если метки нет, нажми слева «Поставить метку». Враги там слабые, добыча простая: еда, железо, иногда свиток приёма или камень пути.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Сундуки у каждого свои. Открывайте все, никто никого не обделит.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -357,
+     -982
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m00"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Войди в любые руины",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:mossy_cobblestone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:find/any"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 6
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:campfire",
+    "count": 1
+   }
+  },
+  "r2": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  }
+ }
+}

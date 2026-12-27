@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:common_ink",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_a1.png",
+  "title": "{\"text\": \"3. Чернила\"}",
+  "subtitle": "{\"text\": \"Качество свитка\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:common_ink\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Чернила решают, какого уровня выйдет свиток. Обычные дают слабые заклинания, редкие сильные.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Чернила варят из лишних свитков в котле алхимика и находят в сундуках. Чем редче чернила, тем сильнее свиток.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:iron_ingot;;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:cauldron;minecraft:iron_ingot;irons_spellbooks:arcane_essence;irons_spellbooks:cinder_essence;irons_spellbooks:arcane_essence\" r=\"irons_spellbooks:alchemist_cauldron\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -388
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Получи любые чернила",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:common_ink",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "irons_spellbooks:irons_spellbooks/ink_root"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

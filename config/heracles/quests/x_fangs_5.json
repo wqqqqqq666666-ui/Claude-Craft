@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:writable_book",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_fangs_5.png",
+  "title": "{\"text\": \"6. Бестиарий охотника\"}",
+  "subtitle": "{\"text\": \"Десять разных\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:writable_book\" scale=\"2\"></item></column></columns><p>Гоблины, огры, скорпионы, бесы, совомедведи. Заказы на многих есть в разделе «Справочник: бой».</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -944
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_fangs"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Убей 10 разных существ мода",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:writable_book",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "fangs_n_claws:progression/bestiary"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 8
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "sophisticatedstorage:limited_barrel_1",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_store_0.png",
+  "title": "{\"text\": \"1. Умная бочка\"}",
+  "subtitle": "{\"text\": \"Видно, что внутри\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"sophisticatedstorage:limited_barrel_1\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Видно, что лежит, и не надо открывать каждый сундук.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Вешай на стену: руда к руде, еда к еде.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:jungle_planks;minecraft:jungle_slab;minecraft:jungle_planks;minecraft:jungle_planks;minecraft:lever;minecraft:jungle_planks;minecraft:jungle_planks;minecraft:jungle_slab;minecraft:jungle_planks\" r=\"sophisticatedstorage:barrel\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1400
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_store"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай бочку или сундук мода",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "sophisticatedstorage:limited_barrel_1",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/sophisticatedstorage_limited_barrel_1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

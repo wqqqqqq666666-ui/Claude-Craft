@@ -1,0 +1,73 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_chestplate",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m06.png",
+  "title": "{\"text\": \"Броня класса\"}",
+  "subtitle": "{\"text\": \"Комплект I ступени\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>На старте тебе выдали потрёпанный комплект. Он быстро развалится и в зачёт не идёт: собери и надень новый, все четыре части. Рецепты смотри в разделе «Снаряжение».</p><p><font color=\"#F0CD78\">•</font> Две части одной ступени дают прибавку, все четыре включают силу комплекта</p><p><font color=\"#F0CD78\">•</font> Приёмы класса: кнопка «Навыки» в инвентаре. Усиления: клавиша K</p><p><font color=\"#F0CD78\">•</font> Экран класса: F7</p><p><font color=\"#F0CD78\">•</font> Приближение: клавиша C, колесо меняет силу</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -357,
+     -910
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m05"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Надень полный комплект I",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:iron_chestplate",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 4
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   }
+  },
+  "r2": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

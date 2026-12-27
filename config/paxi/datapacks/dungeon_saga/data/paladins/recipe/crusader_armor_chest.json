@@ -1,0 +1,1 @@
+{"type":"minecraft:smithing_transform","template":{"item":"dungeon_saga:trial_orb"},"base":{"item":"paladins:paladin_armor_chest"},"addition":{"item":"minecraft:diamond"},"result":{"id":"paladins:crusader_armor_chest","count":1}}

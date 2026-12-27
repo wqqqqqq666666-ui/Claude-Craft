@@ -1,0 +1,157 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "bosses_of_mass_destruction:blazing_eye",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/y_feet.png",
+  "title": "{\"text\": \"След мифа\"}",
+  "subtitle": "{\"text\": \"Сапоги: 7 деталей\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Собери все детали. Они засчитываются, как только попадут в сумку.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"bosses_of_mass_destruction:blazing_eye;dungeon_saga:myth_spark;legendary_monsters:air_rune;aquamirae:ship_graveyard_echo;dungeon_saga:warrior_legend_feet;mowziesmobs:ice_crystal;aether:victory_medal;friendsandfoes:wildfire_crown_fragment;knightquest:chaotic_essence\" r=\"dungeon_saga:warrior_myth_feet\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><font color=\"#F0CD78\">•</font> <b>Пылающий глаз</b>: Перчатка Незера, глава IV</p><p><font color=\"#F0CD78\">•</font> <b>Воздушная руна</b>: Облачный голем, глава III</p><p><font color=\"#F0CD78\">•</font> <b>Эхо кладбища кораблей</b>: Корнелия, глава II</p><p><font color=\"#F0CD78\">•</font> <b>Ледяной кристалл</b>: Ледочрев, глава II</p><p><font color=\"#F0CD78\">•</font> <b>Медаль Победы</b>: Валькирии, глава IV</p><p><font color=\"#F0CD78\">•</font> <b>Фрагмент короны инферно</b>: Инферно, Незер</p><p><font color=\"#F0CD78\">•</font> <b>Хаотическая сущность</b>: Недермен, Великая чаша</p><p>На картинке вещь Мечника. Ты кладёшь в центр свою.</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -181,
+     338
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m55"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Пылающий глаз",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "bosses_of_mass_destruction:blazing_eye",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/bosses_of_mass_destruction_blazing_eye"
+   ]
+  },
+  "t1": {
+   "type": "heracles:advancement",
+   "title": "Воздушная руна",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "legendary_monsters:air_rune",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/legendary_monsters_air_rune"
+   ]
+  },
+  "t2": {
+   "type": "heracles:advancement",
+   "title": "Эхо кладбища кораблей",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aquamirae:ship_graveyard_echo",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/aquamirae_ship_graveyard_echo"
+   ]
+  },
+  "t3": {
+   "type": "heracles:advancement",
+   "title": "Ледяной кристалл",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "mowziesmobs:ice_crystal",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/mowziesmobs_ice_crystal"
+   ]
+  },
+  "t4": {
+   "type": "heracles:advancement",
+   "title": "Медаль Победы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aether:victory_medal",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/aether_victory_medal"
+   ]
+  },
+  "t5": {
+   "type": "heracles:advancement",
+   "title": "Фрагмент короны инферно",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "friendsandfoes:wildfire_crown_fragment",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/friendsandfoes_wildfire_crown_fragment"
+   ]
+  },
+  "t6": {
+   "type": "heracles:advancement",
+   "title": "Хаотическая сущность",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "knightquest:chaotic_essence",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/knightquest_chaotic_essence"
+   ]
+  },
+  "t7": {
+   "type": "heracles:advancement",
+   "title": "Искра мифа",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:myth_spark",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:part/spark"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

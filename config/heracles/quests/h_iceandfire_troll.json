@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:mossy_cobblestone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_iceandfire_troll.png",
+  "title": "{\"text\": \"Тролли\"}",
+  "subtitle": "{\"text\": \"Убей: 3\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"iceandfire:troll\" scale=\"1.0\"></entity></column><column><p>Леса, горы и снега, только в темноте. На солнце каменеют.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1696
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h1"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Тролли",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:mossy_cobblestone",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "iceandfire:troll"
+   },
+   "amount": 3
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

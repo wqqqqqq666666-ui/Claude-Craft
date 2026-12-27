@@ -1,0 +1,73 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:team_pot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m05.png",
+  "title": "{\"text\": \"Командная похлёбка\"}",
+  "subtitle": "{\"text\": \"Один котелок на отряд\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.5 0.5\"><column><item item=\"dungeon_saga:team_pot\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:team_stew\" scale=\"2\"></item></column></columns><p>Поставь походный котелок на костёр. Подпись над ним подскажет каждый шаг.</p><p><font color=\"#F0CD78\">•</font> Налей воды из ведра</p><p><font color=\"#F0CD78\">•</font> Кинь от 3 до 6 продуктов, можно всем вместе</p><p><font color=\"#F0CD78\">•</font> Подожди, пока заполнится полоска</p><p><font color=\"#F0CD78\">•</font> Зазвенел и засветился золотым: готово. Возьми миску и зачерпни, каждому по две порции</p><h2><font color=\"#F3D27A\">Что куда</font></h2><p><font color=\"#F0CD78\">•</font> Мясо: сильнее удар</p><p><font color=\"#F0CD78\">•</font> Рыба: крепче кожа</p><p><font color=\"#F0CD78\">•</font> Овощи: больше сердец</p><p><font color=\"#F0CD78\">•</font> Грибы: видно в темноте</p><p><font color=\"#F0CD78\">•</font> Сладкое: быстрее бег</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Четыре разных вкуса сразу дают ещё и удачу. Горячая похлёбка действует вдвое дольше остывшей.</p></blockquote><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";minecraft:wooden_shovel;;minecraft:iron_ingot;;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot\" r=\"dungeon_saga:team_pot\"></recipe></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -181,
+     -946
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m04"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Съешь командную похлёбку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:team_pot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:camp/pot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 8
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:lapis_lazuli",
+    "count": 12
+   }
+  },
+  "r2": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

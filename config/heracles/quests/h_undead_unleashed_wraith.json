@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:phantom_membrane",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_undead_unleashed_wraith.png",
+  "title": "{\"text\": \"Призраки\"}",
+  "subtitle": "{\"text\": \"Убей: 8\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"undead_unleashed:wraith\" scale=\"1.75\"></entity></column><column><p>Ходят парами по ночам.</p><p>Название в игре: <b>Wraith</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1796
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h2"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Призраки",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:phantom_membrane",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "undead_unleashed:wraith"
+   },
+   "amount": 8
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 9
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 8
+   }
+  }
+ }
+}

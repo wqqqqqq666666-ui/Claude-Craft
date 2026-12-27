@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "iceandfire:dragonsteel_fire_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon_a4.png",
+  "title": "{\"text\": \"10. Драконья сталь\"}",
+  "subtitle": "{\"text\": \"Кузня и живой дракон\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"iceandfire:dragonsteel_fire_ingot\" scale=\"2\"></item></column></columns><p>Построй кузню три на три из драконьего кирпича. Дракон должен дышать прямо в неё.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -1568
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dragon"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Выкуй драконью сталь",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "iceandfire:dragonsteel_fire_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "iceandfire:iceandfire/dragonsteel"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 24
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 4
+   }
+  }
+ }
+}

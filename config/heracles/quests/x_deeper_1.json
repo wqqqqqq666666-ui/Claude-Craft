@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:reinforced_deepslate",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_deeper_1.png",
+  "title": "{\"text\": \"3. Иная сторона\"}",
+  "subtitle": "{\"text\": \"Портал под землёй\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:reinforced_deepslate\" scale=\"2\"></item></column></columns><p>Большая рамка в центре древнего города. Примени на ней Сердце глубин.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1884
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_deeper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Войди на Иную сторону",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:reinforced_deepslate",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:dim/deeperdarker_otherside"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:white_wool",
+    "count": 32
+   }
+  }
+ }
+}

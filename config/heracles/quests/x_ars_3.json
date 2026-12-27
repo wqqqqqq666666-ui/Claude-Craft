@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:ritual_brazier",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ars_3.png",
+  "title": "{\"text\": \"10. Ритуальная жаровня\"}",
+  "subtitle": "{\"text\": \"Погода, полёт, призыв\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"ars_nouveau:ritual_brazier\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Меняет мир вокруг: погоду, время, даёт полёт на время. Ей же вызывают босса мода.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Вставь табличку ритуала и зажги. Есть ритуалы дождя, рассвета, полёта и призыва.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"ars_nouveau:arcane_pedestal;ars_nouveau:source_gem_block;minecraft:gold_ingot;minecraft:gold_ingot;minecraft:gold_ingot;;;;\" r=\"ars_nouveau:ritual_brazier\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     0
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ars"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай жаровню",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ars_nouveau:ritual_brazier",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/ars_nouveau_ritual_brazier"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 12
+   }
+  }
+ }
+}

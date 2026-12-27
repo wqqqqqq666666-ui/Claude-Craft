@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:nautilus_shell",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_cataclysm_6.png",
+  "title": "{\"text\": \"8. Сцилла\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"cataclysm:scylla\" scale=\"1.03\"></entity></column><column><p>Тронь якорь на вершине Акрополя. Полный разбор боя смотри в разделе «Главное», глава VI.</p><p>Появляется с этапа IV, в новых землях.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2384
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_cataclysm"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Сцилла",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:nautilus_shell",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/cataclysm_scylla"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 16
+  }
+ }
+}

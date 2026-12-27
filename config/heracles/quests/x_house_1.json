@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "supplementaries:wrench",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_house_1.png",
+  "title": "{\"text\": \"2. Гаечный ключ\"}",
+  "subtitle": "{\"text\": \"Поверни что угодно\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"supplementaries:wrench\" scale=\"2\"></item></column></columns><p>Поворачивает уже стоящие блоки.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:copper_ingot;;minecraft:copper_ingot;;minecraft:copper_ingot;;;minecraft:copper_ingot;\" r=\"supplementaries:wrench\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1536
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_house"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай ключ",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "supplementaries:wrench",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/supplementaries_wrench"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

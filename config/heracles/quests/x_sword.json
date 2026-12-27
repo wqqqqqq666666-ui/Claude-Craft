@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "simplyswords:runic_tablet",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_sword.png",
+  "title": "{\"text\": \"Simply Swords\"}",
+  "subtitle": "{\"text\": \"Рунное и уникальное оружие\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Сотня видов оружия: катаны, глефы, косы, рапиры и именные клинки.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>У твоего класса появляется выбор темпа: быстро и слабо или редко и тяжело. Именные клинки имеют приём на правой кнопке.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> оружие под свой темп</p><p><font color=\"#F0CD78\">•</font> руны: случайная сила в клинке</p><p><font color=\"#F0CD78\">•</font> именные клинки из данжей</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Наведи на оружие: зелёная строка значит, что оно твоего класса</p><p><b>2.</b> Сделай железное</p><p><b>3.</b> Рунную табличку соединяй с незеритовым оружием на кузнечном столе</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     843
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m1b"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "simplyswords:runic_tablet",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

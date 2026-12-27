@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "iceandfire:silver_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon_0.png",
+  "title": "{\"text\": \"1. Серебро\"}",
+  "subtitle": "{\"text\": \"Против нежити\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"iceandfire:silver_ingot\" scale=\"2\"></item></column></columns><p>Серебряное оружие больнее бьёт по мёртвым.</p><p>Название в игре: <b>Серебряный слиток</b></p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1712
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dragon"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Выплави серебро",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "iceandfire:silver_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/iceandfire_silver_ingot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

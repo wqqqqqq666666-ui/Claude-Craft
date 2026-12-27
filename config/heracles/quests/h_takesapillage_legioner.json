@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:shield",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_takesapillage_legioner.png",
+  "title": "{\"text\": \"Легионеры\"}",
+  "subtitle": "{\"text\": \"Убей: 5\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"takesapillage:legioner\" scale=\"1.75\"></entity></column><column><p>Лагеря и форты разбойников.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1660
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h1"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Легионеры",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:shield",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "takesapillage:legioner"
+   },
+   "amount": 5
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 8
+   }
+  }
+ }
+}

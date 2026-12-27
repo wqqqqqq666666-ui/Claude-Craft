@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "cataclysm:monstrous_horn",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_cataclysm_4.png",
+  "title": "{\"text\": \"6. Незеритовое чудище\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"cataclysm:netherite_monstrosity\" scale=\"0.62\"></entity></column><column><p>Кузница душ в Незере. Полный разбор боя смотри в разделе «Главное», глава VI.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2420
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_cataclysm"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Незеритовое чудище",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "cataclysm:monstrous_horn",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/cataclysm_netherite_monstrosity"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 16
+  }
+ }
+}

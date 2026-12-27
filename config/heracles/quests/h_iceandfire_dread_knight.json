@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:packed_ice",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_iceandfire_dread_knight.png",
+  "title": "{\"text\": \"Рыцари стужи\"}",
+  "subtitle": "{\"text\": \"Убей: 3\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"iceandfire:dread_knight\" scale=\"1.46\"></entity></column><column><p>Мавзолеи в снегах.</p><p>Название в игре: <b>Рыцарь ужаса</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     2320
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h4"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Рыцари стужи",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:packed_ice",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "iceandfire:dread_knight"
+   },
+   "amount": 3
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 15
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 2
+   }
+  }
+ }
+}

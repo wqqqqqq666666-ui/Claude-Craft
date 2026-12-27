@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:warp_scroll",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ars_a5.png",
+  "title": "{\"text\": \"9. Свиток перемещения\"}",
+  "subtitle": "{\"text\": \"Домой за секунду\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"ars_nouveau:warp_scroll\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Возврат домой из любого данжа, и сразу всем отрядом.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Присядь и примени: свиток запомнит место. Брось его в портал из камня истока, и туда пройдёт весь отряд.</p><p>Название в игре: <b>Варп-свиток</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:lapis_lazuli;minecraft:lapis_lazuli;minecraft:lapis_lazuli;minecraft:lapis_lazuli;ars_nouveau:blank_parchment;ars_nouveau:source_gem;ars_nouveau:source_gem;ars_nouveau:source_gem;ars_nouveau:source_gem\" r=\"ars_nouveau:warp_scroll\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     0
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ars"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай свиток",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ars_nouveau:warp_scroll",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "ars_nouveau:warp_scroll"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

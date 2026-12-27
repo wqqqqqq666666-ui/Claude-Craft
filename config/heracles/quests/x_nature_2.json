@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:raw_gold",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_nature_2.png",
+  "title": "{\"text\": \"3. Лимпет\"}",
+  "subtitle": "{\"text\": \"Руда на спине\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:raw_gold\" scale=\"2\"></item></column></columns><p>Ползают по глубоким пещерам. Киркой по раковине, и руда твоя.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1708
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_nature"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Разбей раковину лимпета",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:raw_gold",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "species:species/v1/break_limpet"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:raw_iron",
+    "count": 12
+   }
+  }
+ }
+}

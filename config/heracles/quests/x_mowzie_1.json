@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:sunflower",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_mowzie_1.png",
+  "title": "{\"text\": \"3. Умвути\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"mowziesmobs:umvuthi\" scale=\"1.46\"></entity></column><column><p>Вождь танцует в центре рощи. Полный разбор боя смотри в разделе «Главное», глава I.</p><p>Название в игре: <b>Умвути, Птица cолнца</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -3044
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_mowzie"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Умвути",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:sunflower",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/mowziesmobs_umvuthi"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

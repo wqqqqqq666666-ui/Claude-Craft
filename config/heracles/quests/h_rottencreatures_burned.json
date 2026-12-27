@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:charcoal",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_rottencreatures_burned.png",
+  "title": "{\"text\": \"Горелые\"}",
+  "subtitle": "{\"text\": \"Убей: 8\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"rottencreatures:burned\" scale=\"1.75\"></entity></column><column><p>Бросаются огнём.</p><p>Название в игре: <b>Обгоревший</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     2040
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h3"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Горелые",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:charcoal",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "rottencreatures:burned"
+   },
+   "amount": 8
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:blaze_rod",
+    "count": 4
+   }
+  }
+ }
+}

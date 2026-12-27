@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:wind_charge",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dnt_4.png",
+  "title": "{\"text\": \"5. Одинокая цитадель\"}",
+  "subtitle": "{\"text\": \"Морозный вихрь\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:wind_charge\" scale=\"2\"></item></column></columns><p>Заснеженная цитадель. Стрелы он отбивает, бей вблизи.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -524
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dnt"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи вихря-босса",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:wind_charge",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "nova_structures:adventure/kill_breeze_boss"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 4
+   }
+  }
+ }
+}

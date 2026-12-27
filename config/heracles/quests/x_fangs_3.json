@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_sword",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_fangs_3.png",
+  "title": "{\"text\": \"4. Серебряный меч\"}",
+  "subtitle": "{\"text\": \"Полнолуние\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:iron_sword\" scale=\"2\"></item></column></columns><p>Оборотень выходит ночью с этапа II. Обычное оружие его почти не берёт.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -980
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_fangs"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Убей оборотня серебряным мечом",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:iron_sword",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "fangs_n_claws:hunt/silver_curse"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   }
+  }
+ }
+}

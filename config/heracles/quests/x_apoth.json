@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apotheosis:salvaging_table",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_apoth.png",
+  "title": "{\"text\": \"Apotheosis\"}",
+  "subtitle": "{\"text\": \"Самоцветы и редкость\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Обычные вещи теперь бывают разной редкости: у них есть случайные свойства и гнёзда. В гнездо вставляют самоцвет.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Это постоянный рост между ступенями брони. Меч с двумя хорошими камнями заметно сильнее пустого.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> вещи со свойствами: урон, здоровье, скорость</p><p><font color=\"#F0CD78\">•</font> самоцветы, которые вставляются и в броню класса</p><p><font color=\"#F0CD78\">•</font> ферму мобов из любого спавнера</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Поднимай цветные вещи: цвет показывает редкость</p><p><b>2.</b> Самоцвет вставь на кузнечном столе: сверху вещь с гнездом, рядом камень</p><p><b>3.</b> Лишнее разбирай на столе утилизации, материалы пойдут на огранку</p><p><b>4.</b> Экран с горой («Прибежище», «Рубеж» и выше) трогать не надо: он поднимается сам за главных боссов глав. Выше уровень: лучше добыча и крепче мобы</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     91
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m02"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "apotheosis:salvaging_table",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

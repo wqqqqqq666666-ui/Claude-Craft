@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apothic_enchanting:infused_hellshelf",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ench_4.png",
+  "title": "{\"text\": \"5. Чары 60 уровня\"}",
+  "subtitle": "{\"text\": \"Полки второго круга\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apothic_enchanting:infused_hellshelf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Уровень 60 открывает чары сильнее обычных.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Наполни полки: положи их прямо в стол чар, когда числа на экране подходят под рецепт.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     788
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ench"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Зачаруй вещь на 60 уровне",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "apothic_enchanting:infused_hellshelf",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "apothic_enchanting:60ench"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 32
+   }
+  }
+ }
+}

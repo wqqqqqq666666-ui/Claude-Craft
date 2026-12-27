@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:turtle_scute",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_egg.png",
+  "title": "{\"text\": \"Не разбей\"}",
+  "subtitle": "{\"text\": \"Черепашьи дела\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Построй черепахам забор на пляже, дождись малышей и подожди, пока подрастут. Щиток упадёт сам.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:turtle_scute\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -181,
+     -244
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь щиток черепахи",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:turtle_scute",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_turtle_scute"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:flippers",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

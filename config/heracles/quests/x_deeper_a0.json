@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:sculk_shrieker",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_deeper_a0.png",
+  "title": "{\"text\": \"1. Древний город\"}",
+  "subtitle": "{\"text\": \"Тихо!\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:sculk_shrieker\" scale=\"2\"></item></column></columns><p>Глубоко под горами. Ходи присев, положи шерсть под ноги. Три крика, и придёт Страж.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1920
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_deeper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди древний город",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:sculk_shrieker",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "deeperdarker:main/find_ancient_city"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:white_wool",
+    "count": 32
+   }
+  }
+ }
+}

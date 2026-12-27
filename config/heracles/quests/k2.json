@@ -1,0 +1,56 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "runes:crafting_altar",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/k2.png",
+  "title": "{\"text\": \"Рунный алтарь\"}",
+  "subtitle": "{\"text\": \"Не обязателен\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"runes:crafting_altar\" scale=\"2\"></item></column></columns><p>Заклинания теперь тратят ману, а не руны. Мана восстанавливается сама, запас растёт с бронёй класса. Руны остались только сырьём для пары рецептов.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:gold_ingot;minecraft:polished_andesite;minecraft:gold_ingot;;minecraft:polished_andesite;;minecraft:polished_andesite;minecraft:polished_andesite;minecraft:polished_andesite\" r=\"runes:crafting_altar\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     2200
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "k_a"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Сделано",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "runes:crafting_altar",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  }
+ }
+}

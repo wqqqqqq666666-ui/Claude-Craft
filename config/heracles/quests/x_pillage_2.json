@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:dark_oak_stairs",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_pillage_2.png",
+  "title": "{\"text\": \"3. Храм разбойников\"}",
+  "subtitle": "{\"text\": \"Высоко в горах\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:dark_oak_stairs\" scale=\"2\"></item></column></columns><p>Наверху ждёт заклинатель.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     264
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_pillage"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Поднимись к храму",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:dark_oak_stairs",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "takesapillage:pillager_temple"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

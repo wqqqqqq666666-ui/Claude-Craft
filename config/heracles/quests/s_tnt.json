@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:tnt",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_tnt.png",
+  "title": "{\"text\": \"Большой бабах\"}",
+  "subtitle": "{\"text\": \"Для своих\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Сделай динамит. Инженер отряда обещает, что теперь подземелья станут короче.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:tnt\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -181,
+     -172
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай динамит",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:tnt",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_tnt"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "supplementaries:bomb",
+    "count": 8
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:obsidian_skull",
+    "count": 1
+   }
+  }
+ }
+}

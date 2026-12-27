@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:lantern",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dnt.png",
+  "title": "{\"text\": \"Dungeons and Taverns\"}",
+  "subtitle": "{\"text\": \"Таверны, склепы, святилища\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Таверны, склепы и святилища.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>В тавернах безопасно спать и дают карты, а склепы удобны для первых вылазок.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> карты к местам</p><p><font color=\"#F0CD78\">•</font> ночлег в дороге</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Найди таверну</p><p><b>2.</b> Поговори с хозяином</p><p><b>3.</b> Иди по карте</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -351,
+     -641
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m02"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:lantern",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

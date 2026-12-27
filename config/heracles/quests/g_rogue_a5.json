@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:necro_myth_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_rogue_a5.png",
+  "title": "{\"text\": \"Владыка душ\"}",
+  "subtitle": "{\"text\": \"Броня, ступень V\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"dungeon_saga:necro_myth_head\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_myth_chest\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_myth_legs\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_myth_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Верстак.</b> Вещь IV ступени, искра мифа и семь деталей. Полный список в «Кузнице мифа», раздел «Главное».</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +42% силы тьмы: сильнее и ты, и слуги</p><p><b>4 части.</b> Мест для слуг: 5. Проклятие до 8%. Слугу теперь зовут клавишей V вместе с приседом.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>V. Восстание душ</b>: 20 секунд рядом пять призрачных воинов, проклятие усиливает отряд на 12%. Цена 10 душ.</p></blockquote><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>Ё.</b> Взлёт на крыльях и шаг сквозь пустоту.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -94
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_rogue_a4"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:necro_myth_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/rogue_a5"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 40
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 5
+   }
+  }
+ }
+}

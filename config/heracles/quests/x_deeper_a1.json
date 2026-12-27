@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "deeperdarker:resonarium_plate",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_deeper_a1.png",
+  "title": "{\"text\": \"4. Древний храм\"}",
+  "subtitle": "{\"text\": \"Сердце Иной стороны\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"deeperdarker:resonarium_plate\" scale=\"2\"></item></column></columns><p>Большие ворота из скалка. В храме прячется Подражатель.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -1884
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_deeper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди древний храм",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "deeperdarker:resonarium_plate",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "deeperdarker:main/find_ancient_temple"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

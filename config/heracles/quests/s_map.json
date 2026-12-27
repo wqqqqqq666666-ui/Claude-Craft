@@ -1,0 +1,75 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:heart_of_the_sea",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_map.png",
+  "title": "{\"text\": \"Крестом отмечено\"}",
+  "subtitle": "{\"text\": \"Клад\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Карта клада лежит в сундуках затонувших кораблей и подводных руин. Встань на крест и копай вниз.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:heart_of_the_sea\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -181,
+     -100
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди сердце моря",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:heart_of_the_sea",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_heart_of_the_sea"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:charm_of_sinking",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:way_stone",
+    "count": 3
+   }
+  },
+  "r2": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   }
+  }
+ }
+}

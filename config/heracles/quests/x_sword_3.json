@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "simplyswords:frostfall",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_sword_3.png",
+  "title": "{\"text\": \"4. Именной клинок\"}",
+  "subtitle": "{\"text\": \"Их больше пятидесяти\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"simplyswords:frostfall\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Такой клинок не ломает баланс, но меняет стиль боя.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Редкая находка в сундуках данжей. Способность на правой кнопке.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     924
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_sword"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди уникальный клинок",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "simplyswords:frostfall",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/simplyswords_arcanethyst"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  }
+ }
+}

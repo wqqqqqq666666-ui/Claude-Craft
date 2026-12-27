@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "brewinandchewin:beer",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_brew_1.png",
+  "title": "{\"text\": \"2. Первый напиток\"}",
+  "subtitle": "{\"text\": \"Подожди немного\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"brewinandchewin:beer\" scale=\"2\"></item></column></columns><p>Даёт хмель: качает, зато бьёшь сильнее.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1128
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_brew"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Свари любой напиток",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "brewinandchewin:beer",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "brewinandchewin:main/brew_drink"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

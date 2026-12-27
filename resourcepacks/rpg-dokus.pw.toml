@@ -1,0 +1,8 @@
+name = "RPG-Dokus.zip"
+filename = "RPG-Dokus.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/c3QqiwVq/versions/snDbRz97/Doku%27s%20RPG%201.20.2%20-%201.21.11.zip"
+hash-format = "sha512"
+hash = "a26e5030992fdda52b6a4606041d97c01fdec6e8dffae6c38fe06ac03d17570d7c67a214f2adae0abfb514a9e826e639951ffb445aea2bc48dada81790791a94"

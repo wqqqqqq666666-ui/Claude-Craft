@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "illagerinvasion:primal_essence",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_illager_2.png",
+  "title": "{\"text\": \"4. Вызыватель\"}",
+  "subtitle": "{\"text\": \"Вожак иллагеров\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"illagerinvasion:invoker\" scale=\"1.17\"></entity></column><column><p>Сидит в особняке в тёмном лесу. Призывает зубы и вексов: сбивай его издалека.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1560
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_illager"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Вызывателя",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "illagerinvasion:primal_essence",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/illagerinvasion_invoker"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+   }
+  }
+ }
+}

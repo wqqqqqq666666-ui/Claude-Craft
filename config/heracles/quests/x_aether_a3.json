@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aether:incubator",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aether_a3.png",
+  "title": "{\"text\": \"6. Свой моа\"}",
+  "subtitle": "{\"text\": \"Инкубатор и лепестки\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"aether:incubator\" scale=\"2\"></item></column></columns><p>Инкубатор греют амброзиумом. Птенца корми лепестками эхора, потом надень седло.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"aether:holystone;aether:holystone;aether:holystone;aether:holystone;aether:ambrosium_torch;aether:holystone;aether:holystone;aether:holystone;aether:holystone\" r=\"aether:incubator\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2508
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Вырасти моа в инкубаторе",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aether:incubator",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "aether:incubate_moa"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:saddle",
+    "count": 1
+   }
+  }
+ }
+}

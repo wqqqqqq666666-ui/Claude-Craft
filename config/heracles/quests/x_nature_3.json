@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:sniffer_egg",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_nature_3.png",
+  "title": "{\"text\": \"4. Древние яйца\"}",
+  "subtitle": "{\"text\": \"Земля до времени\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:sniffer_egg\" scale=\"2\"></item></column></columns><p>Подозрительный гравий на раскопках. Из него вылупится доисторический зверь.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1708
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_nature"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди окаменевшее яйцо",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:sniffer_egg",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "species:species/v2/obtain_petrified_egg"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

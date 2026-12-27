@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:enchanting_apparatus",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ars_2.png",
+  "title": "{\"text\": \"5. Чародейский аппарат\"}",
+  "subtitle": "{\"text\": \"Главный станок\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"ars_nouveau:enchanting_apparatus\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>На нём делают сильные вещи: книги, амулеты, мантии. Предмет кладут в центр, остальное на пьедесталы вокруг.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Стоит на Чародейском ядре. Вокруг поставь пьедесталы с ингредиентами.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:gold_nugget;ars_nouveau:sourcestone;minecraft:gold_nugget;minecraft:gold_ingot;minecraft:diamond;minecraft:gold_ingot;minecraft:gold_nugget;ars_nouveau:sourcestone;minecraft:gold_nugget\" r=\"ars_nouveau:enchanting_apparatus\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -72
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ars"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай аппарат",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ars_nouveau:enchanting_apparatus",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/ars_nouveau_enchanting_apparatus"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:source_gem",
+    "count": 12
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:creeper_head",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_head.png",
+  "title": "{\"text\": \"Голова на полку\"}",
+  "subtitle": "{\"text\": \"Работа для крипера\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Заряженный крипер, взорвав зомби, скелета или крипера, срывает с него голову. Нужна гроза и железные нервы.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"0.5 0.5\"><column><item item=\"minecraft:creeper_head\" scale=\"2\"></item></column><column><item item=\"minecraft:zombie_head\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -357,
+     -28
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь любую голову",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:creeper_head",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_creeper_head"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:vampiric_glove",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  }
+ }
+}

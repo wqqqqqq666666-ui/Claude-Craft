@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "deeperdarker:resonarium_plate",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_deeper_2.png",
+  "title": "{\"text\": \"5. Резонариевая плита\"}",
+  "subtitle": "{\"text\": \"Деталь брони V\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"deeperdarker:resonarium_plate\" scale=\"2\"></item></column></columns><p>Резонарий падает с тины, большой чёрной слизи Иной стороны. Щитки дают броненосцы и черепахи.</p><p>Название в игре: <b>Резонариевая пластина</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"deeperdarker:resonarium;deeperdarker:resonarium;deeperdarker:resonarium;deeperdarker:resonarium;minecraft:armadillo_scute;minecraft:armadillo_scute;minecraft:armadillo_scute;minecraft:armadillo_scute;\" r=\"deeperdarker:resonarium_plate\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1848
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_deeper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери плиту",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "deeperdarker:resonarium_plate",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/deeperdarker_resonarium_plate"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

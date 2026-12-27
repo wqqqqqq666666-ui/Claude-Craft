@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:goat_horn",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_0.png",
+  "title": "{\"text\": \"Доска объявлений\"}",
+  "subtitle": "{\"text\": \"Делай что нравится, порядок любой\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Сюжету эти дела не нужны. Зато добыча тут такая, какой нет больше нигде. Все задания открыты сразу.</p></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -351,
+     -361
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m02"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Показать",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:goat_horn",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

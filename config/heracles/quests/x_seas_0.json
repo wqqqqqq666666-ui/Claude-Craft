@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:oak_boat",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_seas_0.png",
+  "title": "{\"text\": \"1. Корабль на горизонте\"}",
+  "subtitle": "{\"text\": \"Первый абордаж\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:oak_boat\" scale=\"2\"></item></column></columns><p>Подплывай с кормы. На фрегате враги на всех палубах.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -732
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_seas"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди корабль Seven Seas",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:oak_boat",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/dungeons_arise_seven_seas_pirate_junk"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 12
+   }
+  }
+ }
+}

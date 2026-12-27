@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "paladins:iron_claymore",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_warrior_w1.png",
+  "title": "{\"text\": \"Железный клинок\"}",
+  "subtitle": "{\"text\": \"Оружие, ступень I\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.333 0.333 0.333\"><column><item item=\"paladins:iron_claymore\" scale=\"2\"></item></column><column><item item=\"rogues:iron_double_axe\" scale=\"2\"></item></column><column><item item=\"rogues:iron_glaive\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:iron_ingot;;minecraft:stick;minecraft:iron_ingot;\" r=\"paladins:iron_claymore\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Материалы есть с первого дня.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Хватит любого из этих. Оружие других модов той же ступени бьёт с такой же силой, а трофеи с боссов закаляют его на наковальне: смотри «Закалку» в разделе «Справочник: бой».</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -181,
+     -250
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_warrior"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь оружие ступени I",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "paladins:iron_claymore",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/warrior_w1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:wheat",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_help_2.png",
+  "title": "{\"text\": \"3. Урожай без мотыги\"}",
+  "subtitle": "{\"text\": \"Правая кнопка\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:wheat\" scale=\"2\"></item></column></columns><p>Правая кнопка по спелой грядке: урожай соберётся, семена сядут обратно.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1880
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_help"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери пшеницу",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:wheat",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_wheat"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 1
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bone_meal",
+    "count": 8
+   }
+  }
+ }
+}

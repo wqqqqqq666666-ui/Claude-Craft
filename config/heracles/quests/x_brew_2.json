@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "brewinandchewin:flaxen_cheese_wheel",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_brew_2.png",
+  "title": "{\"text\": \"3. Сыр\"}",
+  "subtitle": "{\"text\": \"Созревает на полке\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"brewinandchewin:flaxen_cheese_wheel\" scale=\"2\"></item></column></columns><p>Залей в бочонок ведро молока, добавь коричневый гриб, семена тыквы и сахар. Готовый сыр перелей в соты и поставь круг дозревать.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1164
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_brew"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай сыр",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "brewinandchewin:flaxen_cheese_wheel",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "brewinandchewin:main/ferment_cheese"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:milk_bucket",
+    "count": 1
+   }
+  }
+ }
+}

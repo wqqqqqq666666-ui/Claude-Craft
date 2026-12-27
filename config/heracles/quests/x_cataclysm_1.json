@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:packed_ice",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_cataclysm_1.png",
+  "title": "{\"text\": \"3. Маледиктус\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"cataclysm:maledictus\" scale=\"1.09\"></entity></column><column><p>За печатной дверью темницы тронь проклятое надгробие. Полный разбор боя смотри в разделе «Главное», глава V.</p><p>Появляется с этапа IV, в новых землях.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2456
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_cataclysm"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Маледиктус",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:packed_ice",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/cataclysm_maledictus"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  }
+ }
+}

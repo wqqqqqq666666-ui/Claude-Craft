@@ -1,0 +1,56 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "rogues:arms_workbench",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/k0.png",
+  "title": "{\"text\": \"Оружейная станция\"}",
+  "subtitle": "{\"text\": \"Оружие и латы Мечника\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"rogues:arms_workbench\" scale=\"2\"></item></column></columns><p>Поставь рядом с безработным жителем. Он станет торговцем и будет продавать вещи Мечника. Некроманту нужна коса, её делают на обычном верстаке.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:paper;minecraft:iron_ingot;minecraft:white_wool;minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks;;;\" r=\"rogues:arms_workbench\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     2164
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "k_a"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Сделано",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "rogues:arms_workbench",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  }
+ }
+}

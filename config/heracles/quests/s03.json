@@ -1,0 +1,63 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:compass",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s03.png",
+  "title": "{\"text\": \"Где главный босс?\"}",
+  "subtitle": "{\"text\": \"Метка на миникарте\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Поставит на миникарту метку: логово главного босса текущей главы. Для остальных боссов и мест есть кнопка «Поставить метку» в самих заданиях.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     2064
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": true,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m06"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Нужна метка",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:compass",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:command",
+   "title": "Метка: главный босс",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:compass",
+     "count": 1
+    }
+   },
+   "command": "function dungeon_saga:map/again"
+  }
+ }
+}

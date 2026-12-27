@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:fire_charge",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_5.png",
+  "title": "{\"text\": \"11. Эхо Тироса\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"irons_spellbooks:fire_boss\" scale=\"1.17\"></entity></column><column><p>Примени призыватель в главном зале цитадели. Полный разбор боя смотри в разделе «Главное», глава V.</p><p>Название в игре: <b>Эхо Тироса, первого огненосца</b></p><p>Появляется с этапа III, в новых землях.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -244
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Эхо Тироса",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:fire_charge",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/irons_spellbooks_fire_boss"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  }
+ }
+}

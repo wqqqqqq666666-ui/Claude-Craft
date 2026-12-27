@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apotheosis:gem_cutting_table",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_apoth_1.png",
+  "title": "{\"text\": \"4. Огранка\"}",
+  "subtitle": "{\"text\": \"Самоцветы сильнее\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apotheosis:gem_cutting_table\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Слабые камни не выкидывай: два одинаковых складываются в один получше.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Два одинаковых самоцвета и пыль дают камень лучше. Носи камни в мешочке для самоцветов: поднятые ложатся в него сами.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:smooth_stone;minecraft:shears;minecraft:smooth_stone;minecraft:oak_planks;apotheosis:gem_dust;minecraft:oak_planks;minecraft:oak_planks;;minecraft:oak_planks\" r=\"apotheosis:gem_cutting_table\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     172
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_apoth"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай стол огранки",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "apotheosis:gem_cutting_table",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/apotheosis_gem_cutting_table"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "apotheosis:gem_dust",
+    "count": 8
+   }
+  }
+ }
+}

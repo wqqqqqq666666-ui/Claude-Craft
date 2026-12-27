@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:copper_block",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_friends_a0.png",
+  "title": "{\"text\": \"1. Медный голем\"}",
+  "subtitle": "{\"text\": \"Друг из меди\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:copper_block\" scale=\"2\"></item></column></columns><p>Два медных блока друг на друга и сверху тыква. Бегает и жмёт кнопки, со временем зеленеет.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1152
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_friends"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери медного голема",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:copper_block",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "friendsandfoes:adventure/summon_copper_golem"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:copper_ingot",
+    "count": 9
+   }
+  }
+ }
+}

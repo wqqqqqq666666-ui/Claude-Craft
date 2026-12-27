@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "paladins:netherite_claymore",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_warrior_w3.png",
+  "title": "{\"text\": \"Кровавый клинок\"}",
+  "subtitle": "{\"text\": \"Оружие, ступень III\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.333 0.333 0.333\"><column><item item=\"paladins:netherite_claymore\" scale=\"2\"></item></column><column><item item=\"rogues:netherite_double_axe\" scale=\"2\"></item></column><column><item item=\"rogues:netherite_glaive\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Кузнечный стол</font></h2><recipe k=\"smith\" g=\"dungeon_saga:storm_orb;paladins:diamond_claymore;irons_spellbooks:arcane_ingot\" r=\"paladins:netherite_claymore\"></recipe><h2><font color=\"#F3D27A\">Способность: Раскол пространства</font></h2><p>Разрез вдоль взгляда на 5 блоков.</p><p>Клавиша <b>X</b>.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>Память.</b> Дерись этим оружием с боссом, и оно его запомнит. Каждые три новых босса дают звание, от «Испытанного» до «Богоубийцы». С III ступени звание даёт до +14% силы. При ковке следующей ступени память переходит, так что улучшай своё, а не делай новое.</p></blockquote><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Кузнечный стол.</b> Сфера бури + алмазное оружие класса + волшебный слиток.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Хватит любого из этих. Оружие других модов той же ступени бьёт с такой же силой, а трофеи с боссов закаляют его на наковальне: смотри «Закалку» в разделе «Справочник: бой».</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -181,
+     -178
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_warrior_w2"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь оружие ступени III",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "paladins:netherite_claymore",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/warrior_w3"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

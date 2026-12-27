@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:arcane_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_1.png",
+  "title": "{\"text\": \"5. Волшебный слиток\"}",
+  "subtitle": "{\"text\": \"Нужен для III ступени\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:arcane_ingot\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Слиток нужен на каждую вещь III ступени: четыре на броню и один на оружие.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Эссенция волшебства падает с колдунов и лежит в сундуках. Боссы II главы тоже дают по слитку.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"irons_spellbooks:arcane_essence;irons_spellbooks:arcane_essence;irons_spellbooks:arcane_essence;irons_spellbooks:arcane_essence;minecraft:gold_ingot;irons_spellbooks:arcane_essence;irons_spellbooks:arcane_essence;irons_spellbooks:arcane_essence;irons_spellbooks:arcane_essence\" r=\"irons_spellbooks:arcane_ingot\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -352
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь волшебный слиток",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:arcane_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/irons_spellbooks_arcane_ingot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:arcane_essence",
+    "count": 6
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:purpur_block",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ender_1.png",
+  "title": "{\"text\": \"2. Замок Края\"}",
+  "subtitle": "{\"text\": \"Призрак на башне\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:purpur_block\" scale=\"2\"></item></column></columns><p>На самом верху живёт огромный фантом.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -1124
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ender"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди замок Края",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:purpur_block",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/nova_structures_end_castle"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

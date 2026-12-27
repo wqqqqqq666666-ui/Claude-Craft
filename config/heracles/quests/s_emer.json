@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald_block",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_emer.png",
+  "title": "{\"text\": \"Почти миллионер\"}",
+  "subtitle": "{\"text\": \"Поторгуйся\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Крестьяне берут пшеницу и морковь, лучник палки, кузнец уголь. Накопи девять изумрудов.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:emerald_block\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -181,
+     -136
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай изумрудный блок",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:emerald_block",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_emerald_block"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:golden_hook",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 9
+   }
+  }
+ }
+}

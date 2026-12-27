@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "undergarden:catalyst",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_under_0.png",
+  "title": "{\"text\": \"1. Катализатор\"}",
+  "subtitle": "{\"text\": \"Ключ от портала\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"undergarden:catalyst\" scale=\"2\"></item></column></columns><p>Рамка из каменных кирпичей, по форме как портал в Незер.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:copper_ingot;minecraft:stone;minecraft:copper_ingot;minecraft:stone;minecraft:ender_pearl;minecraft:stone;minecraft:copper_ingot;minecraft:stone;minecraft:copper_ingot\" r=\"undergarden:catalyst\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2336
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_under"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай Катализатор",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "undergarden:catalyst",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/undergarden_catalyst"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

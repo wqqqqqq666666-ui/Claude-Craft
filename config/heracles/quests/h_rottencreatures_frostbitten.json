@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:snowball",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_rottencreatures_frostbitten.png",
+  "title": "{\"text\": \"Обмороженные\"}",
+  "subtitle": "{\"text\": \"Убей: 8\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"rottencreatures:frostbitten\" scale=\"1.75\"></entity></column><column><p>Снежные земли.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1660
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h1"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Обмороженные",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:snowball",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "rottencreatures:frostbitten"
+   },
+   "amount": 8
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:packed_ice",
+    "count": 16
+   }
+  }
+ }
+}

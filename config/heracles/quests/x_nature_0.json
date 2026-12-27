@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:honeycomb",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_nature_0.png",
+  "title": "{\"text\": \"1. Косолапый\"}",
+  "subtitle": "{\"text\": \"Любит сладкое\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:honeycomb\" scale=\"2\"></item></column></columns><p>Брось соты рядом. Сытый медведь не нападает.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1672
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_nature"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Покорми медведя сотами",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:honeycomb",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "naturalist:husbandry/feed_bear_honeycomb"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:honeycomb",
+    "count": 4
+   }
+  }
+ }
+}

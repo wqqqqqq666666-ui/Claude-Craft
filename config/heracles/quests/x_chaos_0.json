@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "born_in_chaos_v1:dark_metal_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_chaos_0.png",
+  "title": "{\"text\": \"2. Тёмный металл\"}",
+  "subtitle": "{\"text\": \"Деталь брони V\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"born_in_chaos_v1:dark_metal_ingot\" scale=\"2\"></item></column></columns><p>С нежити в чёрных латах падает груда тёмного металла. Плавильная печь сделает из неё слиток. Девять кусочков тоже дают слиток.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1768
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_chaos"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Выплави тёмный металл",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "born_in_chaos_v1:dark_metal_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/born_in_chaos_v1_dark_metal_ingot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 12
+   }
+  }
+ }
+}

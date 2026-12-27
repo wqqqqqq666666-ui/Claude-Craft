@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:warped_fungus",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_bygonenether_warped_enderman.png",
+  "title": "{\"text\": \"Искажённые\"}",
+  "subtitle": "{\"text\": \"Убей: 4\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"bygonenether:warped_enderman\" scale=\"1.17\"></entity></column><column><p>Искажённый лес.</p><p>Название в игре: <b>Искажённый эндермен</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     2112
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h3"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Искажённые",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:warped_fungus",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "bygonenether:warped_enderman"
+   },
+   "amount": 4
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 8
+   }
+  }
+ }
+}

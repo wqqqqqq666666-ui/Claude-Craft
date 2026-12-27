@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:spawner",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_apoth_a2.png",
+  "title": "{\"text\": \"6. Рассадник\"}",
+  "subtitle": "{\"text\": \"Своя ферма мобов\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:spawner\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Своя ферма даёт опыт и добычу без походов.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Кирка с шёлковым касанием снимает спавнер целиком. Сахар и часы ускоряют его, маринованный паучий глаз прибавляет мобов: нажимай ими на рассадник.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     208
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_apoth"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Забери рассадник шёлковым касанием",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:spawner",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "apothic_spawners:root"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

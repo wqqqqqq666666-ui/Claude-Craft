@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:soul_lantern",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_bomd_1.png",
+  "title": "{\"text\": \"3. Ночной лич\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"bosses_of_mass_destruction:lich\" scale=\"1.35\"></entity></column><column><p>Поставь четыре Звезды души на алтарь наверху башни. Полный разбор боя смотри в разделе «Главное», глава II.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2872
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_bomd"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Ночной лич",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:soul_lantern",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/bosses_of_mass_destruction_lich"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

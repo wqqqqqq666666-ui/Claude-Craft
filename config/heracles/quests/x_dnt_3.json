@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cobweb",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dnt_3.png",
+  "title": "{\"text\": \"4. Склеп нежити\"}",
+  "subtitle": "{\"text\": \"Тёмные коридоры\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:cobweb\" scale=\"2\"></item></column></columns><p>Открывается с этапа II. Много спавнеров: ломай или закрывай факелами.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -560
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dnt"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди склеп",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:cobweb",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/nova_structures_undead_crypt"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

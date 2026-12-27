@@ -1,0 +1,8 @@
+name = "villagesandpillages-neoforge-2.0.1+mc1.21.1.jar"
+filename = "villagesandpillages-neoforge-2.0.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/klXONLDA/versions/GfHsyvpo/villagesandpillages-neoforge-2.0.1%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "bed86828f08e9b53bfccbec489e3979a64951196e8dd6dd64c0376e5eceaf4733afe5ca0b9d2401a3db01fa04bbc712bd2a390a50cb9390dadaff11717ed84e2"

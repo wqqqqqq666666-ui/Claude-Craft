@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:snow_block",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_rise_0.png",
+  "title": "{\"text\": \"1. Йети Скор\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"block_factorys_bosses:yeti\" scale=\"0.88\"></entity></column><column><p>Ледяной пик с костями в снежной равнине. Полный разбор боя смотри в разделе «Главное», глава II.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2248
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_rise"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Йети Скор",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:snow_block",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/block_factorys_bosses_yeti"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

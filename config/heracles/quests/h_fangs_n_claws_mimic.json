@@ -1,0 +1,72 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_fangs_n_claws_mimic.png",
+  "title": "{\"text\": \"Мимики\"}",
+  "subtitle": "{\"text\": \"Убей: 2\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"fangs_n_claws:mimic\" scale=\"2.5\"></entity></column><column><p>Притворяются сундуками.</p><p>Название в игре: <b>Mimic</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1904
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h2"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Мимики",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chest",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "fangs_n_claws:mimic"
+   },
+   "amount": 2
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 9
+  },
+  "r1": {
+   "type": "heracles:loottable",
+   "title": "Трофеи",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chest",
+     "count": 1
+    }
+   },
+   "loot_table": "dungeon_saga:chest/bonus"
+  }
+ }
+}

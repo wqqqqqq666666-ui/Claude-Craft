@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "undergarden:forgotten_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_under_a1.png",
+  "title": "{\"text\": \"6. Забвенный слиток\"}",
+  "subtitle": "{\"text\": \"Девять самородков\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"undergarden:forgotten_ingot\" scale=\"2\"></item></column></columns><p>Самородки лежат в катакомбах и падают со стража. Из слитка делают лучшие инструменты мода, им же закаляют оружие.</p><p>Название в игре: <b>Слиток забвенного металла</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"undergarden:forgotten_nugget;undergarden:forgotten_nugget;undergarden:forgotten_nugget;undergarden:forgotten_nugget;undergarden:forgotten_nugget;undergarden:forgotten_nugget;undergarden:forgotten_nugget;undergarden:forgotten_nugget;undergarden:forgotten_nugget\" r=\"undergarden:forgotten_ingot\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2264
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_under"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Выкуй забвенный слиток",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "undergarden:forgotten_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "undergarden:undergarden/forgotten_ingot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

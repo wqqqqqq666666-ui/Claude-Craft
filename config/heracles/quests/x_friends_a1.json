@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:glow_berries",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_friends_a1.png",
+  "title": "{\"text\": \"2. Остроликий\"}",
+  "subtitle": "{\"text\": \"Боится темноты\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:glow_berries\" scale=\"2\"></item></column></columns><p>Живёт в пышных пещерах. Дай светящиеся ягоды: будет показывать тёмные места, где появляются мобы.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1152
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_friends"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Приручи остроликого",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:glow_berries",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "friendsandfoes:husbandry/tame_a_glare"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:glow_berries",
+    "count": 12
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_help_1.png",
+  "title": "{\"text\": \"2. Унести сундук\"}",
+  "subtitle": "{\"text\": \"Carry On\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:chest\" scale=\"2\"></item></column></columns><p>Присядь и нажми правую кнопку пустой рукой: понесёшь сундук вместе с вещами. Зверей тоже можно.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks;;minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks\" r=\"minecraft:chest\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1844
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_help"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай сундук",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_chest"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 1
+  }
+ }
+}

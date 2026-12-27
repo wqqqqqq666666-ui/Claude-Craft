@@ -1,0 +1,8 @@
+name = "RPG-Excalibur-Animations.zip"
+filename = "RPG-Excalibur-Animations.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yiTthr0O/versions/UqCWihIN/EFA%201.10.4%20Hotfix%204.zip"
+hash-format = "sha512"
+hash = "1dd060883cca14adc6b8545117f8e0bfb87e3fe4e933a619f7b7b46d47cc1140a77e3f61c779ba8a99952cad4bcca74754e96c54becc6ba110f98e6200e263a7"

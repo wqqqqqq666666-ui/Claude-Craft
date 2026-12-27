@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:stone_brick_wall",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_hidden_4.png",
+  "title": "{\"text\": \"5. Замок\"}",
+  "subtitle": "{\"text\": \"Valhelsia\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:stone_brick_wall\" scale=\"2\"></item></column></columns><p>Во дворе безопасно, внутри нет.</p><p>Появляется с этапа II, в новых землях.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -8
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_hidden"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди замок",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:stone_brick_wall",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/valhelsia_structures_castle"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   }
+  }
+ }
+}

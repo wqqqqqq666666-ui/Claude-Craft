@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "fantasy_weapons:blazing_stone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arsenal_0.png",
+  "title": "{\"text\": \"1. Пылающий камень\"}",
+  "subtitle": "{\"text\": \"Из него куют легенды\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"fantasy_weapons:blazing_stone\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Без него не сделать почти ничего из мода.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Нужен почти для каждого рецепта мода. Нажми R на камне: покажет, где взять.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:glowstone_dust;minecraft:blaze_powder;minecraft:glowstone_dust;minecraft:blaze_powder;minecraft:stone;minecraft:blaze_powder;minecraft:glowstone_dust;minecraft:blaze_powder;minecraft:glowstone_dust\" r=\"fantasy_weapons:blazing_stone*2\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1024
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arsenal"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь пылающий камень",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "fantasy_weapons:blazing_stone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/fantasy_weapons_blazing_stone"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

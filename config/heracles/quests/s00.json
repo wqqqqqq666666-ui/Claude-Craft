@@ -1,0 +1,58 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:clock",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s00.png",
+  "title": "{\"text\": \"Правила ночи\"}",
+  "subtitle": "{\"text\": \"Почему нельзя бродить в темноте\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p><font color=\"#F0CD78\">•</font> Ночью мобы быстрее и бьют на 10% сильнее</p><p><font color=\"#F0CD78\">•</font> Раз в полторы минуты на одиночек под открытым небом выходит охота</p><p><font color=\"#F0CD78\">•</font> У костра охота не находит, а враги слабеют</p><p>Утро наступит, если спят хотя бы 60% игроков.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -351,
+     1983
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m03"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Ясно",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:clock",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:torch",
+    "count": 16
+   }
+  }
+ }
+}

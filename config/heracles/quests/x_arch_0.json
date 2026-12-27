@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "betterarcheology:iron_brush",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arch_0.png",
+  "title": "{\"text\": \"1. Железная кисть\"}",
+  "subtitle": "{\"text\": \"Копает быстрее\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"betterarcheology:iron_brush\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Без кисти подозрительный песок просто рассыплется вместе с находкой.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Подозрительный песок и гравий чисти правой кнопкой, пока не покажется вещь.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:feather;;;minecraft:iron_ingot;;;minecraft:stick;;\" r=\"betterarcheology:iron_brush\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     500
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arch"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай кисть",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "betterarcheology:iron_brush",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/betterarcheology_iron_brush"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

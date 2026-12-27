@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:blaze_powder",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_monsterplus_desert_sorceress.png",
+  "title": "{\"text\": \"Пустынная колдунья\"}",
+  "subtitle": "{\"text\": \"Убей: 2\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"monsterplus:desert_sorceress\" scale=\"1.75\"></entity></column><column><p>Жжёт огнём. Держи расстояние.</p><p>Название в игре: <b>Desert Sorceress</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     2492
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h5"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Пустынная колдунья",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:blaze_powder",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "monsterplus:desert_sorceress"
+   },
+   "amount": 2
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

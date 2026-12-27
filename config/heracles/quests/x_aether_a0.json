@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aether:altar",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aether_a0.png",
+  "title": "{\"text\": \"3. Алтарь\"}",
+  "subtitle": "{\"text\": \"Чары и починка\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"aether:altar\" scale=\"2\"></item></column></columns><p>Чинит вещи и зачаровывает руду. Топливо: амброзиум.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"aether:holystone;aether:holystone;aether:holystone;aether:holystone;aether:zanite_gemstone;aether:holystone;aether:holystone;aether:holystone;aether:holystone\" r=\"aether:altar\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2544
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай алтарь",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aether:altar",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "aether:craft_altar"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aether:ambrosium_shard",
+    "count": 16
+   }
+  }
+ }
+}

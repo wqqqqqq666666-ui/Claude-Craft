@@ -1,0 +1,8 @@
+name = "knightquest-neoforge-1.21.1-1.9.4.jar"
+filename = "knightquest-neoforge-1.21.1-1.9.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VEOQ4Jz4/versions/xSSl8brL/knightquest-neoforge-1.21.1-1.9.4.jar"
+hash-format = "sha512"
+hash = "a9773bd93a50d6addafb265ec725606ad7210210060aeaa6689af02409468465e8313576f004c9c275ebe4a59acbb09e35b3faf1b01604733f4122bc14c7b3e2"

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "archers:archer_armor_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_archer_a1.png",
+  "title": "{\"text\": \"Лучник\"}",
+  "subtitle": "{\"text\": \"Броня, ступень I\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"archers:archer_armor_head\" scale=\"2\"></item></column><column><item item=\"archers:archer_armor_chest\" scale=\"2\"></item></column><column><item item=\"archers:archer_armor_legs\" scale=\"2\"></item></column><column><item item=\"archers:archer_armor_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Голова</font></h2><recipe k=\"craft\" g=\"minecraft:leather;minecraft:leather;minecraft:leather;minecraft:chain;;minecraft:chain;;;\" r=\"archers:archer_armor_head\"></recipe><h2><font color=\"#F3D27A\">Верх</font></h2><recipe k=\"craft\" g=\"minecraft:chain;;minecraft:chain;minecraft:leather;minecraft:leather;minecraft:leather;minecraft:leather;minecraft:leather;minecraft:leather\" r=\"archers:archer_armor_chest\"></recipe><h2><font color=\"#F3D27A\">Штаны</font></h2><recipe k=\"craft\" g=\"minecraft:chain;minecraft:chain;minecraft:chain;minecraft:leather;;minecraft:leather;minecraft:leather;;minecraft:leather\" r=\"archers:archer_armor_legs\"></recipe><h2><font color=\"#F3D27A\">Обувь</font></h2><recipe k=\"craft\" g=\"minecraft:chain;;minecraft:chain;minecraft:leather;;minecraft:leather;;;\" r=\"archers:archer_armor_feet\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Материалы есть с первого дня.</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +8% урона стрел, натяжение быстрее на 5%</p><p><b>4 части.</b> Метка охотника. Три попадания в одного врага метят его: твой урон по нему +8%.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -238
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_archer"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "archers:archer_armor_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/archer_a1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+   }
+  }
+ }
+}

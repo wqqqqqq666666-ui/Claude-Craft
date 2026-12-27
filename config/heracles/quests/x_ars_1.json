@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "ars_nouveau:source_gem",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ars_1.png",
+  "title": "{\"text\": \"3. Самоцвет истока\"}",
+  "subtitle": "{\"text\": \"Топливо магии\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"ars_nouveau:source_gem\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Из самоцвета истока делают почти всё в моде: машины, книги, банки.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Камера наполнения превращает аметист или лазурит в самоцвет истока.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"ars_nouveau:archwood_planks;minecraft:gold_ingot;ars_nouveau:archwood_planks;ars_nouveau:archwood_planks;;ars_nouveau:archwood_planks;ars_nouveau:archwood_planks;minecraft:gold_ingot;ars_nouveau:archwood_planks\" r=\"ars_nouveau:imbuement_chamber\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -108
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ars"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь самоцвет истока",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "ars_nouveau:source_gem",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/ars_nouveau_source_gem"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:amethyst_shard",
+    "count": 12
+   }
+  }
+ }
+}

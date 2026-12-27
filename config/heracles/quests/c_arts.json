@@ -1,0 +1,56 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:amethyst_shard",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/c_arts.png",
+  "title": "{\"text\": \"Искусства\"}",
+  "subtitle": "{\"text\": \"Вкладка на клавише K\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Нажми K и открой вкладку «Искусства». Там новые приёмы класса, их берут за отдельные очки.</p><h2><font color=\"#F3D27A\">Откуда очки</font></h2><p>Очко дают за новых боссов. Повторная победа над тем же боссом не считается.</p><p><font color=\"#F0CD78\">•</font> Очки приходят на 1, 2, 4, 6, 9, 12, 16 и 20 боссе</p><p><font color=\"#F0CD78\">•</font> Всего восемь очков, на всё не хватит: выбирай</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Сменил класс: все очки искусств вернутся, раздай их заново.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -524
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "c_top"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Нашёл вкладку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:amethyst_shard",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

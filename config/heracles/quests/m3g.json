@@ -1,0 +1,71 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:legend_core",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m3g.png",
+  "title": "{\"text\": \"Комплект IV\"}",
+  "subtitle": "{\"text\": \"Легендарная броня\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Надень все четыре части. Сердец легенды хватает с боссов этой главы. Каждый босс приходит один раз, поэтому трать с умом: сперва броня.</p><h2><font color=\"#F3D27A\">Кузнечный стол</font></h2><recipe k=\"smith\" g=\"dungeon_saga:legend_core;rogues:netherite_berserker_armor_chest;irons_spellbooks:mithril_ingot\" r=\"dungeon_saga:warrior_legend_chest\"></recipe><p>На картинке нагрудник Мечника. У каждого класса своя броня, правило одно: сердце, вещь прошлой ступени и материал.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Лишнее сердце улучшает и оружие.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -357,
+     -250
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m30"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Надень полный комплект IV",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:legend_core",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/4"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:command",
+   "title": "Метка: главный босс",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:compass",
+     "count": 1
+    }
+   },
+   "command": "execute in minecraft:overworld positioned as @s run function dungeon_saga:map/3"
+  },
+  "r1": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 11
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:carved_pumpkin",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_chaos_2.png",
+  "title": "{\"text\": \"5. Лорд Тыквоголов\"}",
+  "subtitle": "{\"text\": \"Хозяин Хэллоуина\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"born_in_chaos_v1:lord_pumpkinhead\" scale=\"1.17\"></entity></column><column><p>Полей эликсиром Злобную тыкву скверны. Скачет на коне: сначала спешь его.</p></column></columns><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"born_in_chaos_v1:evil_carved_pumpkin;born_in_chaos_v1:smoldering_infernal_ember;minecraft:candle;;;;;;\" r=\"born_in_chaos_v1:infernal_evil_pumpkin\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1696
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_chaos"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Лорда Тыквоголова",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:carved_pumpkin",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/born_in_chaos_v1_lord_pumpkinhead"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 4
+   }
+  }
+ }
+}

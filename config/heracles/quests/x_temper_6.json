@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:divine_soulshard",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_temper_6.png",
+  "title": "{\"text\": \"7. Осколок Тироса\"}",
+  "subtitle": "{\"text\": \"Кража жизни\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:divine_soulshard\" scale=\"2\"></item></column></columns><p>Iron's Spells, Эхо Тироса. Часть урона возвращается здоровьем. Всего трофеев пятнадцать, подсказка есть на каждом.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     1268
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_temper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь осколок души",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:divine_soulshard",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/irons_spellbooks_divine_soulshard"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 16
+  }
+ }
+}

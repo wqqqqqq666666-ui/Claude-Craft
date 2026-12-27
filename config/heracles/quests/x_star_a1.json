@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:aethersent_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_star_a1.png",
+  "title": "{\"text\": \"4. Метеоритный дождь\"}",
+  "subtitle": "{\"text\": \"Загадай желание\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"eternal_starlight:aethersent_ingot\" scale=\"2\"></item></column></columns><p>Просто смотри на небо. Упавшие камни копай: в них эфиросцент.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2092
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_star"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Застань метеоритный дождь",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:aethersent_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "eternal_starlight:witness_meteor_shower"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

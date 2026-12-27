@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:soul_torch",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_nature_4.png",
+  "title": "{\"text\": \"5. Палата Спектралибура\"}",
+  "subtitle": "{\"text\": \"С этапа II\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:soul_torch\" scale=\"2\"></item></column></columns><p>Призраки проверят тебя на прочность. Победишь: получишь меч, который зовёт духов.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1744
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_nature"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди палату Спектралибура",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:soul_torch",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/species_spectralibur_chamber"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 4
+   }
+  }
+ }
+}

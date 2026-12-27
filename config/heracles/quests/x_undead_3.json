@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_sword",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_undead_3.png",
+  "title": "{\"text\": \"4. Рыцарь ужаса\"}",
+  "subtitle": "{\"text\": \"Тяжёлые латы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"undead_unleashed:dreadknight\" scale=\"1.17\"></entity></column><column><p>Щит держит первый удар, дальше уходи за спину.</p><p>Появляется с этапа III.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -672
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_undead"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Рыцаря ужаса",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:netherite_sword",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/undead_unleashed_dreadknight"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 4
+   }
+  }
+ }
+}

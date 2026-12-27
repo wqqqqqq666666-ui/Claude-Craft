@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:warrior_myth_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m55.png",
+  "title": "{\"text\": \"Кузница мифа\"}",
+  "subtitle": "{\"text\": \"Броня V ступени из деталей боссов\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Последняя ступень</font></h2><p>Каждая часть куётся на верстаке: легендарная вещь твоего класса в центре, искра мифа и семь деталей из разных модов вокруг.</p><p><font color=\"#F0CD78\">•</font> Клавиша V: миф, у каждого класса свой</p><p><font color=\"#F0CD78\">•</font> Клавиша ё: рывок или взлёт</p><p><font color=\"#F0CD78\">•</font> Мечник носится рывками, Архимаг летает как в креативе, остальные на крыльях</p><p><font color=\"#F0CD78\">•</font> Детали с боссов каждый получает свои</p><h2><font color=\"#F3D27A\">Мифы классов</font></h2><p><font color=\"#F0CD78\">•</font> <b>Мечник, «Воплощение войны»</b>: 15 секунд ты бьёшь сильнее, быстрее и дальше, каждый второй удар пускает волну. Нужно 3 заряда Ярости.</p><p><font color=\"#F0CD78\">•</font> <b>Паладин, «Божественный суд»</b>: купол идёт за тобой 12 секунд и бережёт отряд, в конце удар светом. Нужна полная Энергия.</p><p><font color=\"#F0CD78\">•</font> <b>Хилер, «Обет жизни»</b>: лечит отряд, поднимает одного упавшего и 12 секунд не даёт умереть. Нужен полный Свет.</p><p><font color=\"#F0CD78\">•</font> <b>Лучник, «Небесный арсенал»</b>: 15 секунд каждое второе попадание выпускает шесть призрачных стрел. Нужна метка на враге.</p><p><font color=\"#F0CD78\">•</font> <b>Некромант, «Восстание душ»</b>: 20 секунд рядом пять призрачных воинов, проклятие усиливает отряд на 12%. Цена 10 душ.</p><p><font color=\"#F0CD78\">•</font> <b>Архимаг, «Рождение сверхновой»</b>: звезда стягивает врагов и бьёт огнём, льдом и арканой, в конце взрыв. Нужен Резонанс.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Рецепт любой вещи: наведи на неё и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -351,
+     257
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m5b"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Этап VI",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:warrior_myth_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:level/5"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  }
+ }
+}

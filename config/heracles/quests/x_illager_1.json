@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "illagerinvasion:platinum_sheet",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_illager_1.png",
+  "title": "{\"text\": \"3. Платина\"}",
+  "subtitle": "{\"text\": \"Деталь брони V\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"illagerinvasion:platinum_sheet\" scale=\"2\"></item></column></columns><p>Обломки падают с инквизиторов, разорителей и налётчиков.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"illagerinvasion:platinum_chunk;illagerinvasion:platinum_chunk;illagerinvasion:platinum_chunk;illagerinvasion:platinum_chunk;;;;;\" r=\"illagerinvasion:platinum_sheet\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1560
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_illager"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери платиновый лист",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "illagerinvasion:platinum_sheet",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/illagerinvasion_platinum_sheet"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 16
+   }
+  }
+ }
+}

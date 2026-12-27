@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeonsdelight:slime_noodles",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_monster_3.png",
+  "title": "{\"text\": \"4. Первая монстроеда\"}",
+  "subtitle": "{\"text\": \"Попробуй\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"dungeonsdelight:slime_noodles\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Проверь, какая еда даёт нужное умение.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Паучье мясо даёт лазать по стенам, чешуйницы сытость от копания.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1028
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_monster"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Съешь монстроеду",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeonsdelight:slime_noodles",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeonsdelight:main/eat_monster_food"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_carrot",
+    "count": 8
+   }
+  }
+ }
+}

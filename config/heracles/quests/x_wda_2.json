@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:minecart",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_wda_2.png",
+  "title": "{\"text\": \"3. Шахтёрский комплекс\"}",
+  "subtitle": "{\"text\": \"Глубоко под землёй\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:minecart\" scale=\"2\"></item></column></columns><p>Много руды и ещё больше врагов. Ставь факелы, чтобы найти выход.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -904
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_wda"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди шахтёрский комплекс",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:minecart",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeons_arise:find_mining_complex"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"criteria":{"p":{"trigger":"minecraft:placed_block","conditions":{"location":[{"condition":"minecraft:location_check","predicate":{"block":{"blocks":"#dungeon_saga:fires"}}}]}}},"rewards":{"function":"dungeon_saga:camp/place"}}

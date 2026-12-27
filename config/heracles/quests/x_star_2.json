@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:golem_steel_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_star_2.png",
+  "title": "{\"text\": \"7. Звёздный голем\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"eternal_starlight:starlight_golem\" scale=\"0.88\"></entity></column><column><p>Ищущее око в одной руке, красная пыль в другой: око поведёт в Кузницу голема. Полный разбор боя смотри в разделе «Главное», глава V.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2020
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_star"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Звёздный голем",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:golem_steel_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/eternal_starlight_starlight_golem"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  }
+ }
+}

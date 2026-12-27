@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:white_wool",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_legend_4.png",
+  "title": "{\"text\": \"5. Облачный голем\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"legendary_monsters:cloud_golem\" scale=\"0.97\"></entity></column><column><p>Храм высоко в небе. Полный разбор боя смотри в разделе «Главное», глава III.</p><p>Название в игре: <b>Клубинус, Голем туч</b></p><p>Появляется с этапа III, в новых землях.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2664
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_legend"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Облачный голем",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:white_wool",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/legendary_monsters_cloud_golem"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

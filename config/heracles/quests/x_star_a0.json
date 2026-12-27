@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:deepsilver_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_star_a0.png",
+  "title": "{\"text\": \"3. Глубинное серебро\"}",
+  "subtitle": "{\"text\": \"Местный металл\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"eternal_starlight:deepsilver_ingot\" scale=\"2\"></item></column></columns><p>Руда светится в камне. Первая настоящая броня этого мира.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2092
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_star"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь слиток глубинного серебра",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:deepsilver_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "eternal_starlight:obtain_deepsilver_ingot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

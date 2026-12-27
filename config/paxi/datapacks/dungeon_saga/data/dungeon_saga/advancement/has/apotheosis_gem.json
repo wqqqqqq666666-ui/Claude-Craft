@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"minecraft:paper"},"title":{"text":"Шаг саги"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"i":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"apotheosis:gem"}]}}}}

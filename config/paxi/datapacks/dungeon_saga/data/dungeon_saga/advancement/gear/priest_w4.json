@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"dungeon_saga:light_staff"},"title":{"text":"Оружие: Голос света"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["dungeon_saga:light_staff"]}]}}}}

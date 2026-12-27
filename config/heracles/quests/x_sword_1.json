@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "simplyswords:runic_tablet",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_sword_1.png",
+  "title": "{\"text\": \"2. Рунная табличка\"}",
+  "subtitle": "{\"text\": \"Начало силы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"simplyswords:runic_tablet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Табличка превращает незеритовое оружие в рунное.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Лежит в сундуках. С незеритовым оружием на кузнечном столе даёт рунное.</p><p>Название в игре: <b>Руническая скрижаль</b></p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     888
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_sword"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди рунную табличку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "simplyswords:runic_tablet",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "simplyswords:simplyswords"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

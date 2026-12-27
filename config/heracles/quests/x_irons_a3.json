@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:graybeard_staff",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_a3.png",
+  "title": "{\"text\": \"8. Посох\"}",
+  "subtitle": "{\"text\": \"Сильнее колдуешь\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:graybeard_staff\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>С посохом заклинания читаются быстрее и бьют сильнее. Полезен Архимагу и Хилеру.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Посох в руке ускоряет заклинания. Ледяной делают сами, другие лежат в башнях колдунов.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"irons_spellbooks:frosted_helve;irons_spellbooks:permafrost_shard;;;;;;;\" r=\"irons_spellbooks:ice_staff\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -316
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Получи посох",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:graybeard_staff",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "irons_spellbooks:irons_spellbooks/staff_root"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

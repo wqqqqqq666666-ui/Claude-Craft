@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "supplementaries:sack",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_house_2.png",
+  "title": "{\"text\": \"3. Мешок\"}",
+  "subtitle": "{\"text\": \"Сундук в руках\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"supplementaries:sack\" scale=\"2\"></item></column></columns><p>Держит вещи, даже когда его сломали. Много мешков замедляют.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"supplementaries:flax;minecraft:string;supplementaries:flax;supplementaries:flax;;supplementaries:flax;supplementaries:flax;supplementaries:flax;supplementaries:flax\" r=\"supplementaries:sack\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1572
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_house"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай мешок",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "supplementaries:sack",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/supplementaries_sack"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

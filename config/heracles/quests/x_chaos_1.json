@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "born_in_chaos_v1:transmuting_elixir",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_chaos_1.png",
+  "title": "{\"text\": \"4. Эликсир превращения\"}",
+  "subtitle": "{\"text\": \"Оживит тыкву\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"born_in_chaos_v1:transmuting_elixir\" scale=\"2\"></item></column></columns><p>Собирается со всего мира: конфеты с тыквенных мобов, катализатор из древнего города.</p><p>Название в игре: <b>Трансмутирующий эликсир</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:sculk_catalyst;born_in_chaos_v1:chaos_component;minecraft:chorus_fruit;minecraft:blaze_powder;minecraft:diamond;minecraft:turtle_scute;born_in_chaos_v1:holiday_candy;born_in_chaos_v1:intoxicating_decoction;minecraft:torchflower\" r=\"born_in_chaos_v1:transmuting_elixir\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1732
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_chaos"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай эликсир",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "born_in_chaos_v1:transmuting_elixir",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/born_in_chaos_v1_transmuting_elixir"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:skeleton_skull",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_yung_2.png",
+  "title": "{\"text\": \"3. Крепость нежити\"}",
+  "subtitle": "{\"text\": \"Много скелетов\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:skeleton_skull\" scale=\"2\"></item></column></columns><p>Щит вперёд: стреляют со всех сторон.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -388
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_yung"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Войди в крепость скелетов",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:skeleton_skull",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "betterdungeons:skeleton_dungeon"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:arrow",
+    "count": 64
+   }
+  }
+ }
+}

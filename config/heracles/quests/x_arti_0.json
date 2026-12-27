@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:lucky_scarf",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arti_0.png",
+  "title": "{\"text\": \"1. Первый артефакт\"}",
+  "subtitle": "{\"text\": \"Сундуки и подвалы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"artifacts:lucky_scarf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Сила артефакта не зависит от брони, поэтому они полезны и в первый день, и в последний.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Лежат в сундуках данжей и в маленьких подвалах с лампой под землёй. Надеваются в ячейки украшений.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     580
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arti"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди артефакт",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "artifacts:lucky_scarf",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "artifacts:amateur_archaeologist"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 8
+   }
+  }
+ }
+}

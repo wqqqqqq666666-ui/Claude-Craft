@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:nether_star",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/c_top.png",
+  "title": "{\"text\": \"Сила отряда\"}",
+  "subtitle": "{\"text\": \"Искусства и сочетания классов\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Две вещи, которые растут вместе с отрядом: искусства за боссов и сочетания за игру вдвоём.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     -569
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m06"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Понятно",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:nether_star",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

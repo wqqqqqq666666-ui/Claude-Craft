@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:moss_block",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_legend_0.png",
+  "title": "{\"text\": \"1. Первый храм\"}",
+  "subtitle": "{\"text\": \"Метка на миникарте\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:moss_block\" scale=\"2\"></item></column></columns><p>Мох в джунглях, лёд в снегах, павшее королевство на равнинах, пирамида в пустыне, облачный храм над горами. У каждого внутри свой страж.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2736
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_legend"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди любой храм мода",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:moss_block",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/legendary_monsters_mossy_temple"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   }
+  }
+ }
+}

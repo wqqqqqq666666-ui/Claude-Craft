@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:purpur_pillar",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_repur_2.png",
+  "title": "{\"text\": \"3. Небесный город\"}",
+  "subtitle": "{\"text\": \"С этапа IV\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:purpur_pillar\" scale=\"2\"></item></column></columns><p>Город Края посреди обычного мира. Шалкеры в комплекте.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     128
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_repur"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Побывай в надземном городе",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:purpur_pillar",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "repurposed_structures:city_overworld"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:shulker_shell",
+    "count": 2
+   }
+  }
+ }
+}

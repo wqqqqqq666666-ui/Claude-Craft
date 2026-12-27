@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:fire_charge",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_fangs_n_claws_imp.png",
+  "title": "{\"text\": \"Бесы\"}",
+  "subtitle": "{\"text\": \"Убей: 10\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"fangs_n_claws:imp\" scale=\"2.5\"></entity></column><column><p>Багровый лес и пустоши.</p><p>Название в игре: <b>Imp</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     2004
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h3"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Бесы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:fire_charge",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "fangs_n_claws:imp"
+   },
+   "amount": 10
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 12
+   }
+  }
+ }
+}

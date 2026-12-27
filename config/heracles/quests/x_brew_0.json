@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "brewinandchewin:keg",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_brew_0.png",
+  "title": "{\"text\": \"1. Бочонок на месте\"}",
+  "subtitle": "{\"text\": \"Температура важна\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"brewinandchewin:keg\" scale=\"2\"></item></column></columns><p>Рядом костёр: тепло. Рядом лёд: холод. Разным напиткам нужно разное.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:iron_ingot;minecraft:oak_planks;minecraft:iron_ingot;minecraft:iron_ingot;minecraft:honeycomb;minecraft:iron_ingot;minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks\" r=\"brewinandchewin:keg\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     1128
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_brew"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Поставь бочонок",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "brewinandchewin:keg",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "brewinandchewin:main/place_keg"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

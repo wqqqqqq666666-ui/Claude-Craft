@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:crafting_table",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_help_3.png",
+  "title": "{\"text\": \"4. Рецепты\"}",
+  "subtitle": "{\"text\": \"R и U\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:crafting_table\" scale=\"2\"></item></column></columns><p>Наведи на предмет: R покажет, как сделать, U где пригодится. Поиск @имя_мода покажет вещи одного мода.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:oak_planks;minecraft:oak_planks;;minecraft:oak_planks;minecraft:oak_planks;;;;\" r=\"minecraft:crafting_table\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1880
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_help"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай верстак",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:crafting_table",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_crafting_table"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 1
+  }
+ }
+}

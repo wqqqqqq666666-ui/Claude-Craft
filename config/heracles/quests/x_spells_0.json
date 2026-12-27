@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:enchanted_book",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_spells_0.png",
+  "title": "{\"text\": \"1. Меню «Навыки»\"}",
+  "subtitle": "{\"text\": \"Кнопка в инвентаре\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:enchanted_book\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Очко даётся на старте, за каждый этап мира два, за двух новых боссов ещё одно. Свиток с приёмом нажми правой кнопкой: он откроется без очка. Щелчок по изученному включает и выключает его, вместе работают шесть. Сбросить можно в любой момент бесплатно. Заклинания тратят ману: синяя полоска над едой, восстанавливается сама.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Открой инвентарь и нажми кнопку с книгой. Слева и справа два пути по пять приёмов. Щёлкни по приёму, он откроется за очко. Потом возьми оружие класса и жми 1, 2, 3.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     308
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_spells"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Выбери класс",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:enchanted_book",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:class/any"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:lapis_lazuli",
+    "count": 8
+   }
+  }
+ }
+}

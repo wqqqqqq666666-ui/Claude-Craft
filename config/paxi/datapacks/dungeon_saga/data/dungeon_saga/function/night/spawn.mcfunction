@@ -1,0 +1,19 @@
+execute store result score #r ds_t run random value 0..2
+execute if score $world ds_level matches 0 if score #r ds_t matches 0 run summon minecraft:zombie
+execute if score $world ds_level matches 0 if score #r ds_t matches 1 run summon minecraft:skeleton
+execute if score $world ds_level matches 0 if score #r ds_t matches 2 run summon minecraft:spider
+execute if score $world ds_level matches 1 if score #r ds_t matches 0 run summon born_in_chaos_v1:decaying_zombie
+execute if score $world ds_level matches 1 if score #r ds_t matches 1 run summon born_in_chaos_v1:decrepit_skeleton
+execute if score $world ds_level matches 1 if score #r ds_t matches 2 run summon minecraft:zombie
+execute if score $world ds_level matches 2 if score #r ds_t matches 0 run summon born_in_chaos_v1:dread_hound
+execute if score $world ds_level matches 2 if score #r ds_t matches 1 run summon born_in_chaos_v1:skeleton_thrasher
+execute if score $world ds_level matches 2 if score #r ds_t matches 2 run summon born_in_chaos_v1:decaying_zombie
+execute if score $world ds_level matches 3 if score #r ds_t matches 0 run summon born_in_chaos_v1:zombie_bruiser
+execute if score $world ds_level matches 3 if score #r ds_t matches 1 run summon born_in_chaos_v1:dread_hound
+execute if score $world ds_level matches 3 if score #r ds_t matches 2 run summon born_in_chaos_v1:skeleton_thrasher
+execute if score $world ds_level matches 4 if score #r ds_t matches 0 run summon born_in_chaos_v1:fallen_chaos_knight
+execute if score $world ds_level matches 4 if score #r ds_t matches 1 run summon born_in_chaos_v1:zombie_bruiser
+execute if score $world ds_level matches 4 if score #r ds_t matches 2 run summon born_in_chaos_v1:skeleton_thrasher
+execute if score $world ds_level matches 5 if score #r ds_t matches 0 run summon born_in_chaos_v1:fallen_chaos_knight
+execute if score $world ds_level matches 5 if score #r ds_t matches 1 run summon born_in_chaos_v1:nightmare_stalker
+execute if score $world ds_level matches 5 if score #r ds_t matches 2 run summon born_in_chaos_v1:zombie_bruiser

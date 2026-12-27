@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:axolotl_bucket",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_axo.png",
+  "title": "{\"text\": \"Аксолотль в ведре\"}",
+  "subtitle": "{\"text\": \"Боевой питомец\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>В пышных пещерах под азалией плавают аксолотли. Возьми ведро воды и нажми правой кнопкой.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:axolotl_bucket\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -357,
+     -280
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Посади аксолотля в ведро",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:axolotl_bucket",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_axolotl_bucket"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:snorkel",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:tropical_fish_bucket",
+    "count": 2
+   }
+  }
+ }
+}

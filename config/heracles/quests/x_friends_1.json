@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "friendsandfoes:wildfire_crown",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_friends_1.png",
+  "title": "{\"text\": \"4. Корона инферно\"}",
+  "subtitle": "{\"text\": \"Огонь не страшен\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"friendsandfoes:wildfire_crown\" scale=\"2\"></item></column></columns><p>Даёт огнестойкость на минуту каждый раз, когда ты выходишь из огня.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"friendsandfoes:wildfire_crown_fragment;friendsandfoes:wildfire_crown_fragment;friendsandfoes:wildfire_crown_fragment;friendsandfoes:wildfire_crown_fragment;;friendsandfoes:wildfire_crown_fragment;;;\" r=\"friendsandfoes:wildfire_crown\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1116
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_friends"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери корону",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "friendsandfoes:wildfire_crown",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/friendsandfoes_wildfire_crown"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

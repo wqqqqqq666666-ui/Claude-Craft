@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "archers:royal_longbow",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_archer_w2.png",
+  "title": "{\"text\": \"Королевский лук\"}",
+  "subtitle": "{\"text\": \"Оружие, ступень II\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.333 0.333 0.333\"><column><item item=\"archers:royal_longbow\" scale=\"2\"></item></column><column><item item=\"archers:mechanic_shortbow\" scale=\"2\"></item></column><column><item item=\"archers:heavy_crossbow\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";minecraft:gold_ingot;minecraft:string;minecraft:diamond;;minecraft:string;;minecraft:gold_ingot;minecraft:string\" r=\"archers:royal_longbow\"></recipe><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>Память.</b> Дерись этим оружием с боссом, и оно его запомнит. Каждые три новых босса дают звание, от «Испытанного» до «Богоубийцы». С III ступени звание даёт до +14% силы. При ковке следующей ступени память переходит, так что улучшай своё, а не делай новое.</p></blockquote><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Нужны алмазы: они появляются в сундуках после I главы.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Хватит любого из этих. Оружие других модов той же ступени бьёт с такой же силой, а трофеи с боссов закаляют его на наковальне: смотри «Закалку» в разделе «Справочник: бой».</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -181,
+     -202
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_archer_w1"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь оружие ступени II",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "archers:royal_longbow",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/archer_w2"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

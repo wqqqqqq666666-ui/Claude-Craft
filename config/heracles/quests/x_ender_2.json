@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:chorus_flower",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ender_2.png",
+  "title": "{\"text\": \"3. Дворец или пирамида\"}",
+  "subtitle": "{\"text\": \"Awesome Dungeon\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:chorus_flower\" scale=\"2\"></item></column></columns><p>Врагов много. Не дерись у края острова.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1088
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ender"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди большой данж Края",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chorus_flower",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/awesomedungeonend_end_palace"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 2
+   }
+  }
+ }
+}

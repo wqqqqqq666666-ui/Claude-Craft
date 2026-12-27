@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cracked_stone_bricks",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_hidden_0.png",
+  "title": "{\"text\": \"1. Простые руины\"}",
+  "subtitle": "{\"text\": \"Для начала\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:cracked_stone_bricks\" scale=\"2\"></item></column></columns><p>Один-два сундука и пара врагов.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -80
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_hidden"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди старые руины",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:cracked_stone_bricks",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/philipsruins_level_one_ruins"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:coal",
+    "count": 16
+   }
+  }
+ }
+}

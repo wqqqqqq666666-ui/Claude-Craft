@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_spells_1.png",
+  "title": "{\"text\": \"2. Древо навыков\"}",
+  "subtitle": "{\"text\": \"Клавиша K\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:experience_bottle\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Каждое очко меняет приём: больше урона, меньше ожидание, новый эффект.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Нажми K. Здесь усиления: сильнее удар, крепче слуги, короче перезарядка. Очки дают этапы мира и уровни.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     308
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_spells"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Выбери класс",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:experience_bottle",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:class/any"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

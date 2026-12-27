@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:mithril_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_3.png",
+  "title": "{\"text\": \"7. Мифрил\"}",
+  "subtitle": "{\"text\": \"Нужен для IV ступени\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:mithril_ingot\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Мифрил нужен на каждую вещь IV ступени.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Руда у самого дна мира, встречается редко. Боссы III главы дают по слитку.</p><p>Название в игре: <b>Мифриловый слиток</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"irons_spellbooks:mithril_scrap;irons_spellbooks:mithril_scrap;;irons_spellbooks:mithril_scrap;irons_spellbooks:mithril_scrap;;;;\" r=\"irons_spellbooks:mithril_ingot\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -316
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь мифрил",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:mithril_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/irons_spellbooks_mithril_ingot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

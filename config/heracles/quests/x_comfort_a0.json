@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "sophisticatedbackpacks:upgrade_base",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_comfort_a0.png",
+  "title": "{\"text\": \"2. Магнит и кормушка\"}",
+  "subtitle": "{\"text\": \"Улучшения рюкзака\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"sophisticatedbackpacks:upgrade_base\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Самое нужное улучшение: магнит, добыча сама прыгает к тебе.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Из неё получаются магнит (сам собирает добычу), кормушка (сама кормит) и сортировка. Вставляются прямо в рюкзак.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:string;minecraft:iron_ingot;minecraft:string;minecraft:iron_ingot;minecraft:leather;minecraft:iron_ingot;minecraft:string;minecraft:iron_ingot;minecraft:string\" r=\"sophisticatedbackpacks:upgrade_base\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     856
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_comfort"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай основу улучшения",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "sophisticatedbackpacks:upgrade_base",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/sophisticatedbackpacks_upgrade_base"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:rabbit_foot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon_a0.png",
+  "title": "{\"text\": \"3. Гиппогриф\"}",
+  "subtitle": "{\"text\": \"Первые крылья\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:rabbit_foot\" scale=\"2\"></item></column></columns><p>Живут на горных склонах. Брось рядом кроличьи лапки. Седло и вперёд.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1676
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dragon"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Приручи гиппогрифа",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:rabbit_foot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "iceandfire:iceandfire/tame_hippogryph"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:rabbit_foot",
+    "count": 3
+   }
+  }
+ }
+}

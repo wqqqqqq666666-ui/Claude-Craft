@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "jewelry:ruby_ring",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_jewel_2.png",
+  "title": "{\"text\": \"3. Кольцо с камнем\"}",
+  "subtitle": "{\"text\": \"Под свой класс\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"jewelry:ruby_ring\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Первое украшение, которое заметно в бою. Колец можно надеть два.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Камень и три золотых слитка. Бери цвет, который усиливает твой класс.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";jewelry:ruby;;minecraft:gold_ingot;;minecraft:gold_ingot;;minecraft:gold_ingot;\" r=\"jewelry:ruby_ring\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     444
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_jewel"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай кольцо с камнем",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "jewelry:ruby_ring",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/jewelry_ruby_ring"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

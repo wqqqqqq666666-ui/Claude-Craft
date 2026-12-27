@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:archmage_staff",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_mage_w4.png",
+  "title": "{\"text\": \"Посох архимага\"}",
+  "subtitle": "{\"text\": \"Оружие, ступень IV\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"dungeon_saga:archmage_staff\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Кузнечный стол</font></h2><recipe k=\"smith\" g=\"dungeon_saga:legend_core;wizards:staff_netherite_arcane;irons_spellbooks:mithril_ingot\" r=\"dungeon_saga:archmage_staff\"></recipe><h2><font color=\"#F3D27A\">Способность: Триединство стихий</font></h2><p>Две сферы разных стихий.</p><p>Клавиша <b>X</b>.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>Память.</b> Дерись этим оружием с боссом, и оно его запомнит. Каждые три новых босса дают звание, от «Испытанного» до «Богоубийцы». С III ступени звание даёт до +14% силы. При ковке следующей ступени память переходит, так что улучшай своё, а не делай новое.</p></blockquote><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Кузнечный стол.</b> Сердце легенды + оружие III ступени + мифрил.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Хватит любого из этих. Оружие других модов той же ступени бьёт с такой же силой, а трофеи с боссов закаляют его на наковальне: смотри «Закалку» в разделе «Справочник: бой».</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -181,
+     -130
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_mage_w3"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь оружие ступени IV",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:archmage_staff",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/mage_w4"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  }
+ }
+}

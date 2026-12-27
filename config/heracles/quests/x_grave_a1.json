@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bell",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_grave_a1.png",
+  "title": "{\"text\": \"3. Захваченная деревня\"}",
+  "subtitle": "{\"text\": \"Слишком поздно\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:bell\" scale=\"2\"></item></column></columns><p>Дома сгорели, жители измучены. Ударь в колокол рядом с ними, и они уйдут с миром.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1424
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_grave"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Войди в захваченную деревню",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:bell",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "graveyard:graveyard/overrun_village"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 12
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "undergarden:cloggrum_ingot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_under_2.png",
+  "title": "{\"text\": \"3. Клоггрум\"}",
+  "subtitle": "{\"text\": \"Местная сталь\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"undergarden:cloggrum_ingot\" scale=\"2\"></item></column></columns><p>Самая частая руда. Щит из него не горит.</p><p>Название в игре: <b>Клоггровый слиток</b></p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2300
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_under"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Выплави клоггрум",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "undergarden:cloggrum_ingot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/undergarden_cloggrum_ingot"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 16
+   }
+  }
+ }
+}

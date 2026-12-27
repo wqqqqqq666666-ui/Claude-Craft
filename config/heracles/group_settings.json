@@ -1,0 +1,32 @@
+{
+ "Главное": {
+  "icon": "minecraft:filled_map",
+  "iconEnabled": true,
+  "background": "dungeon_saga:textures/quest/bg/path.png",
+  "backgroundOpacity": 100
+ },
+ "Побочки": {
+  "icon": "minecraft:goat_horn",
+  "iconEnabled": true,
+  "background": "dungeon_saga:textures/quest/bg/hunt.png",
+  "backgroundOpacity": 100
+ },
+ "Снаряжение": {
+  "icon": "minecraft:netherite_chestplate",
+  "iconEnabled": true,
+  "background": "dungeon_saga:textures/quest/bg/gear.png",
+  "backgroundOpacity": 100
+ },
+ "Справочник: бой": {
+  "icon": "minecraft:wither_skeleton_skull",
+  "iconEnabled": true,
+  "background": "dungeon_saga:textures/quest/bg/boss.png",
+  "backgroundOpacity": 100
+ },
+ "Справочник: мир": {
+  "icon": "minecraft:end_portal_frame",
+  "iconEnabled": true,
+  "background": "dungeon_saga:textures/quest/bg/world.png",
+  "backgroundOpacity": 100
+ }
+}

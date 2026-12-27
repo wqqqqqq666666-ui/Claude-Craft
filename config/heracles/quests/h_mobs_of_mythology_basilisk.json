@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:green_dye",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_mobs_of_mythology_basilisk.png",
+  "title": "{\"text\": \"Василиск\"}",
+  "subtitle": "{\"text\": \"Мини-босс\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"mobs_of_mythology:basilisk\" scale=\"1.46\"></entity></column><column><p>Не смотри в глаза.</p><p>Название в игре: <b>Basilisk</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     2248
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h4"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Василиск",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:green_dye",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "mobs_of_mythology:basilisk"
+   },
+   "amount": 1
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 15
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gilded_blackstone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_nether_1.png",
+  "title": "{\"text\": \"2. Особняк пиглинов\"}",
+  "subtitle": "{\"text\": \"Следи за манерами\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:gilded_blackstone\" scale=\"2\"></item></column></columns><p>Золото на тебе, и простые пиглины не тронут. Охотники нападут всё равно.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -1432
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_nether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди особняк пиглинов",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:gilded_blackstone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "bygonenether:piglin_manor"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 16
+   }
+  }
+ }
+}

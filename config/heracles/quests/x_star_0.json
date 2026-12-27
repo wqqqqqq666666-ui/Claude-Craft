@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "eternal_starlight:orb_of_prophecy",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_star_0.png",
+  "title": "{\"text\": \"1. Привратник\"}",
+  "subtitle": "{\"text\": \"Руины портала\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"eternal_starlight:the_gatekeeper\" scale=\"1.17\"></entity></column><column><p>Руины звёздного портала в обычном мире. Поговори с ним и прими вызов. Он отдаст Сферу пророчества.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -2128
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_star"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Привратника",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "eternal_starlight:orb_of_prophecy",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/eternal_starlight_the_gatekeeper"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 6
+   }
+  }
+ }
+}

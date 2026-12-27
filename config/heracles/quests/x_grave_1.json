@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "graveyard:vial_of_blood",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_grave_1.png",
+  "title": "{\"text\": \"5. Падший чемпион\"}",
+  "subtitle": "{\"text\": \"Темница лича\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"graveyard:lich\" scale=\"1.17\"></entity></column><column><p>Собери три части костяного посоха и полный пузырёк крови. Ночью примени их на алтаре темницы.</p><p>Название в игре: <b>Испорченный чемпион</b></p><p>Появляется с этапа III, в новых землях.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1388
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_grave"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Падшего чемпиона",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "graveyard:vial_of_blood",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/graveyard_lich"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 4
+   }
+  }
+ }
+}

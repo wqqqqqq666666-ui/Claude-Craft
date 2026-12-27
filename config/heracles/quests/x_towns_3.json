@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:lily_pad",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_towns_3.png",
+  "title": "{\"text\": \"4. Деревня риббитов\"}",
+  "subtitle": "{\"text\": \"Живут на болоте\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:lily_pad\" scale=\"2\"></item></column></columns><p>Лягушата в грибных домах. Меняют аметист на диковинки.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     400
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_towns"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди деревню риббитов",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:lily_pad",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/ribbits_ribbit_village"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:amethyst_shard",
+    "count": 16
+   }
+  }
+ }
+}

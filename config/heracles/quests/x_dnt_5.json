@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:trial_key",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dnt_5.png",
+  "title": "{\"text\": \"6. Хозяин подземелий\"}",
+  "subtitle": "{\"text\": \"Все мини-боссы\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:trial_key\" scale=\"2\"></item></column></columns><p>Вихрь, королева пауков, древний страж и призрак Края.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -524
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dnt"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи всех мини-боссов мода",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:trial_key",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "nova_structures:adventure/kill_all_minibosses"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 30
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_ingot",
+    "count": 2
+   }
+  }
+ }
+}

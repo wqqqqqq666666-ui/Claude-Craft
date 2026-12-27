@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:poisonous_potato",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_hominid_famished.png",
+  "title": "{\"text\": \"Голодные\"}",
+  "subtitle": "{\"text\": \"Убей: 8\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"hominid:famished\" scale=\"1.75\"></entity></column><column><p>Горы и пещеры с капельником.</p><p>Название в игре: <b>Famished</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1796
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h2"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Голодные",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:poisonous_potato",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "hominid:famished"
+   },
+   "amount": 8
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 9
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cooked_beef",
+    "count": 16
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:warrior_myth_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_warrior_a5.png",
+  "title": "{\"text\": \"Титан войны\"}",
+  "subtitle": "{\"text\": \"Броня, ступень V\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"dungeon_saga:warrior_myth_head\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:warrior_myth_chest\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:warrior_myth_legs\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:warrior_myth_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Верстак.</b> Вещь IV ступени, искра мифа и семь деталей. Полный список в «Кузнице мифа», раздел «Главное».</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +45% урона, +5 сердец</p><p><b>4 части.</b> Удар полной Яростью: +65% и волна на 6 блоков, после него ты бьёшь быстрее на 20%.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>V. Воплощение войны</b>: 15 секунд ты бьёшь сильнее, быстрее и дальше, каждый второй удар пускает волну. Нужно 3 заряда Ярости.</p></blockquote><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p><b>Ё.</b> Рывок к врагу, два заряда.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -106
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_warrior_a4"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:warrior_myth_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/warrior_a5"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 40
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 5
+   }
+  }
+ }
+}

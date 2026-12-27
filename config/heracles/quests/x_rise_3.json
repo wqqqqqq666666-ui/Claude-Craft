@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ink_sac",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_rise_3.png",
+  "title": "{\"text\": \"4. Кракен Неракисс\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"block_factorys_bosses:kraken\" scale=\"0.58\"></entity></column><column><p>Поднимись на палубу корабля. Полный разбор боя смотри в разделе «Главное», глава IV.</p><p>Появляется с этапа IV, в новых землях.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2212
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_rise"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Кракен Неракисс",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:ink_sac",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/block_factorys_bosses_kraken"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:sunflower",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_mowzie.png",
+  "title": "{\"text\": \"Mowzie's Mobs\"}",
+  "subtitle": "{\"text\": \"Живые боссы и маски\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Что это</font></h2><p>Мод добавляет редких боссов с живыми повадками. Они не нападают толпой: у каждого свой ритм, и его можно выучить.</p><h2><font color=\"#F3D27A\">Зачем тебе</font></h2><p>Это самые честные первые боссы. На них учишься уворачиваться и заодно собираешь сферы отваги для брони II ступени.</p><h2><font color=\"#F3D27A\">Что получишь</font></h2><p><font color=\"#F0CD78\">•</font> сферы отваги: без них не сделать броню II</p><p><font color=\"#F0CD78\">•</font> маску вождя, ледяной кристалл и другие трофеи с умениями</p><p><font color=\"#F0CD78\">•</font> трофей для закалки оружия</p><h2><font color=\"#F3D27A\">С чего начать</font></h2><p><b>1.</b> Собери броню I ступени и похлёбку у костра</p><p><b>2.</b> Открой задание про босса и нажми «Поставить метку»</p><p><b>3.</b> Поешь, войди в круг и смотри на замах: удар всегда видно заранее</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Дальше иди по номерам. Можно и вперемешку: ничего не закрыто. Рецепт любого предмета: наведи на него и нажми R.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     -3125
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m02"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Изучаю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:sunflower",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

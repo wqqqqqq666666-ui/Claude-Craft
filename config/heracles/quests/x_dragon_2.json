@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:mutton",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon_2.png",
+  "title": "{\"text\": \"6. Циклоп\"}",
+  "subtitle": "{\"text\": \"Пещера с овцами\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"iceandfire:cyclops\" scale=\"1.17\"></entity></column><column><p>Слепи его: целься в глаз. Овечья шкура прячет от взгляда.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -1640
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dragon"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Циклопа",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:mutton",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/iceandfire_cyclops"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 4
+   }
+  }
+ }
+}

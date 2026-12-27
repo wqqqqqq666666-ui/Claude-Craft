@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:dragon_egg",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_ender_0.png",
+  "title": "{\"text\": \"1. Дракон Края\"}",
+  "subtitle": "{\"text\": \"Ворота откроются\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:dragon_egg\" scale=\"2\"></item></column></columns><p>Сбей кристаллы стрелами, потом бей, когда садится. Остров теперь другой, но правила те же.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1124
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_ender"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи дракона Края",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:dragon_egg",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "minecraft:end/kill_dragon"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 16
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 16
+   }
+  }
+ }
+}

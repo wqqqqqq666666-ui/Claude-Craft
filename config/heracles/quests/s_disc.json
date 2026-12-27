@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:jukebox",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_disc.png",
+  "title": "{\"text\": \"Диджей подземелья\"}",
+  "subtitle": "{\"text\": \"Пластинка из сундука\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Пластинки лежат в сундуках подземелий, а ещё их роняет крипер, которого застрелил скелет. Подойдёт любая из этих.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"0.5 0.5\"><column><item item=\"minecraft:music_disc_13\" scale=\"2\"></item></column><column><item item=\"minecraft:music_disc_cat\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -357,
+     -244
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди любую пластинку",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:jukebox",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_music_disc_13"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:jukebox",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:cloud_in_a_bottle",
+    "count": 1
+   }
+  }
+ }
+}

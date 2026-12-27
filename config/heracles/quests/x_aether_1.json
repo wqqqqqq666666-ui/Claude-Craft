@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aether:zanite_gemstone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aether_1.png",
+  "title": "{\"text\": \"2. Занит\"}",
+  "subtitle": "{\"text\": \"Первая руда\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"aether:zanite_gemstone\" scale=\"2\"></item></column></columns><p>Инструменты из занита копают тем быстрее, чем сильнее стёрты.</p><p>Название в игре: <b>Занитный Самоцвет</b></p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2580
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь занит",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aether:zanite_gemstone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/aether_zanite_gemstone"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aether:ambrosium_shard",
+    "count": 16
+   }
+  }
+ }
+}

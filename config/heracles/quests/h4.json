@@ -1,0 +1,50 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:dragon_head",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h4.png",
+  "title": "{\"text\": \"Чудовища\"}",
+  "subtitle": "{\"text\": \"Мини-боссы, на которых ходят отрядом\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Заказы на обычных мобов и мини-боссов. Убивай по дороге, награды копятся сами.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -351,
+     2167
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m2b"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Беру заказы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:dragon_head",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {}
+}

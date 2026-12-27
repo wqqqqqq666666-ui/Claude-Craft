@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:nether_wart",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_fangs_n_claws_nether_scorpion.png",
+  "title": "{\"text\": \"Незер-скорпионы\"}",
+  "subtitle": "{\"text\": \"Убей: 6\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"fangs_n_claws:nether_scorpion\" scale=\"2.5\"></entity></column><column><p>Багровый лес и пустоши.</p><p>Название в игре: <b>Nether Scorpion</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     2112
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h3"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Незер-скорпионы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:nether_wart",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "fangs_n_claws:nether_scorpion"
+   },
+   "amount": 6
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:magma_cream",
+    "count": 8
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:heart_of_the_sea",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aqua_2.png",
+  "title": "{\"text\": \"5. Капитан Корнелия\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"aquamirae:captain_cornelia\" scale=\"1.35\"></entity></column><column><p>Встань у воды в ледяном лабиринте и протруби в Горн-ракушку. Полный разбор боя смотри в разделе «Главное», глава II.</p><p>Название в игре: <b>Призрак капитана Корнелии</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2004
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aqua"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Капитан Корнелия",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:heart_of_the_sea",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/aquamirae_captain_cornelia"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

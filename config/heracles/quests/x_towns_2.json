@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_towns_2.png",
+  "title": "{\"text\": \"3. Мастер оружия\"}",
+  "subtitle": "{\"text\": \"Торговец классов\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:emerald\" scale=\"2\"></item></column></columns><p>Поставь рядом с безработным жителем оружейную станцию. Стол монаха и стол лучника дают таких же мастеров.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     400
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_towns"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай сделку с торговцем оружием",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:emerald",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "rpg_series:trade_with_arms_dealer"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 12
+   }
+  }
+ }
+}

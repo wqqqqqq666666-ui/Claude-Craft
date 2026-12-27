@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:packed_ice",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_hidden_5.png",
+  "title": "{\"text\": \"6. Ледяное подземелье\"}",
+  "subtitle": "{\"text\": \"Underground Worlds\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:packed_ice\" scale=\"2\"></item></column></columns><p>Под снегами. Скользко, береги равновесие.</p><p>Появляется с этапа II, в новых землях.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -8
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_hidden"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди ледяное подземелье",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:packed_ice",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/undergroundworlds_ice_dungeon"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   }
+  }
+ }
+}

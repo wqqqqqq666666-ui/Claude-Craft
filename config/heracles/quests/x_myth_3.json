@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:green_dye",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_myth_3.png",
+  "title": "{\"text\": \"4. Василиск\"}",
+  "subtitle": "{\"text\": \"Нежный гигант\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:green_dye\" scale=\"2\"></item></column></columns><p>Сначала ослабь его, потом корми. Не смотри в глаза, пока злой.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -808
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_myth"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Приручи василиска",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:green_dye",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "mobs_of_mythology:tame_basilisk"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 16
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   }
+  }
+ }
+}

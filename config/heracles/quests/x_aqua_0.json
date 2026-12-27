@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:packed_ice",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aqua_0.png",
+  "title": "{\"text\": \"1. Вмёрзшие корабли\"}",
+  "subtitle": "{\"text\": \"Замёрзший океан\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:packed_ice\" scale=\"2\"></item></column></columns><p>Сундуки внутри полны сокровищ, а под водой ждут удильщики.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2076
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aqua"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди корабль",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:packed_ice",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/aquamirae_pirate_ship"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cooked_cod",
+    "count": 16
+   }
+  }
+ }
+}

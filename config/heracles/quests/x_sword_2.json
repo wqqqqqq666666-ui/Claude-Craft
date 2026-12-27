@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "simplyswords:runic_longsword",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_sword_2.png",
+  "title": "{\"text\": \"3. Рунное оружие\"}",
+  "subtitle": "{\"text\": \"Случайная сила\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"simplyswords:runic_longsword\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Руна даёт приём, которого нет у обычного меча.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Каждая руна своя: поджог, щит, рывок, яд. Не понравилась: сделай ещё одно.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     924
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_sword"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Получи рунное оружие",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "simplyswords:runic_longsword",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "simplyswords:runic_weapon"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  }
+ }
+}

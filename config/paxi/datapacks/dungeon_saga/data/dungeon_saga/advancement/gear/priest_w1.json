@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"paladins:holy_wand"},"title":{"text":"Оружие: Жрец"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["paladins:holy_wand","paladins:holy_staff"]}]}}}}

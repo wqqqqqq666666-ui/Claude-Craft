@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "mowziesmobs:ice_crystal",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_temper_1.png",
+  "title": "{\"text\": \"2. Лёд Ледочрева\"}",
+  "subtitle": "{\"text\": \"Замедляет\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"mowziesmobs:ice_crystal\" scale=\"2\"></item></column></columns><p>Мод Mowzie's Mobs. Каждый удар держит врага: лучшее для Лучника и Архимага.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1160
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_temper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь ледяной кристалл",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "mowziesmobs:ice_crystal",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/mowziesmobs_ice_crystal"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  }
+ }
+}

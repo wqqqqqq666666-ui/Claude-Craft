@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:chiseled_sandstone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_hidden_2.png",
+  "title": "{\"text\": \"3. Пустынный данж\"}",
+  "subtitle": "{\"text\": \"Katters\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:chiseled_sandstone\" scale=\"2\"></item></column></columns><p>С этапа II. Ловушки в полу: смотри под ноги.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -44
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_hidden"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди данж Katters",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:chiseled_sandstone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/kattersstructures_desert_dungeon"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   }
+  }
+ }
+}

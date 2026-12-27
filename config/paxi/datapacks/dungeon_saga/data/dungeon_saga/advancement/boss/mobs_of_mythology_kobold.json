@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"minecraft:paper"},"title":{"text":"Шаг саги"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"k":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"type":"mobs_of_mythology:kobold"}}]}}}}

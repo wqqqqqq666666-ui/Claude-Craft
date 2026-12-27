@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:arcane_anvil",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_2.png",
+  "title": "{\"text\": \"6. Волшебная наковальня\"}",
+  "subtitle": "{\"text\": \"Усиление свитков\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:arcane_anvil\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Старые одинаковые свитки не выкидывай: из двух выходит один сильнее.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Два одинаковых свитка дают один уровнем выше. Ещё она вставляет сферы улучшения.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:amethyst_block;minecraft:amethyst_block;minecraft:amethyst_block;;minecraft:diamond;;minecraft:polished_deepslate;minecraft:anvil;minecraft:polished_deepslate\" r=\"irons_spellbooks:arcane_anvil\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -352
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай наковальню",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:arcane_anvil",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/irons_spellbooks_arcane_anvil"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:amethyst_shard",
+    "count": 16
+   }
+  }
+ }
+}

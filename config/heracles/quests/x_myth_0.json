@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:stone_sword",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_myth_0.png",
+  "title": "{\"text\": \"1. Кобольды\"}",
+  "subtitle": "{\"text\": \"Мелкие воришки\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"mobs_of_mythology:kobold\" scale=\"1.17\"></entity></column><column><p>Ходят группами и любят золото. Держи кошелёк ближе.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -844
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_myth"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Убей кобольда",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:stone_sword",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/mobs_of_mythology_kobold"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 4
+   }
+  }
+ }
+}

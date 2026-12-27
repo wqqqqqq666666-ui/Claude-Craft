@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:torch",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_luminous_monsters_miner_skeleton.png",
+  "title": "{\"text\": \"Скелеты-шахтёры\"}",
+  "subtitle": "{\"text\": \"Убей: 6\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"luminous_monsters:miner_skeleton\" scale=\"1.75\"></entity></column><column><p>Пещеры. Светятся в темноте.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1452
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h0"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Скелеты-шахтёры",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:torch",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "luminous_monsters:miner_skeleton"
+   },
+   "amount": 6
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:raw_iron",
+    "count": 8
+   }
+  }
+ }
+}

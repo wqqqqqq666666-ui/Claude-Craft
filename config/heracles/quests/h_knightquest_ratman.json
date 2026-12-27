@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cooked_rabbit",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_knightquest_ratman.png",
+  "title": "{\"text\": \"Крысолюды\"}",
+  "subtitle": "{\"text\": \"Убей: 6\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"knightquest:ratman\" scale=\"1.75\"></entity></column><column><p>Пустыни, джунгли, пещеры с капельником.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1416
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h0"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Крысолюды",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:cooked_rabbit",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "knightquest:ratman"
+   },
+   "amount": 6
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 5
+   }
+  }
+ }
+}

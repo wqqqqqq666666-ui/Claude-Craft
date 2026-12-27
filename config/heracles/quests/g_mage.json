@@ -1,0 +1,51 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "wizards:staff_netherite_arcane",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_mage.png",
+  "title": "{\"text\": \"Архимаг: путь оружия\"}",
+  "subtitle": "{\"text\": \"Пять ступеней брони и оружия\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><h2><font color=\"#F3D27A\">Твоё оружие</font></h2><columns template=\"0.333 0.333 0.333\"><column><item item=\"wizards:staff_arcane\" scale=\"2\"></item></column><column><item item=\"wizards:staff_fire\" scale=\"2\"></item></column><column><item item=\"wizards:staff_frost\" scale=\"2\"></item></column></columns><p>Чужое оружие бьёт на 90% слабее. Подсказка на каждом предмете скажет, твоё оно или нет.</p><h2><font color=\"#F3D27A\">Комплекты</font></h2><p><font color=\"#F0CD78\">•</font> I. «Ученик»: с самого начала</p><p><font color=\"#F0CD78\">•</font> II. «Мантия стихии»: боссы I главы</p><p><font color=\"#F0CD78\">•</font> III. «Высшая мантия»: боссы II главы</p><p><font color=\"#F0CD78\">•</font> IV. «Архимаг»: боссы III главы</p><p><font color=\"#F0CD78\">•</font> V. «Повелитель звёзд»: после Маледиктуса</p><p>Две части одной ступени дают прибавку, все четыре включают силу комплекта. Части разных ступеней не складываются.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -351,
+     -283
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "COMPLETED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Класс: Архимаг",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "wizards:staff_netherite_arcane",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:class/mage"
+   ]
+  }
+ },
+ "rewards": {}
+}

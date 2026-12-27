@@ -1,0 +1,13 @@
+name = "Claude Craft"
+author = "ertxx3ee"
+version = "6.6"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index-6.6.toml"
+hash-format = "sha256"
+hash = "9b8a66cbd7e73abc7b51cee1f8703a677c148c39e5d49b98b292d829c57cd450"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

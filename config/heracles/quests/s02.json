@@ -1,0 +1,58 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "camping:tent_red",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s02.png",
+  "title": "{\"text\": \"Палатка\"}",
+  "subtitle": "{\"text\": \"Дом на одну ночь\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Палатка: три палки и четыре шерсти одного цвета. Спальник: белая шерсть и две цветные.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:red_wool;minecraft:stick;minecraft:red_wool;minecraft:stick;;minecraft:stick;minecraft:red_wool;;minecraft:red_wool\" r=\"camping:tent_red\"></recipe><p>Палатку клади в сумку или рюкзак, а спальник вешай на пояс клавишей H.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     2028
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s00"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Лагерь готов",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "camping:tent_red",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "camping:marshmallow_on_a_stick",
+    "count": 2
+   }
+  }
+ }
+}

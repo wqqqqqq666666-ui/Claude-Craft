@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "brewinandchewin:fiery_fondue_pot",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_brew_3.png",
+  "title": "{\"text\": \"4. Огненное фондю\"}",
+  "subtitle": "{\"text\": \"Одно на всех\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"brewinandchewin:fiery_fondue_pot\" scale=\"2\"></item></column></columns><p>Главное блюдо мода: согревает весь отряд. Подай его в обычный котёл: он нужен как посуда.</p><h2><font color=\"#F3D27A\">Кухонный котёл</font></h2><recipe k=\"craft\" g=\"farmersdelight:tomato_sauce;minecraft:potato;minecraft:milk_bucket;brewinandchewin:scarlet_cheese_wheel;farmersdelight:ham;minecraft:bread;;;\" r=\"brewinandchewin:fiery_fondue_pot\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     1164
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_brew"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Приготовь огненное фондю",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "brewinandchewin:fiery_fondue_pot",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "brewinandchewin:main/cook_fiery_fondue"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   }
+  }
+ }
+}

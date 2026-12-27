@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_block",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_bast.png",
+  "title": "{\"text\": \"Свинский бизнес\"}",
+  "subtitle": "{\"text\": \"Ад и золото\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Надень хоть одну золотую вещь, кинь пиглину золотой слиток и жди. Кому-то повезёт на плачущий обсидиан.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:crying_obsidian\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -181,
+     -64
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Получи плачущий обсидиан",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:gold_block",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_crying_obsidian"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:fire_gauntlet",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 16
+   }
+  }
+ }
+}

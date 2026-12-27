@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aether:blue_aercloud",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_aether_a1.png",
+  "title": "{\"text\": \"4. Синее облако\"}",
+  "subtitle": "{\"text\": \"Батут над бездной\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"aether:blue_aercloud\" scale=\"2\"></item></column></columns><p>Подбрасывает высоко вверх. Обычные облака гасят падение, носи пару с собой.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2544
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_aether"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Прыгни на синее облако",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "aether:blue_aercloud",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "aether:blue_aercloud"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

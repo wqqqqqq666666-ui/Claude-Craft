@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:obsidian",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_bomd_4.png",
+  "title": "{\"text\": \"6. Обсидилит\"}",
+  "subtitle": "{\"text\": \"Край\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"bosses_of_mass_destruction:obsidilith\" scale=\"1.17\"></entity></column><column><p>Летающая арена в Крае. Вставь Око Эндера в алтарь. Рунные столбы лечат его: ломай их.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -2836
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_bomd"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Обсидилит",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:obsidian",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/bosses_of_mass_destruction_obsidilith"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 20
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_ingot",
+    "count": 2
+   }
+  }
+ }
+}

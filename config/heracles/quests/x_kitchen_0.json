@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "farmersdelight:cutting_board",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_kitchen_0.png",
+  "title": "{\"text\": \"3. Разделочная доска\"}",
+  "subtitle": "{\"text\": \"Нож и доска\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"farmersdelight:cutting_board\" scale=\"2\"></item></column></columns><p>Положи мясо или овощи и ударь ножом.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:stick;minecraft:oak_planks;minecraft:oak_planks;minecraft:stick;minecraft:oak_planks;minecraft:oak_planks;;;\" r=\"farmersdelight:cutting_board\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     684
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_kitchen"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай доску",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "farmersdelight:cutting_board",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/farmersdelight_cutting_board"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "farmersdelight:flint_knife",
+    "count": 1
+   }
+  }
+ }
+}

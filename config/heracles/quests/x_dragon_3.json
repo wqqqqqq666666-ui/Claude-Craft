@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "iceandfire:hydra_heart",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_dragon_3.png",
+  "title": "{\"text\": \"7. Гидра\"}",
+  "subtitle": "{\"text\": \"Болотная пещера\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"iceandfire:hydra\" scale=\"1.17\"></entity></column><column><p>Срубил голову: прижги факелом или огнём, иначе вырастут две.</p></column></columns><p>Каждому рядом: Сердце Гидры x2</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     -1604
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_dragon"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Гидру",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "iceandfire:hydra_heart",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/iceandfire_hydra"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 3
+   }
+  }
+ }
+}

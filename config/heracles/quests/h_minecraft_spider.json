@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:string",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_minecraft_spider.png",
+  "title": "{\"text\": \"Пауки\"}",
+  "subtitle": "{\"text\": \"Убей: 10\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"minecraft:spider\" scale=\"2.92\"></entity></column><column><p>Лезут по стенам.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1380
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h0"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Пауки",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:string",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "minecraft:spider"
+   },
+   "amount": 10
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:arrow",
+    "count": 16
+   }
+  }
+ }
+}

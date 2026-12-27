@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "friendsandfoes:wildfire_crown_fragment",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_friends_0.png",
+  "title": "{\"text\": \"3. Инферно\"}",
+  "subtitle": "{\"text\": \"Цитадель в Незере\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"friendsandfoes:wildfire\" scale=\"1.17\"></entity></column><column><p>Щиты крутятся вокруг: сбей их, потом бей тело. Снежки его ранят.</p></column></columns><p>Каждому рядом: Фрагмент короны инферно x2</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1116
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_friends"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Инферно",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "friendsandfoes:wildfire_crown_fragment",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/friendsandfoes_wildfire"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "friendsandfoes:wildfire_crown_fragment",
+    "count": 1
+   }
+  }
+ }
+}

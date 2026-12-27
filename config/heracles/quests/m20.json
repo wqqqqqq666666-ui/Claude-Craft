@@ -1,0 +1,73 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:storm_orb",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m20.png",
+  "title": "{\"text\": \"Глава II. Холод и мёртвые короли\"}",
+  "subtitle": "{\"text\": \"Этап II. Сферы бури и броня III\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Мир проснулся. В сундуках появились алмазы, а в снегах и катакомбах поднялись старые хозяева.</p><p><font color=\"#F0CD78\">•</font> Сфера бури с каждого босса главы</p><p><font color=\"#F0CD78\">•</font> Вместе с ней по волшебному слитку: он нужен для III ступени</p><p><font color=\"#F0CD78\">•</font> Главный босс ждёт в снегах</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -351,
+     -647
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m1b"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Этап II",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:storm_orb",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:level/1"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_carrot",
+    "count": 16
+   }
+  },
+  "r2": {
+   "type": "heracles:item",
+   "item": {
+    "id": "aquamirae:shell_horn",
+    "count": 1
+   }
+  }
+ }
+}

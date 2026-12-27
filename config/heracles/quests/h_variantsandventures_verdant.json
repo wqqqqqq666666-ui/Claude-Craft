@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_variantsandventures_verdant.png",
+  "title": "{\"text\": \"Скелеты зарослей\"}",
+  "subtitle": "{\"text\": \"Убей: 8\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"variantsandventures:verdant\" scale=\"1.75\"></entity></column><column><p>Стреляют из листвы джунглей.</p><p>Название в игре: <b>Чащобник</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     2456
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h5"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Скелеты зарослей",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:bone",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "variantsandventures:verdant"
+   },
+   "amount": 8
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 18
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:arrow",
+    "count": 32
+   }
+  }
+ }
+}

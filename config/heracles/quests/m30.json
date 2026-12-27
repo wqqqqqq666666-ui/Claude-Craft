@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:legend_core",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m30.png",
+  "title": "{\"text\": \"Глава III. Песок, пустота и небо\"}",
+  "subtitle": "{\"text\": \"Этап III. Сердца легенды и броня IV\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Дорога уходит в пустыни, на дно мира и в небо. С боссов главы падают Сердца легенды.</p><p><font color=\"#F0CD78\">•</font> Сердце и слиток мифрила с каждого босса</p><p><font color=\"#F0CD78\">•</font> Комплект IV: четыре сердца. Лишние пойдут на оружие</p><p><font color=\"#F0CD78\">•</font> В конце главы ждёт дракон</p></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -351,
+     -403
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m2b"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Этап III",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:legend_core",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:level/2"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:campfire",
+    "count": 2
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 4
+   }
+  }
+ }
+}

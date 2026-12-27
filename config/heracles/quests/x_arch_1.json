@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bone_block",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arch_1.png",
+  "title": "{\"text\": \"2. Окаменелость\"}",
+  "subtitle": "{\"text\": \"Кости в земле\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:bone_block\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Стоящий скелет усиливает всех рядом: ставь у входа на базу.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Из костей собирают целый скелет, и он усиливает всех рядом.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     500
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arch"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди ископаемое",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:bone_block",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "betterarcheology:fossil_found"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

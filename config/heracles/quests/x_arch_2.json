@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "betterarcheology:artifact_shards",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arch_2.png",
+  "title": "{\"text\": \"3. Осколки знания\"}",
+  "subtitle": "{\"text\": \"Три осколка\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"betterarcheology:artifact_shards\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Три осколка складываются в артефакт.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Падают из ваз и подозрительных блоков.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     536
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arch"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди осколок артефакта",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "betterarcheology:artifact_shards",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "betterarcheology:artifact_shards"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  }
+ }
+}

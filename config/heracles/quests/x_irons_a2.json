@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:scroll_forge",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_a2.png",
+  "title": "{\"text\": \"4. Кузница свитков\"}",
+  "subtitle": "{\"text\": \"Свитки своими руками\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:scroll_forge\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Найти нужный свиток в сундуке трудно. Здесь выбираешь заклинание сам.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Чернила, бумага и предмет стихии: огонь любит стержни ифрита, лёд снежные вещи. Выбираешь заклинание и куёшь.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:polished_deepslate;minecraft:polished_deepslate;minecraft:polished_deepslate;;minecraft:crying_obsidian;;minecraft:crying_obsidian;minecraft:crying_obsidian;minecraft:crying_obsidian\" r=\"irons_spellbooks:scroll_forge\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -388
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай кузницу свитков",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:scroll_forge",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "irons_spellbooks:irons_spellbooks/make_scroll_forge"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:paper",
+    "count": 12
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cobblestone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_mutant_3.png",
+  "title": "{\"text\": \"4. Большой голем\"}",
+  "subtitle": "{\"text\": \"Стоит как скала\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"fangs_n_claws:golem\" scale=\"1.17\"></entity></column><column><p>Медленный, но удар ломает щит. Молот лучше меча.</p><p>Название в игре: <b>Big Golem</b></p><p>Появляется с этапа II.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -1252
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_mutant"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Большого голема",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:cobblestone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/fangs_n_claws_golem"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 4
+   }
+  }
+ }
+}

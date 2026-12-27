@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "knightlib:great_chalice",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_knight_0.png",
+  "title": "{\"text\": \"1. Великий кубок\"}",
+  "subtitle": "{\"text\": \"Сосуд для эссенций\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"knightlib:great_chalice\" scale=\"2\"></item></column></columns><p>Поставь дома или в лагере. Малая эссенция падает со всех врагов: складывай её в кубок.</p><p>Название в игре: <b>Великая чаша</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:copper_ingot;;minecraft:copper_ingot;minecraft:copper_ingot;;minecraft:copper_ingot;minecraft:copper_ingot;minecraft:copper_ingot;minecraft:copper_ingot\" r=\"knightlib:great_chalice\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1904
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_knight"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай Великий кубок",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "knightlib:great_chalice",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/knightlib_great_chalice"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 4
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "knightlib:small_essence",
+    "count": 4
+   }
+  }
+ }
+}

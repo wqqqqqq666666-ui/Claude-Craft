@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "dungeon_saga:necro_reaper_chest",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/g_rogue_a3.png",
+  "title": "{\"text\": \"Жнец\"}",
+  "subtitle": "{\"text\": \"Броня, ступень III\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.25 0.25 0.25 0.25\"><column><item item=\"dungeon_saga:necro_reaper_head\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_reaper_chest\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_reaper_legs\" scale=\"2\"></item></column><column><item item=\"dungeon_saga:necro_reaper_feet\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Кузнечный стол</font></h2><recipe k=\"smith\" g=\"dungeon_saga:storm_orb;dungeon_saga:necro_bone_chest;irons_spellbooks:arcane_ingot\" r=\"dungeon_saga:necro_reaper_chest\"></recipe><p>Остальные три части улучшаются так же.</p><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Кузнечный стол.</b> Сфера бури + вещь II ступени + волшебный слиток. Всё это дают боссы II главы.</p><h2><font color=\"#F3D27A\">Комплект</font></h2><p><b>2 части.</b> +24% силы тьмы: сильнее и ты, и слуги</p><p><b>4 части.</b> Мест для слуг: 3. Удары проклинают врага: весь отряд бьёт его на 4% сильнее.</p></div>"
+  ],
+  "groups": {
+   "Снаряжение": {
+    "position": [
+     -357,
+     -166
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "DEPENDENCIES_VISIBLE",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "g_rogue_a2"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери все четыре части",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "dungeon_saga:necro_reaper_chest",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/rogue_a3"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 3
+   }
+  }
+ }
+}

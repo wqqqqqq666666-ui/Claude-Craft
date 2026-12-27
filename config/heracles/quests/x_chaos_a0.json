@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bone",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_chaos_a0.png",
+  "title": "{\"text\": \"1. Призыватель костей\"}",
+  "subtitle": "{\"text\": \"Скелеты из ниоткуда\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:bone\" scale=\"2\"></item></column></columns><p>Сначала его, потом слуг: пока жив, поднимает новых.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -1768
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_chaos"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Убей призывателя костей",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:bone",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "born_in_chaos_v1:junior_summoner"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 6
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bone",
+    "count": 16
+   }
+  }
+ }
+}

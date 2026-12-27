@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:iron_spell_book",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_a0.png",
+  "title": "{\"text\": \"1. Книга заклинаний\"}",
+  "subtitle": "{\"text\": \"Носится на поясе\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:iron_spell_book\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Без книги выученные заклинания просто негде держать. Свиток можно прочитать и так, но тогда он сгорит.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Железный фолиант надевают в особую ячейку: открой инвентарь и нажми кнопку с кольцом. Без книги заклинаний нет.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:chain;minecraft:leather;minecraft:leather;minecraft:chain;minecraft:paper;minecraft:paper;minecraft:chain;minecraft:leather;minecraft:leather\" r=\"irons_spellbooks:iron_spell_book\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -424
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Надень книгу заклинаний",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:iron_spell_book",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "irons_spellbooks:irons_spellbooks/spell_book_equip"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:glow_lichen",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_under_1.png",
+  "title": "{\"text\": \"2. Под корнями\"}",
+  "subtitle": "{\"text\": \"Вход\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:glow_lichen\" scale=\"2\"></item></column></columns><p>Темно и сыро. Возьми побольше факелов.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     -2336
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_under"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Войди в Подземный сад",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:glow_lichen",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:dim/undergarden_undergarden"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:torch",
+    "count": 64
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "irons_spellbooks:inscription_table",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_irons_0.png",
+  "title": "{\"text\": \"2. Начертательный стол\"}",
+  "subtitle": "{\"text\": \"Свитки в книгу\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"irons_spellbooks:inscription_table\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Свиток работает один раз. Впиши его в книгу, и заклинание останется насовсем.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Положи книгу и свиток: заклинание останется в книге навсегда.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";;minecraft:book;minecraft:oak_slab;minecraft:oak_slab;minecraft:oak_slab;minecraft:oak_fence;;minecraft:oak_fence\" r=\"irons_spellbooks:inscription_table\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     -424
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_irons"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Сделай стол",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "irons_spellbooks:inscription_table",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/irons_spellbooks_inscription_table"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:paper",
+    "count": 12
+   }
+  }
+ }
+}

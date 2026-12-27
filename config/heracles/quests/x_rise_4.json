@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_rise_4.png",
+  "title": "{\"text\": \"5. Рыцарь Хелвар\"}",
+  "subtitle": "{\"text\": \"Босс мода\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"block_factorys_bosses:underworld_knight\" scale=\"0.88\"></entity></column><column><p>Открой ключом дверь арены. Полный разбор боя смотри в разделе «Главное», глава IV.</p><p>Название в игре: <b>Рыцарь преисподней, Хелвар</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2176
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_rise"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи: Рыцарь Хелвар",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:wither_skeleton_skull",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/block_factorys_bosses_underworld_knight"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 12
+  }
+ }
+}

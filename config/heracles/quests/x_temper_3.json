@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "bosses_of_mass_destruction:ancient_anima",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_temper_3.png",
+  "title": "{\"text\": \"4. Анима лича\"}",
+  "subtitle": "{\"text\": \"Первый удар\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"bosses_of_mass_destruction:ancient_anima\" scale=\"2\"></item></column></columns><p>Bosses of Mass Destruction. Плюс четверть урона по нетронутому врагу: мечта Некроманта.</p><p>Название в игре: <b>Древняя душа</b></p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     1196
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_temper"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Добудь древнюю душу",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "bosses_of_mass_destruction:ancient_anima",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/bosses_of_mass_destruction_ancient_anima"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 8
+  }
+ }
+}

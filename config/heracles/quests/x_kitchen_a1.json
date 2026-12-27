@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "farmersdelight:cabbage_seeds",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_kitchen_a1.png",
+  "title": "{\"text\": \"2. Дикие овощи\"}",
+  "subtitle": "{\"text\": \"Свой огород\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"farmersdelight:cabbage_seeds\" scale=\"2\"></item></column></columns><p>Растут дико: капуста на пляжах, лук в поле, рис в болотах, помидоры в саваннах.</p></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     648
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_kitchen"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди капусту, лук, рис или помидоры",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "farmersdelight:cabbage_seeds",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "farmersdelight:main/get_fd_seed"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 3
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:bone_meal",
+    "count": 16
+   }
+  }
+ }
+}

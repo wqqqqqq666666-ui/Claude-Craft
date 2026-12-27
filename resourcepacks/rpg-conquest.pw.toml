@@ -1,0 +1,8 @@
+name = "RPG-Conquest.zip"
+filename = "RPG-Conquest.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NuCC06Ep/versions/3ZyVUQxc/Conquest_1.21.zip"
+hash-format = "sha512"
+hash = "f1ad7c5275f3974c89ff025ab53b0c2f7c786cae26296320841c5eebab7d0cb56eafbb7719dddffd834d7113be94385136e374ed9f1dc211b7c386e8d18f789d"

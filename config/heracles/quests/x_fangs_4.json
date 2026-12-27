@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:purple_dye",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_fangs_4.png",
+  "title": "{\"text\": \"5. Пурпурный червь\"}",
+  "subtitle": "{\"text\": \"Вылезает из земли\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"fangs_n_claws:purple_worm\" scale=\"1.17\"></entity></column><column><p>Земля дрожит: отбегай. Бей, пока он снаружи, потом снова двигайся.</p><p>Название в игре: <b>Purple Worm</b></p><p>Появляется с этапа III.</p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -944
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_fangs"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Победи Пурпурного червя",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:purple_dye",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:boss/fangs_n_claws_purple_worm"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 14
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 1
+   }
+  }
+ }
+}

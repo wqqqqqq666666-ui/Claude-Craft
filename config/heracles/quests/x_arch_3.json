@@ -1,0 +1,59 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "betterarcheology:unidentified_artifact",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_arch_3.png",
+  "title": "{\"text\": \"4. Тайна артефакта\"}",
+  "subtitle": "{\"text\": \"Тайна внутри\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"betterarcheology:unidentified_artifact\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Внутри книга с чарами, которых стол не даёт.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Опознай на столе археолога: получишь книгу с редкими чарами.</p><p>Название в игре: <b>Неопознанный артефакт</b></p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"betterarcheology:artifact_shards;betterarcheology:artifact_shards;betterarcheology:artifact_shards;betterarcheology:artifact_shards;betterarcheology:artifact_shards;betterarcheology:artifact_shards;betterarcheology:artifact_shards;betterarcheology:artifact_shards;betterarcheology:artifact_shards\" r=\"betterarcheology:unidentified_artifact\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -181,
+     536
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_arch"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Собери артефакт",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "betterarcheology:unidentified_artifact",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "betterarcheology:unidentified_artifact"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 10
+  }
+ }
+}

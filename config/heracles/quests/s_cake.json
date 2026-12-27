@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:cake",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/s_cake.png",
+  "title": "{\"text\": \"Торт это не ложь\"}",
+  "subtitle": "{\"text\": \"Праздник на привале\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Молоко, сахар, яйцо и пшеница. Поставь торт у костра и угости отряд.</p><h2><font color=\"#F3D27A\">Нужно</font></h2><columns template=\"1.0\"><column><item item=\"minecraft:cake\" scale=\"2\"></item></column></columns></div>"
+  ],
+  "groups": {
+   "Побочки": {
+    "position": [
+     -181,
+     -280
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "s_0"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Испеки торт",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:cake",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:has/minecraft_cake"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "artifacts:novelty_drinking_hat",
+    "count": 1
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:firework_rocket",
+    "count": 16
+   }
+  }
+ }
+}

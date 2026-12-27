@@ -1,0 +1,66 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:spyglass",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/x_cataclysm_a0.png",
+  "title": "{\"text\": \"1. Первый осмотр\"}",
+  "subtitle": "{\"text\": \"Посмотри издалека\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"minecraft:spyglass\" scale=\"2\"></item></column></columns><p>Все восемь мест огромные. Внутрь без брони III ступени не ходи: стражи бьют больнее многих боссов.</p></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -357,
+     -2492
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "x_cataclysm"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Найди любое место мода",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:spyglass",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:struct/cataclysm_cursed_pyramid"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 5
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 4
+   }
+  }
+ }
+}

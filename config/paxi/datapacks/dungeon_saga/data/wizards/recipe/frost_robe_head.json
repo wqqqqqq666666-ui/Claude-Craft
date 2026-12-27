@@ -1,0 +1,1 @@
+{"type":"minecraft:smithing_transform","template":{"item":"dungeon_saga:trial_orb"},"base":{"item":"wizards:wizard_robe_head"},"addition":{"item":"minecraft:diamond"},"result":{"id":"wizards:frost_robe_head","count":1}}

@@ -1,0 +1,56 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "archers:archers_workbench",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/k1.png",
+  "title": "{\"text\": \"Стол лучника\"}",
+  "subtitle": "{\"text\": \"Луки и арбалеты\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"archers:archers_workbench\" scale=\"2\"></item></column></columns><p>Житель рядом с ним станет мастером-лучником: луки, арбалеты, копья.</p><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\"minecraft:string;minecraft:arrow;minecraft:leather;minecraft:oak_planks;minecraft:oak_planks;minecraft:oak_planks;;;\" r=\"archers:archers_workbench\"></recipe></div>"
+  ],
+  "groups": {
+   "Справочник: мир": {
+    "position": [
+     -357,
+     2200
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "k_a"
+ ],
+ "tasks": {
+  "c": {
+   "type": "heracles:check",
+   "title": "Сделано",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "archers:archers_workbench",
+     "count": 1
+    }
+   }
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  }
+ }
+}

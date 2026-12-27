@@ -1,0 +1,1 @@
+{"parent":"dungeon_saga:root","display":{"icon":{"id":"dungeon_saga:necro_staff_1"},"title":{"text":"Оружие: Могильщик"},"description":"","show_toast":false,"announce_to_chat":false,"hidden":true},"criteria":{"w":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["dungeon_saga:necro_staff_1","dungeon_saga:necro_scythe_1"]}]}}}}

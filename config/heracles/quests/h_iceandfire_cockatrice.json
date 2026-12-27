@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:egg",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/h_iceandfire_cockatrice.png",
+  "title": "{\"text\": \"Кокатрисы\"}",
+  "subtitle": "{\"text\": \"Убей: 3\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><columns template=\"0.32 0.68\"><column><entity type=\"iceandfire:cockatrice\" scale=\"2.19\"></entity></column><column><p>Саванны. Взгляд убивает.</p><p>Название в игре: <b>Василиск</b></p></column></columns></div>"
+  ],
+  "groups": {
+   "Справочник: бой": {
+    "position": [
+     -181,
+     2284
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "h4"
+ ],
+ "tasks": {
+  "k0": {
+   "type": "heracles:kill_entity",
+   "title": "Кокатрисы",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:egg",
+     "count": 1
+    }
+   },
+   "entity": {
+    "type": "iceandfire:cockatrice"
+   },
+   "amount": 3
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 15
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   }
+  }
+ }
+}
