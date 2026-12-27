@@ -1344,7 +1344,7 @@ hash = "07c546de707ca14a8e3e0f3ae2de289ba0e52f486af6f627d098ceb044b72173"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "d8f4379dfc3ce3d3c3872656054438f6f40c9ce6a2fa3389a31197f15801f767"
+hash = "0d0dcad3d7dfdc18de3e713d047652fb7e12d57691d05f399ca7697a02a527b1"
 
 [[files]]
 file = "config/accessories.json5"
@@ -11004,9 +11004,9 @@ preserve = true
 
 [[files]]
 file = "options.txt"
-hash = "90fc9539966ad5f34630251c658738ebdaf8cdd5a04eac56515e2d4299cd547c"
+hash = "5ea196c40e79a1ad2afeab3486bb1aaf7474413b8823f6c493707eb44d07048f"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.6.1.jar"
-hash = "5f8d9ecd631b8d5929bbda3d8e68fdc4e92abb625dff8dc4934b89d563008630"
+file = "mods/dungeon_saga-6.7.1.jar"
+hash = "8bd37ae79fa66d75bcebe159a4d38efecf18b5fcc2c20222d3a544282df31dcc"
