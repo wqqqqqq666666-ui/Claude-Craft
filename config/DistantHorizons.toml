@@ -27,7 +27,7 @@ _version = 6
 				# Note: this is a best effort number. 
 				# The actual render distance may be above or below this number 
 				# depending on your other graphic settings.
-				lodChunkRenderDistanceRadius = 128
+				lodChunkRenderDistanceRadius = 64
 				#
 				# This indicates how far apart drops in LOD quality are. 
 				# 
@@ -727,7 +727,7 @@ _version = 6
 		# No distant terrain will be generated. 
 		# LODs will only be created when you load chunks 
 		# in your vanilla render distance.
-		generatorPlan = "SURFACE_THEN_CHUNKS"
+		generatorPlan = "CHUNKS_ONLY"
 		#
 		# How accurate should LODs be generated outside the vanilla render distance? 
 		# 

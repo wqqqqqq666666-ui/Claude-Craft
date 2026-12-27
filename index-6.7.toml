@@ -1344,7 +1344,7 @@ hash = "07c546de707ca14a8e3e0f3ae2de289ba0e52f486af6f627d098ceb044b72173"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "d8f4379dfc3ce3d3c3872656054438f6f40c9ce6a2fa3389a31197f15801f767"
+hash = "0d0dcad3d7dfdc18de3e713d047652fb7e12d57691d05f399ca7697a02a527b1"
 
 [[files]]
 file = "config/accessories.json5"
@@ -10960,7 +10960,7 @@ hash = "c9ad1504aca9699c39b557452f5f8f612b25be47f377e8c5f5461ee19fe96eae"
 
 [[files]]
 file = "config/claude_craft/menu.properties"
-hash = "40a0fbc61f8b7e098cfa58f256f5f857ad7bb932aa69fb5c3dfbc7ab459bd57b"
+hash = "e765548fcaacec77b9629ee913324a6ec44a76902b7e1d90ce0783580302aa1c"
 
 [[files]]
 file = "heracles_options.json"
@@ -11004,9 +11004,9 @@ preserve = true
 
 [[files]]
 file = "options.txt"
-hash = "005b71175a72af2b7119753f9e430d1e7430941c8a8a03bb3aaac62e226d05ec"
+hash = "90fc9539966ad5f34630251c658738ebdaf8cdd5a04eac56515e2d4299cd547c"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.6.jar"
-hash = "51895530b3f9d20413a9e51098af30f185226fabd61dcecb092c394fcb5f933a"
+file = "mods/dungeon_saga-6.7.jar"
+hash = "eb8746287d04d259bda293df10bb91b3ff3711a90bc597fcb30b66d0df016c51"
