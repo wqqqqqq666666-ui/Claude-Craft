@@ -11008,5 +11008,9 @@ hash = "5ea196c40e79a1ad2afeab3486bb1aaf7474413b8823f6c493707eb44d07048f"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.7.1.jar"
-hash = "8bd37ae79fa66d75bcebe159a4d38efecf18b5fcc2c20222d3a544282df31dcc"
+file = "mods/dungeon_saga-6.8.1.jar"
+hash = "817ed13d4107c0b67626fbc17a944506862e87f92a754c75dea0a4c488fdc431"
+
+[[files]]
+file = "mods/claude_lite.jar"
+hash = "8f232502501ed8ecb420768b7e9ddbb616d8d4cf1aaabcabd0cc0a66c200a1b3"
