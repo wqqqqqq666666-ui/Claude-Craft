@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "apotheosis",
+ "key": {
+  "A": {
+   "item": "apotheosis:gem_dust"
+  },
+  "E": {
+   "item": "apotheosis:gem_fused_slate"
+  },
+  "G": {
+   "item": "minecraft:amethyst_shard"
+  },
+  "U": {
+   "item": "minecraft:gunpowder"
+  }
+ },
+ "pattern": [
+  "GUG",
+  "EEE",
+  "GAG"
+ ],
+ "result": {
+  "count": 3,
+  "id": "apotheosis:sigil_of_socketing"
+ }
+}

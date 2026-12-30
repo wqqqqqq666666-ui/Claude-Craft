@@ -11,7 +11,7 @@
   "title": "{\"text\": \"6. Чары 100 уровня\"}",
   "subtitle": "{\"text\": \"Драконьи полки\"}",
   "description": [
-   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apothic_enchanting:draconic_endshelf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Предел. Такие чары остаются с тобой до конца, поэтому клади вещь IV или V ступени.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Полки Края и дыхание дракона. Здесь рождается лучшее снаряжение.</p></div>"
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apothic_enchanting:draconic_endshelf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Выше некуда: сразу несколько чар на пределе. Они остаются с тобой до конца, поэтому клади вещь IV или V ступени.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Полки Края и дыхание дракона. Здесь рождается лучшее снаряжение.</p></div>"
   ],
   "groups": {
    "Справочник: бой": {

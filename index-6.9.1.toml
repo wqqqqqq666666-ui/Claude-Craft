@@ -2379,10 +2379,6 @@ file = "config/heracles/quests/x_apoth_a0.json"
 hash = "fa5df06f4971618c28e5f3aea2b54f5320dedcf2b938d82870f0496171f435e5"
 
 [[files]]
-file = "config/heracles/quests/x_apoth_a1.json"
-hash = "e0cf12916ef5f303c18ccc2e3ca44afedcaa81ed047acacbb47b9ed04dc41917"
-
-[[files]]
 file = "config/heracles/quests/x_apoth_a2.json"
 hash = "35727de3a896606e88b2b17bedc0d7c3254913f90f29ef7dd0b0f612e8ee358a"
 
@@ -2771,10 +2767,6 @@ file = "config/heracles/quests/x_dragon_a4.json"
 hash = "0189d374399482efb9fd333156a64b22daa6df582fe1d3dd0c2926f737782041"
 
 [[files]]
-file = "config/heracles/quests/x_ench.json"
-hash = "37aa8ed7a1b36e319bad97db9455869da44154de2f83970974763a729a67f35e"
-
-[[files]]
 file = "config/heracles/quests/x_ench_0.json"
 hash = "b4dffefd610465f8a0a8cad0d8fcd9a918d269305eec3e5bff31b70be2639df4"
 
@@ -2783,20 +2775,8 @@ file = "config/heracles/quests/x_ench_1.json"
 hash = "11c697c594daa78365af7838555b41bc62caacb582bf4e08a5697b6cc9fe87a9"
 
 [[files]]
-file = "config/heracles/quests/x_ench_2.json"
-hash = "919077f6aace3683b3f03810406e8ee3b065921e34fd729d7baac95abde0d334"
-
-[[files]]
 file = "config/heracles/quests/x_ench_3.json"
 hash = "37daed760ef723af585c1534870caf20cecd6a17d8adcd23c57255311e17009b"
-
-[[files]]
-file = "config/heracles/quests/x_ench_4.json"
-hash = "097526d2cfdbf7d401c8bf79a99636e1197c91ed56b8e14a2e27ac6e15402594"
-
-[[files]]
-file = "config/heracles/quests/x_ench_5.json"
-hash = "a0db38097f8a32c1ba3383cfbcaa479a6b553afcb0d5c22785cda42b4cf8f349"
 
 [[files]]
 file = "config/heracles/quests/x_ender.json"
@@ -10299,18 +10279,6 @@ file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/c
 hash = "0b3f95cbb80434576b605593656fbe1c39a3dd1127293a44283ff25fbeb0a87a"
 
 [[files]]
-file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/category.json"
-hash = "47849f2255f4714145078796427f19cd42f43346b4d98cbf9d1249ed76ce0ce7"
-
-[[files]]
-file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/definitions.json"
-hash = "267cd7ae392b54c3f5a508ef092d11d3acb60dcd7f546e7d2d5b8e4ccbc0a9a0"
-
-[[files]]
-file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/skills.json"
-hash = "1e80b13ea0b48252a783ab6a0d90aea9e823fe29d8a849653a58109881021600"
-
-[[files]]
 file = "config/paxi/datapacks/dungeon_saga/data/sophisticatedbackpacks/loot_table/inject/chests/end_city_treasure.json"
 hash = "dac643d26be5150182bae34d796db647da616513f99af91a5591424abae23aa7"
 
@@ -11004,8 +10972,28 @@ hash = "8f941a2edd6ec3ef6ab516d72e7349ce05cac5daee5771fa6728b5ace8df12f5"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.8.3.jar"
-hash = "49eb4ba8f7ced052c9bac33c253dee23d588418c88a50ea0f0c1f0ca94bb8948"
+file = "mods/dungeon_saga-6.9.1.jar"
+hash = "8747966a7c4f429f5ec12d8ea5ef65ea75b0abbe10afa65ae0bdcca8b69c46df"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/category.json"
+hash = "11db50cbba12aa98bf2d51116ca4268d40afafb158f176ca4e645a7f88c89472"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/connections.json"
+hash = "d9c644d4f828964fa3864399ecec7d7956a8604af1d2f2de6233a9b72037217d"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/definitions.json"
+hash = "7f590f1dbb7fd2241698c4b301698c6bbcc00b3fc2f711792d49a3216963b025"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/experience.json"
+hash = "4812e731eb4d7044cd39a2073bf675d43dc4484ba3606bb525009e8c10862bc7"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/skills.json"
+hash = "6676cc4248663d21e0eee352ada7b592d745ff6060111b11ef5236bcd2c38cd1"
 
 [[files]]
 file = "config/paxi/datapacks/dungeon_saga/data/wizards/recipe/staff_wizard.json"
@@ -11014,6 +11002,42 @@ hash = "2536f5653ee0c093e337d594266416ff631e904288bcd57052ed42be76d2018e"
 [[files]]
 file = "config/heracles/quests/g_mage_w1.json"
 hash = "19f182fe4f733c7130c381995b9ed4a5c87b4763452a9c1667bbbd3f9f978b67"
+
+[[files]]
+file = "config/heracles/quests/x_apoth_a1.json"
+hash = "c48902ab53fd88aaccde41519bc1cb2d5ed844753b95f14430945f20e200a01f"
+
+[[files]]
+file = "config/heracles/quests/x_ench.json"
+hash = "14596c8414f873e694b3d376c7e8bb4d6ccf96b1159bbb71b2a59d85cb2cc539"
+
+[[files]]
+file = "config/heracles/quests/x_ench_2.json"
+hash = "e52d24bb75cba2331ed74bfc00249dfb7a22181dc07e29a684da75fae890a98a"
+
+[[files]]
+file = "config/heracles/quests/x_ench_4.json"
+hash = "10c805e911e7a4db7f78d81fd9e608eaf7c0174e589684ad6eb6c3442e2a649d"
+
+[[files]]
+file = "config/heracles/quests/x_ench_5.json"
+hash = "8e2db3936dc6001177de0f1820cc4a4fe55c71c9cf33f0a873306c85576525f3"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/loot_modifiers/gem_loot_injection.json"
+hash = "e2560f00b89d4fa4f430f7126a043218f8d6217ee930e5b570232a65ab4c105c"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/loot_modifiers/gem_entity_drops.json"
+hash = "ee1e469f61f9c414683d3f7b3679d4df1d723be82fbbfbeeddb1d458cb11257e"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/loot_modifiers/gem_entity_drops_from_real_players.json"
+hash = "bcd8778e8c06e6cf8abcc8c7aa65625841668578d9835464ee9d867ca7e3518c"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/recipe/sigil_of_socketing.json"
+hash = "94540ef1f71c13e796071727bfcbd2ff787be7eb9c9a0b8cd262ec79a10848cc"
 
 [[files]]
 file = "mods/claude_lite.jar"

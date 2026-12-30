@@ -11,7 +11,7 @@
   "title": "{\"text\": \"5. Чары 60 уровня\"}",
   "subtitle": "{\"text\": \"Полки второго круга\"}",
   "description": [
-   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apothic_enchanting:infused_hellshelf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>Уровень 60 открывает чары сильнее обычных.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Наполни полки: положи их прямо в стол чар, когда числа на экране подходят под рецепт.</p></div>"
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"apothic_enchanting:infused_hellshelf\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Зачем</font></h2><p>На 60 уровне почти всегда выпадает предел: Защита IV, Острота V.</p><h2><font color=\"#F3D27A\">Как</font></h2><p>Наполни полки: положи их прямо в стол чар, когда числа на экране подходят под рецепт.</p></div>"
   ],
   "groups": {
    "Справочник: бой": {
