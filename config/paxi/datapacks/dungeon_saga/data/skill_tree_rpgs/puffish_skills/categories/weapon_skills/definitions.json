@@ -9478,5 +9478,2942 @@
     }
    }
   ]
+ },
+ "dsw_sword_1": {
+  "title": "Быстрые руки",
+  "description": {
+   "text": "+3%: скорость атаки. Работает, пока в руке меч."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_spd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:swords"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.sword"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_sword_2": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке меч."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:swords"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.sword"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_sword_3": {
+  "title": "Меткий глаз",
+  "description": {
+   "text": "+3%: шанс крита. Работает, пока в руке меч."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cc.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:chance",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:swords"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.sword"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_sword_4": {
+  "title": "Лёгкий шаг",
+  "description": {
+   "text": "+3%: скорость бега. Работает, пока в руке меч."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mv.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:swords"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.sword"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_sword_top": {
+  "title": "Эхо клинка",
+  "description": {
+   "text": "Удар мечом с шансом 15% повторяется: ещё 35% силы оружия. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_sword_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_sword_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_claymore_1": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке двуручник."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/claymore"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.claymore"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_claymore_2": {
+  "title": "Стойка",
+  "description": {
+   "text": "+5%: броня. Работает, пока в руке двуручник."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_ar.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/claymore"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.claymore"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_claymore_3": {
+  "title": "Тяжёлый крит",
+  "description": {
+   "text": "+5%: урон критом. Работает, пока в руке двуручник."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/claymore"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.claymore"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_claymore_4": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке двуручник."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/claymore"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.claymore"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_claymore_top": {
+  "title": "Просека",
+  "description": {
+   "text": "Удар двуручником с шансом 20% задевает всех в 3 блоках от цели: 35% силы оружия. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_claymore_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_claymore_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_axe_1": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке топор."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:axes"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.axe"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_axe_2": {
+  "title": "Меткий глаз",
+  "description": {
+   "text": "+3%: шанс крита. Работает, пока в руке топор."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cc.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:chance",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:axes"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.axe"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_axe_3": {
+  "title": "Тяжёлый крит",
+  "description": {
+   "text": "+5%: урон критом. Работает, пока в руке топор."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:axes"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.axe"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_axe_4": {
+  "title": "Быстрые руки",
+  "description": {
+   "text": "+3%: скорость атаки. Работает, пока в руке топор."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_spd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:axes"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.axe"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_axe_top": {
+  "title": "Колун",
+  "description": {
+   "text": "Удар топором с шансом 20% снижает броню врага на 30% на 6 секунд. На боссов не действует. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_axe_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_axe_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_double_axe_1": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке секира."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/double_axe"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.double_axe"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_double_axe_2": {
+  "title": "Быстрые руки",
+  "description": {
+   "text": "+3%: скорость атаки. Работает, пока в руке секира."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_spd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/double_axe"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.double_axe"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_double_axe_3": {
+  "title": "Меткий глаз",
+  "description": {
+   "text": "+3%: шанс крита. Работает, пока в руке секира."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cc.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:chance",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/double_axe"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.double_axe"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_double_axe_4": {
+  "title": "Устойчивость",
+  "description": {
+   "text": "+15%: защита от отбрасывания. Работает, пока в руке секира."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_kr.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/double_axe"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.double_axe"
+     },
+     "operation": "addition",
+     "value": 0.15,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_double_axe_top": {
+  "title": "Кураж",
+  "description": {
+   "text": "Удар секирой с шансом 25%: +5% урона на 6 секунд, складывается до 15%. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_double_axe_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_double_axe_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_glaive_1": {
+  "title": "Быстрые руки",
+  "description": {
+   "text": "+3%: скорость атаки. Работает, пока в руке глефа."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_spd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/glaive"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.glaive"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_glaive_2": {
+  "title": "Тяжёлый крит",
+  "description": {
+   "text": "+5%: урон критом. Работает, пока в руке глефа."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/glaive"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.glaive"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_glaive_3": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке глефа."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/glaive"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.glaive"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_glaive_4": {
+  "title": "Лёгкий шаг",
+  "description": {
+   "text": "+3%: скорость бега. Работает, пока в руке глефа."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mv.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/glaive"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.glaive"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_glaive_top": {
+  "title": "Полумесяц",
+  "description": {
+   "text": "Удар глефой с шансом 15% проходит дугой по всем в 4 блоках от цели: 30% силы оружия. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_glaive_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_glaive_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_spear_1": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке копьё."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/spear"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.spear"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_spear_2": {
+  "title": "Быстрые руки",
+  "description": {
+   "text": "+3%: скорость атаки. Работает, пока в руке копьё."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_spd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/spear"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.spear"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_spear_3": {
+  "title": "Меткий глаз",
+  "description": {
+   "text": "+3%: шанс крита. Работает, пока в руке копьё."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cc.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:chance",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/spear"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.spear"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_spear_4": {
+  "title": "Устойчивость",
+  "description": {
+   "text": "+15%: защита от отбрасывания. Работает, пока в руке копьё."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_kr.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/spear"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.spear"
+     },
+     "operation": "addition",
+     "value": 0.15,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_spear_top": {
+  "title": "Первый укол",
+  "description": {
+   "text": "Укол по врагу, у которого больше 85% здоровья: ещё 45% силы оружия. Раз в 3 секунды. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_spear_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_spear_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_mace_1": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке булава."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/mace"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.mace"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_mace_2": {
+  "title": "Стойка",
+  "description": {
+   "text": "+5%: броня. Работает, пока в руке булава."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_ar.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/mace"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.mace"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_mace_3": {
+  "title": "Тяжёлый крит",
+  "description": {
+   "text": "+5%: урон критом. Работает, пока в руке булава."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/mace"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.mace"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_mace_4": {
+  "title": "Сила света",
+  "description": {
+   "text": "+4%: силу лечения и света."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_heal.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "value": 0.04
+    }
+   }
+  ]
+ },
+ "dsw_mace_top": {
+  "title": "Клеймо",
+  "description": {
+   "text": "Удар булавой с шансом 15%: враг 6 секунд получает от всего отряда на 10% больше урона. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_mace_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_mace_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_hammer_1": {
+  "title": "Сила удара",
+  "description": {
+   "text": "+3%: урон. Работает, пока в руке молот."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_dmg.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/hammer"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.hammer"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_hammer_2": {
+  "title": "Устойчивость",
+  "description": {
+   "text": "+15%: защита от отбрасывания. Работает, пока в руке молот."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_kr.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/hammer"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.hammer"
+     },
+     "operation": "addition",
+     "value": 0.15,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_hammer_3": {
+  "title": "Тяжёлый крит",
+  "description": {
+   "text": "+5%: урон критом. Работает, пока в руке молот."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/hammer"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.hammer"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_hammer_4": {
+  "title": "Стойка",
+  "description": {
+   "text": "+5%: броня. Работает, пока в руке молот."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_ar.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "rpg_series:weapon_type/hammer"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.hammer"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_hammer_top": {
+  "title": "Звон в ушах",
+  "description": {
+   "text": "Удар молотом с шансом 20% почти останавливает врага на 2 секунды. На боссов не действует. Раз в 5 секунд. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_hammer_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_hammer_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_bow_1": {
+  "title": "Быстрая перезарядка",
+  "description": {
+   "text": "+3%: скорость стрельбы. Работает, пока в руке лук."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_rh.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "ranged_weapon:haste",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:enchantable/bow"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.bow"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_bow_2": {
+  "title": "Тугая тетива",
+  "description": {
+   "text": "+3%: урон стрел. Работает, пока в руке лук."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_rd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:enchantable/bow"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.bow"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_bow_3": {
+  "title": "Меткий глаз",
+  "description": {
+   "text": "+3%: шанс крита. Работает, пока в руке лук."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cc.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:chance",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:enchantable/bow"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.bow"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_bow_4": {
+  "title": "Лёгкий шаг",
+  "description": {
+   "text": "+3%: скорость бега. Работает, пока в руке лук."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mv.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:enchantable/bow"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.bow"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_bow_top": {
+  "title": "Второй наконечник",
+  "description": {
+   "text": "Стрела из лука с шансом 15% бьёт дважды: ещё 30% силы лука. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_bow_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_bow_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_crossbow_1": {
+  "title": "Тугая тетива",
+  "description": {
+   "text": "+3%: урон стрел. Работает, пока в руке арбалет."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_rd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:enchantable/crossbow"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.crossbow"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_crossbow_2": {
+  "title": "Быстрая перезарядка",
+  "description": {
+   "text": "+3%: скорость стрельбы. Работает, пока в руке арбалет."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_rh.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "ranged_weapon:haste",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:enchantable/crossbow"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.crossbow"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_crossbow_3": {
+  "title": "Тяжёлый крит",
+  "description": {
+   "text": "+5%: урон критом. Работает, пока в руке арбалет."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_cd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:enchantable/crossbow"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.crossbow"
+     },
+     "operation": "multiply_base",
+     "value": 0.05,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_crossbow_4": {
+  "title": "Тугая тетива",
+  "description": {
+   "text": "+3%: урон стрел. Работает, пока в руке арбалет."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_rd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:conditional_attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "condition": {
+      "equipment": {
+       "slot": "mainhand",
+       "tag": "minecraft:enchantable/crossbow"
+      },
+      "translationKey": "modifier_condition.skill_tree_rpgs.crossbow"
+     },
+     "operation": "multiply_base",
+     "value": 0.03,
+     "fallbackAttribute": "minecraft:generic.attack_damage"
+    }
+   }
+  ]
+ },
+ "dsw_crossbow_top": {
+  "title": "Осколочный болт",
+  "description": {
+   "text": "Болт с шансом 20% разлетается: 30% силы арбалета всем в 3 блоках от цели. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_crossbow_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_crossbow_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_arcane_1": {
+  "title": "Сила арканы",
+  "description": {
+   "text": "+3%: силу арканы."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_arcane.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_arcane_2": {
+  "title": "Беглая речь",
+  "description": {
+   "text": "+3%: скорость заклинаний."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_ha.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_arcane_3": {
+  "title": "Искра озарения",
+  "description": {
+   "text": "+3%: шанс крита заклинаний."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_sc.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:critical_chance",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_arcane_4": {
+  "title": "Запас маны",
+  "description": {
+   "text": "+15 маны."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mana.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 15
+    }
+   }
+  ]
+ },
+ "dsw_arcane_top": {
+  "title": "Рябь",
+  "description": {
+   "text": "Заклинание арканы с шансом 15% задевает соседей в 3 блоках: 20% силы арканы. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_arcane_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_arcane_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_fire_1": {
+  "title": "Сила огня",
+  "description": {
+   "text": "+3%: силу огня."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_fire.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:fire",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_fire_2": {
+  "title": "Полный выброс",
+  "description": {
+   "text": "+5%: урон крита заклинаний."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_sd.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:critical_damage",
+     "operation": "multiply_base",
+     "value": 0.05
+    }
+   }
+  ]
+ },
+ "dsw_fire_3": {
+  "title": "Беглая речь",
+  "description": {
+   "text": "+3%: скорость заклинаний."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_ha.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_fire_4": {
+  "title": "Запас маны",
+  "description": {
+   "text": "+15 маны."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mana.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 15
+    }
+   }
+  ]
+ },
+ "dsw_fire_top": {
+  "title": "Поджигатель",
+  "description": {
+   "text": "Огненное заклинание с шансом 25% поджигает врага на 4 секунды и добавляет 10% силы огня. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_fire_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_fire_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_frost_1": {
+  "title": "Сила льда",
+  "description": {
+   "text": "+3%: силу льда."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_frost.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:frost",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_frost_2": {
+  "title": "Искра озарения",
+  "description": {
+   "text": "+3%: шанс крита заклинаний."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_sc.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:critical_chance",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_frost_3": {
+  "title": "Беглая речь",
+  "description": {
+   "text": "+3%: скорость заклинаний."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_ha.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_frost_4": {
+  "title": "Запас маны",
+  "description": {
+   "text": "+15 маны."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mana.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 15
+    }
+   }
+  ]
+ },
+ "dsw_frost_top": {
+  "title": "Обморожение",
+  "description": {
+   "text": "Ледяное заклинание с шансом 25% замедляет врага на 3 секунды и добавляет 10% силы льда. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_frost_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_frost_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_holy_1": {
+  "title": "Сила света",
+  "description": {
+   "text": "+3%: силу лечения и света."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_heal.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_holy_2": {
+  "title": "Беглая речь",
+  "description": {
+   "text": "+3%: скорость заклинаний."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_ha.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_holy_3": {
+  "title": "Искра озарения",
+  "description": {
+   "text": "+3%: шанс крита заклинаний."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_sc.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:critical_chance",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_holy_4": {
+  "title": "Запас маны",
+  "description": {
+   "text": "+15 маны."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mana.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 15
+    }
+   }
+  ]
+ },
+ "dsw_holy_top": {
+  "title": "Тёплый свет",
+  "description": {
+   "text": "Лечение с шансом 20% лечит цель ещё на 12% силы лечения. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_holy_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "extra_tier_binding": 0,
+       "max_spell_count": 0,
+       "pool": "",
+       "slot": "",
+       "spell_ids": [
+        "dungeon_saga:dsw_holy_top"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dsw_staff_1": {
+  "title": "Запас маны",
+  "description": {
+   "text": "+15 маны."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mana.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 15
+    }
+   }
+  ]
+ },
+ "dsw_staff_2": {
+  "title": "Твёрдая воля",
+  "description": {
+   "text": "Слуги бьют на 6% сильнее."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_w4.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "ds_n_w4"
+    }
+   }
+  ]
+ },
+ "dsw_staff_3": {
+  "title": "Старая кость",
+  "description": {
+   "text": "У слуг на 10% больше здоровья."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_w5.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "ds_n_w5"
+    }
+   }
+  ]
+ },
+ "dsw_staff_4": {
+  "title": "Запас маны",
+  "description": {
+   "text": "+15 маны."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mana.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 15
+    }
+   }
+  ]
+ },
+ "dsw_staff_top": {
+  "title": "Последняя воля",
+  "description": {
+   "text": "Пока у тебя меньше половины здоровья, слуги бьют на 20% сильнее. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_staff_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "ds_n_w6"
+    }
+   }
+  ]
+ },
+ "dsw_scythe_1": {
+  "title": "Кровный пример",
+  "description": {
+   "text": "Слуги бьют на 6% сильнее."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_c4.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "ds_n_c4"
+    }
+   }
+  ]
+ },
+ "dsw_scythe_2": {
+  "title": "Живучесть",
+  "description": {
+   "text": "+1 сердце."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_hp.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 2
+    }
+   }
+  ]
+ },
+ "dsw_scythe_3": {
+  "title": "Кладбищенская закалка",
+  "description": {
+   "text": "У слуг на 10% больше здоровья."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_c5.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "ds_n_c5"
+    }
+   }
+  ]
+ },
+ "dsw_scythe_4": {
+  "title": "Запас маны",
+  "description": {
+   "text": "+15 маны."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mana.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 15
+    }
+   }
+  ]
+ },
+ "dsw_scythe_top": {
+  "title": "Жнецы",
+  "description": {
+   "text": "Слуги бьют на 30% сильнее по врагам, у которых меньше 30% здоровья. Нужны обе прибавки перед ней."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/dsw_scythe_top.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.25,
+  "cost": 2,
+  "required_skills": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "ds_n_c6"
+    }
+   }
+  ]
+ },
+ "dsw_all_body": {
+  "title": "Закалка тела",
+  "description": {
+   "text": "+1 сердце."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_hp.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 2
+    }
+   }
+  ]
+ },
+ "dsw_all_skin": {
+  "title": "Крепкая кожа",
+  "description": {
+   "text": "+5%: броня."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_ar.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "operation": "multiply_base",
+     "value": 0.05
+    }
+   }
+  ]
+ },
+ "dsw_all_step": {
+  "title": "Лёгкий шаг",
+  "description": {
+   "text": "+3%: скорость бега."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mv.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "dsw_all_mana": {
+  "title": "Глубокое дыхание",
+  "description": {
+   "text": "+20 маны."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_mana.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 20
+    }
+   }
+  ]
+ },
+ "dsw_all_body2": {
+  "title": "Второе дыхание",
+  "description": {
+   "text": "+1 сердце."
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "dungeon_saga:textures/spell/w7_hp.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 2
+    }
+   }
+  ]
  }
 }

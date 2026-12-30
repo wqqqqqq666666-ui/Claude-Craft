@@ -1635,10 +1635,6 @@ file = "config/heracles/quests/g_mage_a5.json"
 hash = "ba6ef3f3afd0d286ab984cdee1b72bc59097cd166315bd35994e246af6733af2"
 
 [[files]]
-file = "config/heracles/quests/g_mage_w1.json"
-hash = "93471fc82cf8d8dca80b4cc532706b17b729e30ac6a4ca9c96680edde6476db2"
-
-[[files]]
 file = "config/heracles/quests/g_mage_w2.json"
 hash = "58c686e7d2779def336195e1e2b9b6b2eded7e3543d383402d37a8dd972bd027"
 
@@ -10303,18 +10299,6 @@ file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/c
 hash = "0b3f95cbb80434576b605593656fbe1c39a3dd1127293a44283ff25fbeb0a87a"
 
 [[files]]
-file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/category.json"
-hash = "47849f2255f4714145078796427f19cd42f43346b4d98cbf9d1249ed76ce0ce7"
-
-[[files]]
-file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/definitions.json"
-hash = "267cd7ae392b54c3f5a508ef092d11d3acb60dcd7f546e7d2d5b8e4ccbc0a9a0"
-
-[[files]]
-file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/skills.json"
-hash = "1e80b13ea0b48252a783ab6a0d90aea9e823fe29d8a849653a58109881021600"
-
-[[files]]
 file = "config/paxi/datapacks/dungeon_saga/data/sophisticatedbackpacks/loot_table/inject/chests/end_city_treasure.json"
 hash = "dac643d26be5150182bae34d796db647da616513f99af91a5591424abae23aa7"
 
@@ -11008,8 +10992,36 @@ hash = "8f941a2edd6ec3ef6ab516d72e7349ce05cac5daee5771fa6728b5ace8df12f5"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.8.2.jar"
-hash = "7e541243858ef6a73a17f8e103247d0e397e0af239e47ceabdf37ca9fe10a6d2"
+file = "mods/dungeon_saga-6.9.jar"
+hash = "67ab40f4a72a5b766aa2d66a0e34c8e468fecdc04d95609031657a38b4ba3c5d"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/category.json"
+hash = "11db50cbba12aa98bf2d51116ca4268d40afafb158f176ca4e645a7f88c89472"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/connections.json"
+hash = "d9c644d4f828964fa3864399ecec7d7956a8604af1d2f2de6233a9b72037217d"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/definitions.json"
+hash = "7f590f1dbb7fd2241698c4b301698c6bbcc00b3fc2f711792d49a3216963b025"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/experience.json"
+hash = "4812e731eb4d7044cd39a2073bf675d43dc4484ba3606bb525009e8c10862bc7"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/skills.json"
+hash = "6676cc4248663d21e0eee352ada7b592d745ff6060111b11ef5236bcd2c38cd1"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/wizards/recipe/staff_wizard.json"
+hash = "2536f5653ee0c093e337d594266416ff631e904288bcd57052ed42be76d2018e"
+
+[[files]]
+file = "config/heracles/quests/g_mage_w1.json"
+hash = "19f182fe4f733c7130c381995b9ed4a5c87b4763452a9c1667bbbd3f9f978b67"
 
 [[files]]
 file = "mods/claude_lite.jar"
