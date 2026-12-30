@@ -1635,10 +1635,6 @@ file = "config/heracles/quests/g_mage_a5.json"
 hash = "ba6ef3f3afd0d286ab984cdee1b72bc59097cd166315bd35994e246af6733af2"
 
 [[files]]
-file = "config/heracles/quests/g_mage_w1.json"
-hash = "93471fc82cf8d8dca80b4cc532706b17b729e30ac6a4ca9c96680edde6476db2"
-
-[[files]]
 file = "config/heracles/quests/g_mage_w2.json"
 hash = "58c686e7d2779def336195e1e2b9b6b2eded7e3543d383402d37a8dd972bd027"
 
@@ -11004,12 +11000,20 @@ preserve = true
 
 [[files]]
 file = "options.txt"
-hash = "5ea196c40e79a1ad2afeab3486bb1aaf7474413b8823f6c493707eb44d07048f"
+hash = "8f941a2edd6ec3ef6ab516d72e7349ce05cac5daee5771fa6728b5ace8df12f5"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.8.1.jar"
-hash = "817ed13d4107c0b67626fbc17a944506862e87f92a754c75dea0a4c488fdc431"
+file = "mods/dungeon_saga-6.8.3.jar"
+hash = "49eb4ba8f7ced052c9bac33c253dee23d588418c88a50ea0f0c1f0ca94bb8948"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/wizards/recipe/staff_wizard.json"
+hash = "2536f5653ee0c093e337d594266416ff631e904288bcd57052ed42be76d2018e"
+
+[[files]]
+file = "config/heracles/quests/g_mage_w1.json"
+hash = "19f182fe4f733c7130c381995b9ed4a5c87b4763452a9c1667bbbd3f9f978b67"
 
 [[files]]
 file = "mods/claude_lite.jar"

@@ -11,7 +11,7 @@
   "title": "{\"text\": \"Посох ученика\"}",
   "subtitle": "{\"text\": \"Оружие, ступень I\"}",
   "description": [
-   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"wizards:staff_wizard\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";;minecraft:quartz;;minecraft:stick;;minecraft:stick;;\" r=\"wizards:staff_wizard\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Палки и кварц из Незера.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Хватит любого из этих. Оружие других модов той же ступени бьёт с такой же силой, а трофеи с боссов закаляют его на наковальне: смотри «Закалку» в разделе «Справочник: бой».</p></blockquote></div>"
+   "<div style=\"padding: 8px\"><columns template=\"1.0\"><column><item item=\"wizards:staff_wizard\" scale=\"2\"></item></column></columns><h2><font color=\"#F3D27A\">Рецепт</font></h2><recipe k=\"craft\" g=\";;minecraft:lapis_lazuli;;minecraft:stick;;minecraft:stick;;\" r=\"wizards:staff_wizard\"></recipe><h2><font color=\"#F3D27A\">Где взять</font></h2><p><b>Обычный верстак.</b> Палки и лазурит, материалы есть с первого дня.</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Хватит любого из этих. Оружие других модов той же ступени бьёт с такой же силой, а трофеи с боссов закаляют его на наковальне: смотри «Закалку» в разделе «Справочник: бой».</p></blockquote></div>"
   ],
   "groups": {
    "Снаряжение": {
