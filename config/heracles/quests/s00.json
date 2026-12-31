@@ -31,7 +31,7 @@
   "autoClaimRewards": false
  },
  "dependencies": [
-  "m03"
+  "m02"
  ],
  "tasks": {
   "c": {

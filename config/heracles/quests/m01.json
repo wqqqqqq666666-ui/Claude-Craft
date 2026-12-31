@@ -1,0 +1,73 @@
+{
+ "display": {
+  "icon": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_chestplate",
+    "count": 1
+   }
+  },
+  "icon_background": "dungeon_saga:textures/quest/m01.png",
+  "title": "{\"text\": \"Броня\"}",
+  "subtitle": "{\"text\": \"Сделай, найди, почини\"}",
+  "description": [
+   "<div style=\"padding: 8px\"><p>Стартовый комплект потрёпан. Подойдёт любая броня и любой из трёх способов.</p><p><font color=\"#F0CD78\">•</font> <b>Скрафти</b> на верстаке. Рецепты твоего класса в разделе «Снаряжение»</p><p><font color=\"#F0CD78\">•</font> <b>Найди</b> в сундуке или подбери с врага</p><p><font color=\"#F0CD78\">•</font> <b>Почини</b> на наковальне: материал для починки написан в подсказке брони</p><blockquote style=\"background-color: #3a2f18; border: 1px solid #f0cd78\"><p>Запас прочности видно слева от панели предметов и в подсказке вещи. Две части одной ступени дают прибавку, все четыре включают силу комплекта.</p></blockquote></div>"
+  ],
+  "groups": {
+   "Главное": {
+    "position": [
+     -357,
+     -910
+    ]
+   }
+  }
+ },
+ "settings": {
+  "individual_progress": true,
+  "hidden": "LOCKED",
+  "unlockNotification": true,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false
+ },
+ "dependencies": [
+  "m00"
+ ],
+ "tasks": {
+  "t0": {
+   "type": "heracles:advancement",
+   "title": "Скрафти, найди или почини броню",
+   "icon": {
+    "type": "heracles:item",
+    "item": {
+     "id": "minecraft:iron_chestplate",
+     "count": 1
+    }
+   },
+   "advancements": [
+    "dungeon_saga:gear/any"
+   ]
+  }
+ },
+ "rewards": {
+  "r0": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 8
+   }
+  },
+  "r1": {
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:leather",
+    "count": 6
+   }
+  },
+  "r2": {
+   "type": "heracles:xp",
+   "xptype": "LEVEL",
+   "amount": 2
+  }
+ }
+}

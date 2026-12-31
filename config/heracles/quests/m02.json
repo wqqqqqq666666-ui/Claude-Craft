@@ -16,8 +16,8 @@
   "groups": {
    "Главное": {
     "position": [
-     -357,
-     -982
+     -181,
+     -910
     ]
    }
   }
@@ -31,7 +31,7 @@
   "autoClaimRewards": false
  },
  "dependencies": [
-  "m00"
+  "m01"
  ],
  "tasks": {
   "t0": {

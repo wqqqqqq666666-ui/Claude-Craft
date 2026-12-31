@@ -1563,10 +1563,6 @@ file = "config/heracles/quests/c_pairs.json"
 hash = "81094d76341683795995632be56658accfc11baf4a4ceb3b01b4ca20acc978c3"
 
 [[files]]
-file = "config/heracles/quests/c_top.json"
-hash = "e4b7fca9c9fe05d050572ba1d6ba91d65df40693fe6ad19f03e12e060a90a3d8"
-
-[[files]]
 file = "config/heracles/quests/g_archer.json"
 hash = "a198132735e83f6b2083487ee100aa8a0e7a0d1dfa6947ecfc7ee9510af75a74"
 
@@ -2103,34 +2099,6 @@ file = "config/heracles/quests/k_a.json"
 hash = "4a25db7bbc876cf47f049a29849e25e7768e2fe94dbaf7f8e0aa555215c38fc2"
 
 [[files]]
-file = "config/heracles/quests/m00.json"
-hash = "78dec117a25ab28f5b6b72cc5c03410c9649fca8bf15c5226640f33912407e6e"
-
-[[files]]
-file = "config/heracles/quests/m02.json"
-hash = "238aa42400d84db2c1895aef4e52e96b28b4ed5bd0e874b87a23067539a7fbf9"
-
-[[files]]
-file = "config/heracles/quests/m03.json"
-hash = "d00f4746091e81a2765ea4a73a8e30701638a208a6110e4d8181679cc74c88ce"
-
-[[files]]
-file = "config/heracles/quests/m04.json"
-hash = "42da51157ea56771a65e63f8d4a7ef59b3c9b2bb2d0a7298f2d2a9b5cfe4388e"
-
-[[files]]
-file = "config/heracles/quests/m05.json"
-hash = "3ec8ae0301d512ebdbcc76ee96de75d372d6fe6b231db00bb9ea7f6149315582"
-
-[[files]]
-file = "config/heracles/quests/m06.json"
-hash = "5a23c654e417a3869edb51f7fa396a06a73a897f16c79b84e2f4df2ed4170bd3"
-
-[[files]]
-file = "config/heracles/quests/m10.json"
-hash = "5dc77411cac241ee19f3a9bf07238b0a060d22cbd53ad0e3efad186d891cac6a"
-
-[[files]]
 file = "config/heracles/quests/m1b.json"
 hash = "5b79ec92e0fd0735b9888fa152678b986245288004d264c801d4147ed2b86fd5"
 
@@ -2219,20 +2187,12 @@ file = "config/heracles/quests/m99.json"
 hash = "b45b15eb7b0912c4002229de45f7e5545057f7ee97531428ef6f0b56d7dca5c9"
 
 [[files]]
-file = "config/heracles/quests/s00.json"
-hash = "cef9a8af23720d9f17c72c95c9a65daba029ed6642a221db4ba3505f775b2f66"
-
-[[files]]
 file = "config/heracles/quests/s01.json"
 hash = "178d1368471185ff3752c47605f347901b736382290024f77b6b14b673149ee1"
 
 [[files]]
 file = "config/heracles/quests/s02.json"
 hash = "216590e829f0a9a4199363622ef3beca5d2486803e8bd2f7917267e0034632f9"
-
-[[files]]
-file = "config/heracles/quests/s03.json"
-hash = "4c3d059ef2401876aa63d2c696697899144d2d8b00829fc42c975fc0790b35bf"
 
 [[files]]
 file = "config/heracles/quests/s04.json"
@@ -2377,10 +2337,6 @@ hash = "8e7765374fcd0855ec40cfc88de080a8ef9042ac0b9dd8af522c7977340b1190"
 [[files]]
 file = "config/heracles/quests/x_apoth_a0.json"
 hash = "fa5df06f4971618c28e5f3aea2b54f5320dedcf2b938d82870f0496171f435e5"
-
-[[files]]
-file = "config/heracles/quests/x_apoth_a1.json"
-hash = "e0cf12916ef5f303c18ccc2e3ca44afedcaa81ed047acacbb47b9ed04dc41917"
 
 [[files]]
 file = "config/heracles/quests/x_apoth_a2.json"
@@ -2539,10 +2495,6 @@ file = "config/heracles/quests/x_bomd_a0.json"
 hash = "357ba310dff937d905ba7ff12bfb750867954aa39422f7b51bc2bdf644c3ade8"
 
 [[files]]
-file = "config/heracles/quests/x_brew.json"
-hash = "2aa9d0507a6dea0e97319a44a8fa45fad1188f0bcf35b3d17f43b02116a610e7"
-
-[[files]]
 file = "config/heracles/quests/x_brew_0.json"
 hash = "8a241d3797101e97069248749dd54e38b6efaa94ee5ad893735fee8bbabf1dbe"
 
@@ -2557,10 +2509,6 @@ hash = "01644311d3438c02f3c9c86a2f10d36a804f7dc5f737089cb7fa77781a341319"
 [[files]]
 file = "config/heracles/quests/x_brew_3.json"
 hash = "92c4104acdf096f94c3f5a577cbe6009a586252a841218c0980ab5a3f1def5f8"
-
-[[files]]
-file = "config/heracles/quests/x_camp.json"
-hash = "ba86e5a005ce17c9833a40c0b092a52d7d72b89e22b7321345f45e5ebbe549d9"
 
 [[files]]
 file = "config/heracles/quests/x_camp_0.json"
@@ -2771,10 +2719,6 @@ file = "config/heracles/quests/x_dragon_a4.json"
 hash = "0189d374399482efb9fd333156a64b22daa6df582fe1d3dd0c2926f737782041"
 
 [[files]]
-file = "config/heracles/quests/x_ench.json"
-hash = "37aa8ed7a1b36e319bad97db9455869da44154de2f83970974763a729a67f35e"
-
-[[files]]
 file = "config/heracles/quests/x_ench_0.json"
 hash = "b4dffefd610465f8a0a8cad0d8fcd9a918d269305eec3e5bff31b70be2639df4"
 
@@ -2783,20 +2727,8 @@ file = "config/heracles/quests/x_ench_1.json"
 hash = "11c697c594daa78365af7838555b41bc62caacb582bf4e08a5697b6cc9fe87a9"
 
 [[files]]
-file = "config/heracles/quests/x_ench_2.json"
-hash = "919077f6aace3683b3f03810406e8ee3b065921e34fd729d7baac95abde0d334"
-
-[[files]]
 file = "config/heracles/quests/x_ench_3.json"
 hash = "37daed760ef723af585c1534870caf20cecd6a17d8adcd23c57255311e17009b"
-
-[[files]]
-file = "config/heracles/quests/x_ench_4.json"
-hash = "097526d2cfdbf7d401c8bf79a99636e1197c91ed56b8e14a2e27ac6e15402594"
-
-[[files]]
-file = "config/heracles/quests/x_ench_5.json"
-hash = "a0db38097f8a32c1ba3383cfbcaa479a6b553afcb0d5c22785cda42b4cf8f349"
 
 [[files]]
 file = "config/heracles/quests/x_ender.json"
@@ -3063,10 +2995,6 @@ file = "config/heracles/quests/x_jewel_4.json"
 hash = "4bb9e18af06593fb12672e4e657bd8ac7ded7887681a7d275d9d3db2c47c9fb2"
 
 [[files]]
-file = "config/heracles/quests/x_kitchen.json"
-hash = "a457cdb486f1537149274bbe8d7e3aee06cee5f1e6fc95459b46b94468f054b3"
-
-[[files]]
 file = "config/heracles/quests/x_kitchen_0.json"
 hash = "0de4251e38f003e4842390db4ea248dd5bdea0f84a3879df5a3634e2309dc84e"
 
@@ -3129,10 +3057,6 @@ hash = "3d214846a15f756da6042607387edf676363f8fffcfd7ae1a916835bc1f1104b"
 [[files]]
 file = "config/heracles/quests/x_lava_2.json"
 hash = "c05c455f3804e23eb36f4a87979a66f805d48359e565f35fe43a18da456294fb"
-
-[[files]]
-file = "config/heracles/quests/x_legend.json"
-hash = "98e0e8fe36cb79397e56c324cf8e6064136b85ef2895710628e6f80f87da104e"
 
 [[files]]
 file = "config/heracles/quests/x_legend_0.json"
@@ -10992,8 +10916,52 @@ hash = "8f941a2edd6ec3ef6ab516d72e7349ce05cac5daee5771fa6728b5ace8df12f5"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.9.jar"
-hash = "67ab40f4a72a5b766aa2d66a0e34c8e468fecdc04d95609031657a38b4ba3c5d"
+file = "mods/dungeon_saga-6.9.2.jar"
+hash = "9925c2583ea269b0a14321ac61c76747d067fea7d32be65b6c1ed0bacaeb5b78"
+
+[[files]]
+file = "config/heracles/quests/c_top.json"
+hash = "a5d1e7272dc3c3c95cc485a49d692cd001706a4e913ffc6b717b7b662b8eb15c"
+
+[[files]]
+file = "config/heracles/quests/m00.json"
+hash = "2d99aa9f0b5f89fa99e458f7f85bcd40df8f39f792041403ef188c74a8f37322"
+
+[[files]]
+file = "config/heracles/quests/m01.json"
+hash = "b679786348c943b36d283f431400513025bd9f74dd08b1c4dc3b7303e888c0ff"
+
+[[files]]
+file = "config/heracles/quests/m02.json"
+hash = "015b0b65df7b07fcc81283d2a114a569793dd4967a70999d02a991f45237fe46"
+
+[[files]]
+file = "config/heracles/quests/m10.json"
+hash = "649e6d341cf7ae7b4149f98bc27c0e1850dab7f1d943479d52ade4cba6d97bd3"
+
+[[files]]
+file = "config/heracles/quests/s00.json"
+hash = "8b257aac66d1cfc73e9143a39799e6391cee85e6085709a5b761736c7322eb13"
+
+[[files]]
+file = "config/heracles/quests/s03.json"
+hash = "ebb07add5196289873779d09ae8d465570750cef0bff4aab6a5a7f4f2db154c7"
+
+[[files]]
+file = "config/heracles/quests/x_brew.json"
+hash = "39d3664e6d0d2eeff4934dc2f7d756fe6b8e8d5c56f11004def38cdf9a5a3ea8"
+
+[[files]]
+file = "config/heracles/quests/x_camp.json"
+hash = "8c10269120ea99e4761add3b71c1eaba598adfbf0355852448c05f4fb8868399"
+
+[[files]]
+file = "config/heracles/quests/x_kitchen.json"
+hash = "2de6bc0f80019b02a8028d61ba677593e4ed11cf0828d9de0150839d665ab32a"
+
+[[files]]
+file = "config/heracles/quests/x_legend.json"
+hash = "a372bbd3c85054ce0716044d7e4e298a9c92025f5bf948d1ac902f5fcd5b3f89"
 
 [[files]]
 file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/category.json"
@@ -11022,6 +10990,42 @@ hash = "2536f5653ee0c093e337d594266416ff631e904288bcd57052ed42be76d2018e"
 [[files]]
 file = "config/heracles/quests/g_mage_w1.json"
 hash = "19f182fe4f733c7130c381995b9ed4a5c87b4763452a9c1667bbbd3f9f978b67"
+
+[[files]]
+file = "config/heracles/quests/x_apoth_a1.json"
+hash = "c48902ab53fd88aaccde41519bc1cb2d5ed844753b95f14430945f20e200a01f"
+
+[[files]]
+file = "config/heracles/quests/x_ench.json"
+hash = "14596c8414f873e694b3d376c7e8bb4d6ccf96b1159bbb71b2a59d85cb2cc539"
+
+[[files]]
+file = "config/heracles/quests/x_ench_2.json"
+hash = "e52d24bb75cba2331ed74bfc00249dfb7a22181dc07e29a684da75fae890a98a"
+
+[[files]]
+file = "config/heracles/quests/x_ench_4.json"
+hash = "10c805e911e7a4db7f78d81fd9e608eaf7c0174e589684ad6eb6c3442e2a649d"
+
+[[files]]
+file = "config/heracles/quests/x_ench_5.json"
+hash = "8e2db3936dc6001177de0f1820cc4a4fe55c71c9cf33f0a873306c85576525f3"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/loot_modifiers/gem_loot_injection.json"
+hash = "e2560f00b89d4fa4f430f7126a043218f8d6217ee930e5b570232a65ab4c105c"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/loot_modifiers/gem_entity_drops.json"
+hash = "ee1e469f61f9c414683d3f7b3679d4df1d723be82fbbfbeeddb1d458cb11257e"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/loot_modifiers/gem_entity_drops_from_real_players.json"
+hash = "bcd8778e8c06e6cf8abcc8c7aa65625841668578d9835464ee9d867ca7e3518c"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/recipe/sigil_of_socketing.json"
+hash = "94540ef1f71c13e796071727bfcbd2ff787be7eb9c9a0b8cd262ec79a10848cc"
 
 [[files]]
 file = "mods/claude_lite.jar"
