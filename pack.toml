@@ -1,12 +1,12 @@
 name = "Claude Craft"
 author = "ertxx3ee"
-version = "7.0"
+version = "7.0-intro"
 pack-format = "packwiz:1.1.0"
 
 [index]
-file = "index-7.0.toml"
+file = "index-7.0-intro.toml"
 hash-format = "sha256"
-hash = "b59de8c972e9f84851e1c99060ff9ff809b45c7cf67434b4edef0042e7a3ec21"
+hash = "42821c470daef00f45394058585bde7c551ad8ea3dbd021bfb857825c4a9f66a"
 
 [versions]
 minecraft = "1.21.1"
