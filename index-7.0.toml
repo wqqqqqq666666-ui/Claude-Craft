@@ -1399,10 +1399,6 @@ file = "config/apotheosis/apotheosis.cfg"
 hash = "f8b8eed956c61feb73ccb903dd32405030ba1cca310681c271ecd7722bdbae7d"
 
 [[files]]
-file = "config/cataclysm-common.toml"
-hash = "61926b9ce81d6d44ac25e367b67e5642235fa026e6dddd6be54e0c2965570cc7"
-
-[[files]]
 file = "config/mowziesmobs-common.toml"
 hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
 
@@ -1561,10 +1557,6 @@ hash = "467643bd05a5e8732fbff21a902c290ae1edcc5cd41c39b6b3ef0a9fe11bf1e0"
 [[files]]
 file = "config/heracles/quests/c_pairs.json"
 hash = "81094d76341683795995632be56658accfc11baf4a4ceb3b01b4ca20acc978c3"
-
-[[files]]
-file = "config/heracles/quests/c_top.json"
-hash = "e4b7fca9c9fe05d050572ba1d6ba91d65df40693fe6ad19f03e12e060a90a3d8"
 
 [[files]]
 file = "config/heracles/quests/g_archer.json"
@@ -2103,34 +2095,6 @@ file = "config/heracles/quests/k_a.json"
 hash = "4a25db7bbc876cf47f049a29849e25e7768e2fe94dbaf7f8e0aa555215c38fc2"
 
 [[files]]
-file = "config/heracles/quests/m00.json"
-hash = "78dec117a25ab28f5b6b72cc5c03410c9649fca8bf15c5226640f33912407e6e"
-
-[[files]]
-file = "config/heracles/quests/m02.json"
-hash = "238aa42400d84db2c1895aef4e52e96b28b4ed5bd0e874b87a23067539a7fbf9"
-
-[[files]]
-file = "config/heracles/quests/m03.json"
-hash = "d00f4746091e81a2765ea4a73a8e30701638a208a6110e4d8181679cc74c88ce"
-
-[[files]]
-file = "config/heracles/quests/m04.json"
-hash = "42da51157ea56771a65e63f8d4a7ef59b3c9b2bb2d0a7298f2d2a9b5cfe4388e"
-
-[[files]]
-file = "config/heracles/quests/m05.json"
-hash = "3ec8ae0301d512ebdbcc76ee96de75d372d6fe6b231db00bb9ea7f6149315582"
-
-[[files]]
-file = "config/heracles/quests/m06.json"
-hash = "5a23c654e417a3869edb51f7fa396a06a73a897f16c79b84e2f4df2ed4170bd3"
-
-[[files]]
-file = "config/heracles/quests/m10.json"
-hash = "5dc77411cac241ee19f3a9bf07238b0a060d22cbd53ad0e3efad186d891cac6a"
-
-[[files]]
 file = "config/heracles/quests/m1b.json"
 hash = "5b79ec92e0fd0735b9888fa152678b986245288004d264c801d4147ed2b86fd5"
 
@@ -2219,20 +2183,12 @@ file = "config/heracles/quests/m99.json"
 hash = "b45b15eb7b0912c4002229de45f7e5545057f7ee97531428ef6f0b56d7dca5c9"
 
 [[files]]
-file = "config/heracles/quests/s00.json"
-hash = "cef9a8af23720d9f17c72c95c9a65daba029ed6642a221db4ba3505f775b2f66"
-
-[[files]]
 file = "config/heracles/quests/s01.json"
 hash = "178d1368471185ff3752c47605f347901b736382290024f77b6b14b673149ee1"
 
 [[files]]
 file = "config/heracles/quests/s02.json"
 hash = "216590e829f0a9a4199363622ef3beca5d2486803e8bd2f7917267e0034632f9"
-
-[[files]]
-file = "config/heracles/quests/s03.json"
-hash = "4c3d059ef2401876aa63d2c696697899144d2d8b00829fc42c975fc0790b35bf"
 
 [[files]]
 file = "config/heracles/quests/s04.json"
@@ -2535,10 +2491,6 @@ file = "config/heracles/quests/x_bomd_a0.json"
 hash = "357ba310dff937d905ba7ff12bfb750867954aa39422f7b51bc2bdf644c3ade8"
 
 [[files]]
-file = "config/heracles/quests/x_brew.json"
-hash = "2aa9d0507a6dea0e97319a44a8fa45fad1188f0bcf35b3d17f43b02116a610e7"
-
-[[files]]
 file = "config/heracles/quests/x_brew_0.json"
 hash = "8a241d3797101e97069248749dd54e38b6efaa94ee5ad893735fee8bbabf1dbe"
 
@@ -2553,10 +2505,6 @@ hash = "01644311d3438c02f3c9c86a2f10d36a804f7dc5f737089cb7fa77781a341319"
 [[files]]
 file = "config/heracles/quests/x_brew_3.json"
 hash = "92c4104acdf096f94c3f5a577cbe6009a586252a841218c0980ab5a3f1def5f8"
-
-[[files]]
-file = "config/heracles/quests/x_camp.json"
-hash = "ba86e5a005ce17c9833a40c0b092a52d7d72b89e22b7321345f45e5ebbe549d9"
 
 [[files]]
 file = "config/heracles/quests/x_camp_0.json"
@@ -3043,10 +2991,6 @@ file = "config/heracles/quests/x_jewel_4.json"
 hash = "4bb9e18af06593fb12672e4e657bd8ac7ded7887681a7d275d9d3db2c47c9fb2"
 
 [[files]]
-file = "config/heracles/quests/x_kitchen.json"
-hash = "a457cdb486f1537149274bbe8d7e3aee06cee5f1e6fc95459b46b94468f054b3"
-
-[[files]]
 file = "config/heracles/quests/x_kitchen_0.json"
 hash = "0de4251e38f003e4842390db4ea248dd5bdea0f84a3879df5a3634e2309dc84e"
 
@@ -3109,10 +3053,6 @@ hash = "3d214846a15f756da6042607387edf676363f8fffcfd7ae1a916835bc1f1104b"
 [[files]]
 file = "config/heracles/quests/x_lava_2.json"
 hash = "c05c455f3804e23eb36f4a87979a66f805d48359e565f35fe43a18da456294fb"
-
-[[files]]
-file = "config/heracles/quests/x_legend.json"
-hash = "98e0e8fe36cb79397e56c324cf8e6064136b85ef2895710628e6f80f87da104e"
 
 [[files]]
 file = "config/heracles/quests/x_legend_0.json"
@@ -6705,10 +6645,6 @@ hash = "d8cb9c41410e429f78a75ae9a1098fd87f2edf8f9bbbf1e5dd75dda9aea29590"
 [[files]]
 file = "config/paxi/datapacks/dungeon_saga/data/dungeon_saga/recipe/warrior_myth_legs.json"
 hash = "3714bcb736206213658fad0a869d8a5ed86e56941323b3dcb8323e76f1da6e10"
-
-[[files]]
-file = "config/paxi/datapacks/dungeon_saga/data/dungeon_saga/saga/bosses.json"
-hash = "230edcb3ca58f31862a5b50f9ec202d5207875b378bfaa8429dd945b9b5dbf10"
 
 [[files]]
 file = "config/paxi/datapacks/dungeon_saga/data/dungeon_saga/tags/block/cook.json"
@@ -10972,8 +10908,52 @@ hash = "8f941a2edd6ec3ef6ab516d72e7349ce05cac5daee5771fa6728b5ace8df12f5"
 preserve = true
 
 [[files]]
-file = "mods/dungeon_saga-6.9.1.jar"
-hash = "8747966a7c4f429f5ec12d8ea5ef65ea75b0abbe10afa65ae0bdcca8b69c46df"
+file = "mods/dungeon_saga-7.0.jar"
+hash = "7cf1b7b34fef7c8efef621f84945c50634661c7fde0152c413491a770c3cdb0b"
+
+[[files]]
+file = "config/heracles/quests/c_top.json"
+hash = "a5d1e7272dc3c3c95cc485a49d692cd001706a4e913ffc6b717b7b662b8eb15c"
+
+[[files]]
+file = "config/heracles/quests/m00.json"
+hash = "2d99aa9f0b5f89fa99e458f7f85bcd40df8f39f792041403ef188c74a8f37322"
+
+[[files]]
+file = "config/heracles/quests/m01.json"
+hash = "b679786348c943b36d283f431400513025bd9f74dd08b1c4dc3b7303e888c0ff"
+
+[[files]]
+file = "config/heracles/quests/m02.json"
+hash = "015b0b65df7b07fcc81283d2a114a569793dd4967a70999d02a991f45237fe46"
+
+[[files]]
+file = "config/heracles/quests/m10.json"
+hash = "649e6d341cf7ae7b4149f98bc27c0e1850dab7f1d943479d52ade4cba6d97bd3"
+
+[[files]]
+file = "config/heracles/quests/s00.json"
+hash = "8b257aac66d1cfc73e9143a39799e6391cee85e6085709a5b761736c7322eb13"
+
+[[files]]
+file = "config/heracles/quests/s03.json"
+hash = "ebb07add5196289873779d09ae8d465570750cef0bff4aab6a5a7f4f2db154c7"
+
+[[files]]
+file = "config/heracles/quests/x_brew.json"
+hash = "39d3664e6d0d2eeff4934dc2f7d756fe6b8e8d5c56f11004def38cdf9a5a3ea8"
+
+[[files]]
+file = "config/heracles/quests/x_camp.json"
+hash = "8c10269120ea99e4761add3b71c1eaba598adfbf0355852448c05f4fb8868399"
+
+[[files]]
+file = "config/heracles/quests/x_kitchen.json"
+hash = "2de6bc0f80019b02a8028d61ba677593e4ed11cf0828d9de0150839d665ab32a"
+
+[[files]]
+file = "config/heracles/quests/x_legend.json"
+hash = "a372bbd3c85054ce0716044d7e4e298a9c92025f5bf948d1ac902f5fcd5b3f89"
 
 [[files]]
 file = "config/paxi/datapacks/dungeon_saga/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/category.json"
@@ -11038,6 +11018,154 @@ hash = "bcd8778e8c06e6cf8abcc8c7aa65625841668578d9835464ee9d867ca7e3518c"
 [[files]]
 file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/recipe/sigil_of_socketing.json"
 hash = "94540ef1f71c13e796071727bfcbd2ff787be7eb9c9a0b8cd262ec79a10848cc"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "9cc10dc7e60122f9cab058601318ef6c8a4e79f0b0c02d013f116df714dd8865"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/dungeon_saga/saga/bosses.json"
+hash = "28557636c612b766e97df65397b04091e21c7ce5784b7739a828c1c555e13bcd"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/berserking.json"
+hash = "175f1e220101d07f72a3cbc8f1c4bc9d99c4cff9b7c18aa00849d48021b95046"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/giant_slaying.json"
+hash = "a065285b39c9851d37851ae434a6e294b70b095505abf9921da35c3db068a737"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/glacial.json"
+hash = "7c4a3b744cb9cd24cac6f986338166adaea62b30190bbde6e123ad76459b0454"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/graceful.json"
+hash = "a75963d740540fafb7b893bc97c60806d74725f09aa4aedec153998862cf44d4"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/infernal.json"
+hash = "679f05fbad58ae8d836287251dbe9442596fb84d266ee382642e8282ca21b42e"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/intricate.json"
+hash = "8498cdb28f601e3a43526e4a032c4b025d9d7191af2c68c3fff6c2e56e43fb65"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/lacerating.json"
+hash = "5415d3bb20a2b8153176963b4becfa25e6290931aaa890aafc16b38a459dce8a"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/murderous.json"
+hash = "797dfc04240df8897909ad9c5a5b5c1088f28606786ea853723a7699890e3ccf"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/piercing.json"
+hash = "76f6d18eee96b748216e7a3aaa3b6856958ebdc6cbe7c0c6a79589e442276bab"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/vampiric.json"
+hash = "16b637331711d0ee19beaa5c657d83472232890f7587830a68bf8e0773f1235a"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/melee/attribute/violent.json"
+hash = "fea6cf9f8c26db305e68c44ac96421d6f39dfd537bb0d68fc4f3485157131449"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/ranged/attribute/agile.json"
+hash = "cac50916fb68b10d4d9b2d5db3aef867124ca515634a9cea81014893b04c5d31"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/ranged/attribute/elven.json"
+hash = "a9bed32033cc81fa700f45aaaeedeb5ee117cb6b1ee8f4b4fa8c0e689ec17efa"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/weapon/attribute/nullifying.json"
+hash = "a773b742abd8edb22cdd14021b1ac935e4a7166da34b6af93033d2b361e1b9a4"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/weapon/attribute/runebreaking.json"
+hash = "dbcecfdb211b343700b603f4ea10014c86696e03071892aa36dd6516c4642e41"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/affixes/weapon/attribute/shredding.json"
+hash = "b2a3c9df6dd1605228049ac1ef7efef38457292bd2fd9ef3ee3e5884c3abba00"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/ballast.json"
+hash = "f653397117b5ac4e289a694c510d993c6c016481543394be6d1079a00a8f4b36"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/brawlers.json"
+hash = "5a2da2a466e85959c0f697d8fb6283ac02e21318b5f410222ad9b18ed2b1c322"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/breach.json"
+hash = "69c1c31d149fec26ebb5ea110484da0f3540fbadfd68fcdcf47fd265ad8435fd"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/combatant.json"
+hash = "e867851f3ebda753ab930cfbd7295167aca9ff815673d8be9c06e8f851d1af63"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/guardian.json"
+hash = "7b8947069a4af2176810121eaaefd39e642f054d82797b1e8865ce9bc6e52b60"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/lunar.json"
+hash = "0b0a5b43fd4290c1651ffb79cfa0e639b6598b25b191d346bbbaa3a8e2cf83c9"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/samurai.json"
+hash = "e2a7497eb90d31acd9b64700900cb44e414f2c056bb8efaae0f1c308f2c30f38"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/slipstream.json"
+hash = "d8790b2c5d19530c1e533f4c82abcf84692e2e53c3ea811e46be19eb88008d1b"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/solar.json"
+hash = "44916dc75b271b6267910e7ab81f144bec673c1dd91811bf5e5875dd6034fc66"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/tyrannical.json"
+hash = "baf35a3c1288ef0c56372e08744b6e6369fa9d07fd93004752da6307ad83642f"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/core/warlord.json"
+hash = "d9a09abb5b70fefb08e98a1df5eb4c728f90c017c2d2b317f62db01d99fd1720"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/overworld/royalty.json"
+hash = "31b08cd4118de1dc551a1118f909e09236e08e95c2834a7005e6a7abd1936378"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/overworld/verdant_ruin.json"
+hash = "b28ecd8312ca6dc4e56ef46edc61c3b3156370519d3cee80fcb675477c4d3f60"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/the_end/mageslayer.json"
+hash = "97d2eab5ba07ae88f35fad89263ceefb4f5dcd04044ea977cff0838d4391b703"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/the_nether/blood_lord.json"
+hash = "e56b8608e3fb8d9841e60794f0c49f5ef6dd2e1c9639ca1578c7ab88e6a60ddd"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/the_nether/inferno.json"
+hash = "e08d62b5c96d0e8e21d71a47e11850aa7b6b6f2e4fca5455235cb7b0f0b0adea"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/the_nether/molten_breach.json"
+hash = "badc4a0abc16c347f5c0f661100becef572259fc7beaba770bbe2adb32b3b949"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/twilight/forest.json"
+hash = "c5f5361c61e1c9f8f74783f1513dbdf0f8f5b10aa6d1baa56f70d842294f791a"
+
+[[files]]
+file = "config/paxi/datapacks/dungeon_saga/data/apotheosis/gems/twilight/queen.json"
+hash = "376b108831c896f4ddb2bae1be12786c7663de7de6c098210dc9a37873b63b8b"
 
 [[files]]
 file = "mods/claude_lite.jar"

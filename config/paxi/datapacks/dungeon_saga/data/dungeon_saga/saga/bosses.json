@@ -1,1 +1,625 @@
-{"mowziesmobs:umvuthi":{"name":"Умвути","ch":1,"hp":208,"dmg":8,"orb":"dungeon_saga:trial_orb","give":["dungeon_saga:trial_orb"],"main":true},"legendary_monsters:overgrown_colossus":{"name":"Заросший колосс","ch":1,"hp":260,"dmg":8,"orb":"dungeon_saga:trial_orb","give":["dungeon_saga:trial_orb","legendary_monsters:nature_crystal*3"],"main":true},"legendary_monsters:frostbitten_golem":{"name":"Ледяной голем","ch":1,"hp":260,"dmg":8,"orb":"dungeon_saga:trial_orb","give":["dungeon_saga:trial_orb","legendary_monsters:frozen_rune*2"],"main":true},"legendary_monsters:posessed_paladin":{"name":"Одержимый паладин","ch":1,"hp":286,"dmg":8,"orb":"dungeon_saga:trial_orb","give":["dungeon_saga:trial_orb"],"main":true},"mowziesmobs:ferrous_wroughtnaut":{"name":"Железокованый","ch":1,"hp":240,"dmg":10.5,"orb":"dungeon_saga:trial_orb","give":["dungeon_saga:trial_orb*2","minecraft:diamond*4"],"main":true},"mowziesmobs:frostmaw":{"name":"Ледочрев","ch":2,"hp":430,"dmg":11,"orb":"dungeon_saga:storm_orb","give":["dungeon_saga:storm_orb","irons_spellbooks:arcane_ingot","mowziesmobs:ice_crystal*3"],"main":true},"block_factorys_bosses:yeti":{"name":"Йети Скор","ch":2,"hp":430,"dmg":11,"orb":"dungeon_saga:storm_orb","give":["dungeon_saga:storm_orb","irons_spellbooks:arcane_ingot"],"main":true},"irons_spellbooks:dead_king":{"name":"Мёртвый король","ch":2,"hp":408,"dmg":11,"orb":"dungeon_saga:storm_orb","give":["dungeon_saga:storm_orb","irons_spellbooks:arcane_ingot"],"main":true},"aquamirae:captain_cornelia":{"name":"Капитан Корнелия","ch":2,"hp":430,"dmg":11,"orb":"dungeon_saga:storm_orb","give":["dungeon_saga:storm_orb","irons_spellbooks:arcane_ingot","aquamirae:ship_graveyard_echo*3"],"main":true},"ars_nouveau:wilden_boss":{"name":"Химера Дикарей","ch":2,"hp":430,"dmg":11,"orb":"dungeon_saga:storm_orb","give":["dungeon_saga:storm_orb","irons_spellbooks:arcane_ingot","ars_nouveau:wilden_tribute*3"],"main":true},"bosses_of_mass_destruction:lich":{"name":"Ночной лич","ch":2,"hp":516,"dmg":12.6,"orb":"dungeon_saga:storm_orb","give":["dungeon_saga:storm_orb*2","minecraft:diamond*4","bosses_of_mass_destruction:ancient_anima*3"],"main":true},"block_factorys_bosses:sandworm":{"name":"Червь Сирок","ch":3,"hp":620,"dmg":14.5,"orb":"dungeon_saga:legend_core","give":["dungeon_saga:legend_core","irons_spellbooks:mithril_ingot"],"main":true},"bosses_of_mass_destruction:void_blossom":{"name":"Цветок пустоты","ch":3,"hp":589,"dmg":14.5,"orb":"dungeon_saga:legend_core","give":["dungeon_saga:legend_core","irons_spellbooks:mithril_ingot","bosses_of_mass_destruction:void_thorn*2"],"main":true},"legendary_monsters:dune_sentinel":{"name":"Страж дюн","ch":3,"hp":620,"dmg":14.5,"orb":"dungeon_saga:legend_core","give":["dungeon_saga:legend_core","irons_spellbooks:mithril_ingot","legendary_monsters:crystal_of_sandstorm*2"],"main":true},"legendary_monsters:cloud_golem":{"name":"Облачный голем","ch":3,"hp":620,"dmg":14.5,"orb":"dungeon_saga:legend_core","give":["dungeon_saga:legend_core","irons_spellbooks:mithril_ingot","legendary_monsters:air_rune*2"],"main":true},"aether:slider":{"name":"Слайдер","ch":3,"hp":558,"dmg":14.5,"orb":"dungeon_saga:legend_core","give":["dungeon_saga:legend_core","irons_spellbooks:mithril_ingot"],"main":true},"block_factorys_bosses:infernal_dragon":{"name":"Дракон Эшлорд","ch":3,"hp":744,"dmg":16.7,"orb":"dungeon_saga:legend_core","give":["dungeon_saga:legend_core*2","irons_spellbooks:mithril_ingot*2","minecraft:diamond*6","block_factorys_bosses:dragon_bone*3"],"main":true},"block_factorys_bosses:kraken":{"name":"Кракен Неракисс","ch":4,"hp":820,"dmg":17,"orb":"","give":["block_factorys_bosses:kraken_tooth*2"],"main":true},"bosses_of_mass_destruction:gauntlet":{"name":"Перчатка Незера","ch":4,"hp":820,"dmg":17,"orb":"","give":["bosses_of_mass_destruction:blazing_eye*2"],"main":true},"block_factorys_bosses:underworld_knight":{"name":"Рыцарь Хелвар","ch":4,"hp":820,"dmg":17,"orb":"","give":["minecraft:netherite_ingot*2"],"main":true},"aether:valkyrie_queen":{"name":"Королева валькирий","ch":4,"hp":738,"dmg":17,"orb":"","give":["aether:victory_medal*3"],"main":true},"undergarden:forgotten_guardian":{"name":"Забытый страж","ch":4,"hp":738,"dmg":17,"orb":"","give":["undergarden:forgotten_ingot*3"],"main":true},"cataclysm:ancient_remnant":{"name":"Древние Останки","ch":4,"hp":902,"dmg":19.5,"orb":"","give":["minecraft:netherite_ingot*4","minecraft:enchanted_golden_apple*2","cataclysm:ancient_metal_ingot*3"],"main":true},"aether:sun_spirit":{"name":"Дух солнца","ch":5,"hp":0,"dmg":0,"orb":"","give":["dungeon_saga:myth_spark"],"main":true},"eternal_starlight:starlight_golem":{"name":"Звёздный голем","ch":5,"hp":1000,"dmg":20,"orb":"","give":["eternal_starlight:golem_steel_ingot*3"],"main":true},"eternal_starlight:lunar_monstrosity":{"name":"Лунное чудовище","ch":5,"hp":1000,"dmg":20,"orb":"","give":["eternal_starlight:tenacious_petal*2"],"main":true},"irons_spellbooks:fire_boss":{"name":"Эхо Тироса","ch":5,"hp":1000,"dmg":20,"orb":"","give":["dungeon_saga:myth_spark","irons_spellbooks:divine_soulshard*3"],"main":true},"iceandfire:fire_dragon":{"name":"Древний дракон","ch":5,"hp":0,"dmg":0,"orb":"","give":["iceandfire:fire_dragon_heart*2"],"main":true},"cataclysm:ignis":{"name":"Игнис","ch":5,"hp":1020,"dmg":20,"orb":"","give":["dungeon_saga:myth_spark","cataclysm:ignitium_ingot*3"],"main":true},"cataclysm:maledictus":{"name":"Маледиктус","ch":5,"hp":1020,"dmg":23.0,"orb":"","give":["dungeon_saga:myth_spark*2","cataclysm:cursium_ingot*3"],"main":true},"cataclysm:netherite_monstrosity":{"name":"Незеритовое чудище","ch":6,"hp":1024,"dmg":25,"orb":"","give":["minecraft:netherite_ingot*4","minecraft:enchanted_golden_apple*2"],"main":true},"cataclysm:ender_guardian":{"name":"Эндер-хранитель","ch":6,"hp":1024,"dmg":25,"orb":"","give":["minecraft:netherite_ingot*4","minecraft:enchanted_golden_apple*2"],"main":true},"cataclysm:the_leviathan":{"name":"Левиафан","ch":6,"hp":1024,"dmg":25,"orb":"","give":["minecraft:netherite_ingot*4","minecraft:enchanted_golden_apple*2"],"main":true},"cataclysm:the_harbinger":{"name":"Предвестник","ch":6,"hp":1024,"dmg":25,"orb":"","give":["minecraft:netherite_ingot*4","minecraft:enchanted_golden_apple*2"],"main":true},"cataclysm:scylla":{"name":"Сцилла","ch":6,"hp":1024,"dmg":25,"orb":"","give":["minecraft:netherite_ingot*4","minecraft:enchanted_golden_apple*2"],"main":true},"legendary_monsters:the_obliterator":{"name":"Уничтожитель","ch":6,"hp":1024,"dmg":28.7,"orb":"","give":["minecraft:netherite_ingot*4","minecraft:enchanted_golden_apple*2"],"main":true},"iceandfire:ice_dragon":{"name":"Дракон","ch":5,"hp":0,"dmg":0,"orb":"","give":["iceandfire:ice_dragon_heart*2"],"main":true},"iceandfire:lightning_dragon":{"name":"Дракон","ch":5,"hp":0,"dmg":0,"orb":"","give":["iceandfire:lightning_dragon_heart*2"],"main":true},"bosses_of_mass_destruction:obsidilith":{"name":"Обсидилит","ch":4,"hp":820,"dmg":17,"orb":"","give":[]},"legendary_monsters:lava_eater":{"name":"Пожиратель лавы","ch":3,"hp":620,"dmg":14.5,"orb":"","give":[]},"legendary_monsters:withered_abomination":{"name":"Визер-мерзость","ch":3,"hp":620,"dmg":14.5,"orb":"","give":[]},"cataclysm:amethyst_crab":{"name":"Аметистовый краб","ch":1,"hp":260,"dmg":8,"orb":"","give":[]},"eternal_starlight:the_gatekeeper":{"name":"Привратник","ch":4,"hp":820,"dmg":17,"orb":"","give":[]},"deeperdarker:stalker":{"name":"Подражатель","ch":4,"hp":820,"dmg":17,"orb":"","give":[]},"iceandfire:cyclops":{"name":"Циклоп","ch":2,"hp":0,"dmg":0,"orb":"","give":[]},"iceandfire:hydra":{"name":"Гидра","ch":3,"hp":0,"dmg":0,"orb":"","give":["iceandfire:hydra_heart*2"]},"knightquest:netherman":{"name":"Недермен","ch":4,"hp":820,"dmg":17,"orb":"","give":["knightquest:chaotic_essence*2"]},"born_in_chaos_v1:lord_pumpkinhead":{"name":"Лорд Тыквоголов","ch":3,"hp":620,"dmg":14.5,"orb":"","give":[]},"illagerinvasion:invoker":{"name":"Вызыватель","ch":2,"hp":430,"dmg":11,"orb":"","give":[]},"graveyard:lich":{"name":"Падший чемпион","ch":3,"hp":620,"dmg":14.5,"orb":"","give":[]},"mutantmonsters:mutant_zombie":{"name":"Мутант-зомби","ch":1,"hp":260,"dmg":8,"orb":"","give":[]},"mutantmonsters:mutant_skeleton":{"name":"Мутант-скелет","ch":1,"hp":260,"dmg":8,"orb":"","give":[]},"rottencreatures:dead_beard":{"name":"Мёртвая Борода","ch":1,"hp":260,"dmg":8,"orb":"","give":[]},"friendsandfoes:wildfire":{"name":"Инферно","ch":3,"hp":620,"dmg":14.5,"orb":"","give":["friendsandfoes:wildfire_crown_fragment*2"]}}
+{
+ "mowziesmobs:umvuthi": {
+  "name": "Умвути",
+  "ch": 1,
+  "hp": 208,
+  "dmg": 8,
+  "orb": "dungeon_saga:trial_orb",
+  "give": [
+   "dungeon_saga:trial_orb"
+  ],
+  "main": true
+ },
+ "legendary_monsters:overgrown_colossus": {
+  "name": "Заросший колосс",
+  "ch": 1,
+  "hp": 260,
+  "dmg": 8,
+  "orb": "dungeon_saga:trial_orb",
+  "give": [
+   "dungeon_saga:trial_orb",
+   "legendary_monsters:nature_crystal*3"
+  ],
+  "main": true
+ },
+ "legendary_monsters:frostbitten_golem": {
+  "name": "Ледяной голем",
+  "ch": 1,
+  "hp": 260,
+  "dmg": 8,
+  "orb": "dungeon_saga:trial_orb",
+  "give": [
+   "dungeon_saga:trial_orb",
+   "legendary_monsters:frozen_rune*2"
+  ],
+  "main": true
+ },
+ "legendary_monsters:posessed_paladin": {
+  "name": "Одержимый паладин",
+  "ch": 1,
+  "hp": 286,
+  "dmg": 8,
+  "orb": "dungeon_saga:trial_orb",
+  "give": [
+   "dungeon_saga:trial_orb"
+  ],
+  "main": true
+ },
+ "mowziesmobs:ferrous_wroughtnaut": {
+  "name": "Железокованый",
+  "ch": 1,
+  "hp": 240,
+  "dmg": 10.5,
+  "orb": "dungeon_saga:trial_orb",
+  "give": [
+   "dungeon_saga:trial_orb*2",
+   "minecraft:diamond*4"
+  ],
+  "main": true
+ },
+ "mowziesmobs:frostmaw": {
+  "name": "Ледочрев",
+  "ch": 2,
+  "hp": 430,
+  "dmg": 11,
+  "orb": "dungeon_saga:storm_orb",
+  "give": [
+   "dungeon_saga:storm_orb",
+   "irons_spellbooks:arcane_ingot",
+   "mowziesmobs:ice_crystal*3"
+  ],
+  "main": true
+ },
+ "block_factorys_bosses:yeti": {
+  "name": "Йети Скор",
+  "ch": 2,
+  "hp": 430,
+  "dmg": 11,
+  "orb": "dungeon_saga:storm_orb",
+  "give": [
+   "dungeon_saga:storm_orb",
+   "irons_spellbooks:arcane_ingot"
+  ],
+  "main": true
+ },
+ "irons_spellbooks:dead_king": {
+  "name": "Мёртвый король",
+  "ch": 2,
+  "hp": 408,
+  "dmg": 11,
+  "orb": "dungeon_saga:storm_orb",
+  "give": [
+   "dungeon_saga:storm_orb",
+   "irons_spellbooks:arcane_ingot"
+  ],
+  "main": true
+ },
+ "aquamirae:captain_cornelia": {
+  "name": "Капитан Корнелия",
+  "ch": 2,
+  "hp": 430,
+  "dmg": 11,
+  "orb": "dungeon_saga:storm_orb",
+  "give": [
+   "dungeon_saga:storm_orb",
+   "irons_spellbooks:arcane_ingot",
+   "aquamirae:ship_graveyard_echo*3"
+  ],
+  "main": true
+ },
+ "ars_nouveau:wilden_boss": {
+  "name": "Химера Дикарей",
+  "ch": 2,
+  "hp": 430,
+  "dmg": 11,
+  "orb": "dungeon_saga:storm_orb",
+  "give": [
+   "dungeon_saga:storm_orb",
+   "irons_spellbooks:arcane_ingot",
+   "ars_nouveau:wilden_tribute*3"
+  ],
+  "main": true
+ },
+ "bosses_of_mass_destruction:lich": {
+  "name": "Ночной лич",
+  "ch": 2,
+  "hp": 516,
+  "dmg": 12.6,
+  "orb": "dungeon_saga:storm_orb",
+  "give": [
+   "dungeon_saga:storm_orb*2",
+   "minecraft:diamond*4",
+   "bosses_of_mass_destruction:ancient_anima*3"
+  ],
+  "main": true
+ },
+ "block_factorys_bosses:sandworm": {
+  "name": "Червь Сирок",
+  "ch": 3,
+  "hp": 620,
+  "dmg": 18,
+  "orb": "dungeon_saga:legend_core",
+  "give": [
+   "dungeon_saga:legend_core",
+   "irons_spellbooks:mithril_ingot"
+  ],
+  "main": true,
+  "hard": 2.0
+ },
+ "bosses_of_mass_destruction:void_blossom": {
+  "name": "Цветок пустоты",
+  "ch": 3,
+  "hp": 589,
+  "dmg": 14.5,
+  "orb": "dungeon_saga:legend_core",
+  "give": [
+   "dungeon_saga:legend_core",
+   "irons_spellbooks:mithril_ingot",
+   "bosses_of_mass_destruction:void_thorn*2"
+  ],
+  "main": true
+ },
+ "legendary_monsters:dune_sentinel": {
+  "name": "Страж дюн",
+  "ch": 3,
+  "hp": 620,
+  "dmg": 18,
+  "orb": "dungeon_saga:legend_core",
+  "give": [
+   "dungeon_saga:legend_core",
+   "irons_spellbooks:mithril_ingot",
+   "legendary_monsters:crystal_of_sandstorm*2"
+  ],
+  "main": true,
+  "hard": 2.7
+ },
+ "legendary_monsters:cloud_golem": {
+  "name": "Облачный голем",
+  "ch": 3,
+  "hp": 620,
+  "dmg": 18,
+  "orb": "dungeon_saga:legend_core",
+  "give": [
+   "dungeon_saga:legend_core",
+   "irons_spellbooks:mithril_ingot",
+   "legendary_monsters:air_rune*2"
+  ],
+  "main": true,
+  "hard": 2.3
+ },
+ "aether:slider": {
+  "name": "Слайдер",
+  "ch": 3,
+  "hp": 558,
+  "dmg": 18,
+  "orb": "dungeon_saga:legend_core",
+  "give": [
+   "dungeon_saga:legend_core",
+   "irons_spellbooks:mithril_ingot"
+  ],
+  "main": true,
+  "hard": 2.3
+ },
+ "block_factorys_bosses:infernal_dragon": {
+  "name": "Дракон Эшлорд",
+  "ch": 3,
+  "hp": 744,
+  "dmg": 20.5,
+  "orb": "dungeon_saga:legend_core",
+  "give": [
+   "dungeon_saga:legend_core*2",
+   "irons_spellbooks:mithril_ingot*2",
+   "minecraft:diamond*6",
+   "block_factorys_bosses:dragon_bone*3"
+  ],
+  "main": true,
+  "hard": 2.3
+ },
+ "block_factorys_bosses:kraken": {
+  "name": "Кракен Неракисс",
+  "ch": 4,
+  "hp": 820,
+  "dmg": 21,
+  "orb": "",
+  "give": [
+   "block_factorys_bosses:kraken_tooth*2"
+  ],
+  "main": true,
+  "hard": 2.5
+ },
+ "bosses_of_mass_destruction:gauntlet": {
+  "name": "Перчатка Незера",
+  "ch": 4,
+  "hp": 820,
+  "dmg": 21,
+  "orb": "",
+  "give": [
+   "bosses_of_mass_destruction:blazing_eye*2"
+  ],
+  "main": true,
+  "hard": 3.3
+ },
+ "block_factorys_bosses:underworld_knight": {
+  "name": "Рыцарь Хелвар",
+  "ch": 4,
+  "hp": 820,
+  "dmg": 21,
+  "orb": "",
+  "give": [
+   "minecraft:netherite_ingot*2"
+  ],
+  "main": true,
+  "hard": 2.5
+ },
+ "aether:valkyrie_queen": {
+  "name": "Королева валькирий",
+  "ch": 4,
+  "hp": 738,
+  "dmg": 21,
+  "orb": "",
+  "give": [
+   "aether:victory_medal*3"
+  ],
+  "main": true,
+  "hard": 2.5
+ },
+ "undergarden:forgotten_guardian": {
+  "name": "Забытый страж",
+  "ch": 4,
+  "hp": 738,
+  "dmg": 21,
+  "orb": "",
+  "give": [
+   "undergarden:forgotten_ingot*3"
+  ],
+  "main": true,
+  "hard": 3
+ },
+ "cataclysm:ancient_remnant": {
+  "name": "Древние Останки",
+  "ch": 4,
+  "hp": 902,
+  "dmg": 20,
+  "orb": "",
+  "give": [
+   "minecraft:netherite_ingot*4",
+   "minecraft:enchanted_golden_apple*2",
+   "cataclysm:ancient_metal_ingot*3"
+  ],
+  "main": true,
+  "hard": 1.7
+ },
+ "aether:sun_spirit": {
+  "name": "Дух солнца",
+  "ch": 5,
+  "hp": 0,
+  "dmg": 0,
+  "orb": "",
+  "give": [
+   "dungeon_saga:myth_spark"
+  ],
+  "main": true,
+  "hard": 2.0
+ },
+ "eternal_starlight:starlight_golem": {
+  "name": "Звёздный голем",
+  "ch": 5,
+  "hp": 1000,
+  "dmg": 24,
+  "orb": "",
+  "give": [
+   "eternal_starlight:golem_steel_ingot*3"
+  ],
+  "main": true,
+  "hard": 0.85
+ },
+ "eternal_starlight:lunar_monstrosity": {
+  "name": "Лунное чудовище",
+  "ch": 5,
+  "hp": 1000,
+  "dmg": 24,
+  "orb": "",
+  "give": [
+   "eternal_starlight:tenacious_petal*2"
+  ],
+  "main": true,
+  "hard": 2.0
+ },
+ "irons_spellbooks:fire_boss": {
+  "name": "Эхо Тироса",
+  "ch": 5,
+  "hp": 1000,
+  "dmg": 24,
+  "orb": "",
+  "give": [
+   "dungeon_saga:myth_spark",
+   "irons_spellbooks:divine_soulshard*3"
+  ],
+  "main": true,
+  "hard": 2.3
+ },
+ "iceandfire:fire_dragon": {
+  "name": "Древний дракон",
+  "ch": 5,
+  "hp": 0,
+  "dmg": 0,
+  "orb": "",
+  "give": [
+   "iceandfire:fire_dragon_heart*2"
+  ],
+  "main": true,
+  "hard": 2.0
+ },
+ "cataclysm:ignis": {
+  "name": "Игнис",
+  "ch": 5,
+  "hp": 1020,
+  "dmg": 24,
+  "orb": "",
+  "give": [
+   "dungeon_saga:myth_spark",
+   "cataclysm:ignitium_ingot*3"
+  ],
+  "main": true,
+  "hard": 2.3
+ },
+ "cataclysm:maledictus": {
+  "name": "Маледиктус",
+  "ch": 5,
+  "hp": 1020,
+  "dmg": 26.5,
+  "orb": "",
+  "give": [
+   "dungeon_saga:myth_spark*2",
+   "cataclysm:cursium_ingot*3"
+  ],
+  "main": true,
+  "hard": 3
+ },
+ "cataclysm:netherite_monstrosity": {
+  "name": "Незеритовое чудище",
+  "ch": 6,
+  "hp": 1024,
+  "dmg": 25,
+  "orb": "",
+  "give": [
+   "minecraft:netherite_ingot*4",
+   "minecraft:enchanted_golden_apple*2"
+  ],
+  "main": true,
+  "hard": 2.2
+ },
+ "cataclysm:ender_guardian": {
+  "name": "Эндер-хранитель",
+  "ch": 6,
+  "hp": 1024,
+  "dmg": 25,
+  "orb": "",
+  "give": [
+   "minecraft:netherite_ingot*4",
+   "minecraft:enchanted_golden_apple*2"
+  ],
+  "main": true,
+  "hard": 2.2
+ },
+ "cataclysm:the_leviathan": {
+  "name": "Левиафан",
+  "ch": 6,
+  "hp": 1024,
+  "dmg": 25,
+  "orb": "",
+  "give": [
+   "minecraft:netherite_ingot*4",
+   "minecraft:enchanted_golden_apple*2"
+  ],
+  "main": true,
+  "hard": 2.2
+ },
+ "cataclysm:the_harbinger": {
+  "name": "Предвестник",
+  "ch": 6,
+  "hp": 1024,
+  "dmg": 25,
+  "orb": "",
+  "give": [
+   "minecraft:netherite_ingot*4",
+   "minecraft:enchanted_golden_apple*2"
+  ],
+  "main": true,
+  "hard": 2.2
+ },
+ "cataclysm:scylla": {
+  "name": "Сцилла",
+  "ch": 6,
+  "hp": 1024,
+  "dmg": 25,
+  "orb": "",
+  "give": [
+   "minecraft:netherite_ingot*4",
+   "minecraft:enchanted_golden_apple*2"
+  ],
+  "main": true,
+  "hard": 2.2
+ },
+ "legendary_monsters:the_obliterator": {
+  "name": "Уничтожитель",
+  "ch": 6,
+  "hp": 1024,
+  "dmg": 26,
+  "orb": "",
+  "give": [
+   "minecraft:netherite_ingot*4",
+   "minecraft:enchanted_golden_apple*2"
+  ],
+  "main": true,
+  "hard": 0.5
+ },
+ "iceandfire:ice_dragon": {
+  "name": "Дракон",
+  "ch": 5,
+  "hp": 0,
+  "dmg": 0,
+  "orb": "",
+  "give": [
+   "iceandfire:ice_dragon_heart*2"
+  ],
+  "main": true,
+  "hard": 2.0
+ },
+ "iceandfire:lightning_dragon": {
+  "name": "Дракон",
+  "ch": 5,
+  "hp": 0,
+  "dmg": 0,
+  "orb": "",
+  "give": [
+   "iceandfire:lightning_dragon_heart*2"
+  ],
+  "main": true,
+  "hard": 2.0
+ },
+ "bosses_of_mass_destruction:obsidilith": {
+  "name": "Обсидилит",
+  "ch": 4,
+  "hp": 820,
+  "dmg": 21,
+  "orb": "",
+  "give": [],
+  "hard": 2.5
+ },
+ "legendary_monsters:lava_eater": {
+  "name": "Пожиратель лавы",
+  "ch": 3,
+  "hp": 620,
+  "dmg": 18,
+  "orb": "",
+  "give": [],
+  "hard": 2.3
+ },
+ "legendary_monsters:withered_abomination": {
+  "name": "Визер-мерзость",
+  "ch": 3,
+  "hp": 620,
+  "dmg": 18,
+  "orb": "",
+  "give": [],
+  "hard": 2.3
+ },
+ "cataclysm:amethyst_crab": {
+  "name": "Аметистовый краб",
+  "ch": 1,
+  "hp": 260,
+  "dmg": 8,
+  "orb": "",
+  "give": []
+ },
+ "eternal_starlight:the_gatekeeper": {
+  "name": "Привратник",
+  "ch": 4,
+  "hp": 820,
+  "dmg": 21,
+  "orb": "",
+  "give": [],
+  "hard": 2.5
+ },
+ "deeperdarker:stalker": {
+  "name": "Подражатель",
+  "ch": 4,
+  "hp": 820,
+  "dmg": 21,
+  "orb": "",
+  "give": [],
+  "hard": 2.5
+ },
+ "iceandfire:cyclops": {
+  "name": "Циклоп",
+  "ch": 2,
+  "hp": 0,
+  "dmg": 0,
+  "orb": "",
+  "give": []
+ },
+ "iceandfire:hydra": {
+  "name": "Гидра",
+  "ch": 3,
+  "hp": 0,
+  "dmg": 0,
+  "orb": "",
+  "give": [
+   "iceandfire:hydra_heart*2"
+  ],
+  "hard": 2.3
+ },
+ "knightquest:netherman": {
+  "name": "Недермен",
+  "ch": 4,
+  "hp": 820,
+  "dmg": 21,
+  "orb": "",
+  "give": [
+   "knightquest:chaotic_essence*2"
+  ],
+  "hard": 2.5
+ },
+ "born_in_chaos_v1:lord_pumpkinhead": {
+  "name": "Лорд Тыквоголов",
+  "ch": 3,
+  "hp": 620,
+  "dmg": 18,
+  "orb": "",
+  "give": [],
+  "hard": 2.3
+ },
+ "illagerinvasion:invoker": {
+  "name": "Вызыватель",
+  "ch": 2,
+  "hp": 430,
+  "dmg": 11,
+  "orb": "",
+  "give": []
+ },
+ "graveyard:lich": {
+  "name": "Падший чемпион",
+  "ch": 3,
+  "hp": 620,
+  "dmg": 18,
+  "orb": "",
+  "give": [],
+  "hard": 2.3
+ },
+ "mutantmonsters:mutant_zombie": {
+  "name": "Мутант-зомби",
+  "ch": 1,
+  "hp": 260,
+  "dmg": 8,
+  "orb": "",
+  "give": []
+ },
+ "mutantmonsters:mutant_skeleton": {
+  "name": "Мутант-скелет",
+  "ch": 1,
+  "hp": 260,
+  "dmg": 8,
+  "orb": "",
+  "give": []
+ },
+ "rottencreatures:dead_beard": {
+  "name": "Мёртвая Борода",
+  "ch": 1,
+  "hp": 260,
+  "dmg": 8,
+  "orb": "",
+  "give": []
+ },
+ "friendsandfoes:wildfire": {
+  "name": "Инферно",
+  "ch": 3,
+  "hp": 620,
+  "dmg": 18,
+  "orb": "",
+  "give": [
+   "friendsandfoes:wildfire_crown_fragment*2"
+  ],
+  "hard": 2.3
+ }
+}
